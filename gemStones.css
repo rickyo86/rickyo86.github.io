@@ -13,11 +13,12 @@
  }
 }
 
-
-p {
-
+body {
 animation-name: gem;
 animation: 10s infinite;
+}
+
+p {
 
  border: gold, 1px, solid; 
 /*border:none;*/

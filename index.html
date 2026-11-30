@@ -4,47 +4,41 @@
 <link rel="stylesheet" href="gemStones.css"></link>
 </head>
 <body>
-<h6><a href="cssGemTileBuilder.html">Thanks</a> Mennisigue Evda</h6>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
-<p></p><p></p><p></p><p></p>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+<span><p></p><p></p><p></p><p></p></span>
+
 </body>
 
 <script type="text/javascript">
 
-for(let x = 0; x<100*25; x++){
-var p = document.createElement("p");
-document.body.appendChild(p);
+for(let s = 0; s<100*20; s++){
+ var span = document.createElement("span");
+ for(let x = 0; x<4; x++){
+ /*let r,g,b = Math.floor(Math.random()*256);*/
+  
+ var r = Math.floor(Math.random()*256);
+ var g = Math.floor(Math.random()*256);
+ var b = Math.floor(Math.random()*256);
+ 
+ var p = document.createElement("p");
+  if(s%2 == 0 && x == 2){
+   p.style.backgroundColor = "rgb("+r+","+g+","+b+")";
+  }
+  span.appendChild(p);
+ }
+ document.body.appendChild(span);
+
 }
+
+
 </script>
 
 </html>
