@@ -19,8 +19,8 @@ p {
 animation-name: gem;
 animation: 10s infinite;
 
-/* border: gold, 1px, solid; */
-border:none;
+ border: gold, 1px, solid; 
+/*border:none;*/
 border-radius:2px;
 
 /*background-color: white;*/
