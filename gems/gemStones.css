@@ -1,0 +1,149 @@
+@keyframes gem {
+ 0% {
+  background-color:white;
+	height:150%; width:150%;
+ }
+
+ 50% {
+  background-color:gold;
+ }
+
+ 100% {
+  background-color:white;
+ }
+}
+
+
+p {
+
+animation-name: gem;
+animation: 10s infinite;
+
+/* border: gold, 1px, solid; */
+border:none;
+border-radius:2px;
+
+/*background-color: white;*/
+background-clip: padding-box;
+
+backdrop-filter: sepia(80%);
+
+padding:0px; margin:0px; 
+
+height: 20px;
+width: 20px;
+--pwidth:20px;
+
+counter-increment: count 1 ;  
+font:8px Arial gray;
+
+}
+
+p::after {
+  /* groups 4x4 tile by tile num or <span> 
+  content: counter(sp) " " ; */
+}
+
+:root{
+--width:100%;
+--boxes-per-row: calc(var(--width) / 30px);
+}
+
+span {
+counter-reset: sp calc(sibling-index());
+/*counter-increment: sp 1;*/
+display: inline grid;
+border: 0px solid turquoise;
+height:40px; width:40px;
+margin:0px; padding:0px;
+grid-template-columns: 20px 20px;
+grid-auto-columns: auto;
+grid-auto-rows: auto; 
+grid-template-rows: 20px 20px;
+}
+
+span p{
+height:20px;
+width:20px;
+border:none;
+}
+
+p::before {
+counter-reset: sem calc(sibling-index());
+/*counter-set: sem calc(progress(var(--width),0%,100%));*/
+/* content: " " counter(sem) " "; */
+}
+
+p:hover{
+ background-color: turquoise;
+ border-radius: 0px;
+ counter-increment: sem 1;
+ border: none;
+ 
+}
+
+p:first-child, p:last-of-type{
+ /*background-color: white;
+ border: 1px gold solid;*/
+}
+
+p:hover + p:nth-last-of-type(n) + p:nth-last-of-type(n) + p:nth-child(n) + p:nth-child(n){
+ background-color: turquoise;
+ border: none;
+ 
+} 
+p:hover + p:nth-last-of-type(n) + p:nth-child(n) + p:nth-child(n){
+ background-color: turquoise;
+ border: none;
+ 
+} 
+p:hover + p:nth-child(n){
+ background-color: turquoise;
+ font-size: 8pt; font-family: Arial; 
+ border: none;
+ 
+}
+
+
+body {
+align-items:center;
+text-align:center;
+place-items:center;
+counter-reset: count;
+width: var(--width) ;
+/* border: 0px solid gold;*/
+background-color: white;
+filter: opacity(75%);
+padding:0px;
+margin:0px;
+gap:0px;
+display: grid;
+
+animation: bodyblack 4s linear ease-in;
+}
+
+@keyframes bodyblack{
+ from{
+  gap:0px;
+  background-color:black;
+ }
+ to{
+  gap:10px;
+  background-color:white;
+ }
+}
+body > p {
+/*for single 1x1 tile*/
+ 
+grid-template-columns: repeat(auto-fit, 20px);
+grid-template-rows: repeat(auto-fit, 20px);
+
+}
+
+body {
+/* for body 4x4 tile */
+ 
+grid-template-columns: repeat(auto-fit, 40px);
+grid-template-rows: repeat(auto-fit, 40px); 
+
+}
