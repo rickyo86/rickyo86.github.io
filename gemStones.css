@@ -35,15 +35,15 @@ height: 20px;
 width: 20px;
 --pwidth:20px;
 
-/*counter-increment: count 1 ; */ 
+counter-increment: count 1 ;  
 font:8px Arial gray;
 
 }
 
-/* p::after {
-   groups 4x4 tile by tile num or <span> 
-  content: counter(sp) " " ; 
-} */
+ p::after {
+   /*groups 4x4 tile by tile num or <span>*/
+  /*content: counter(sp) " " ; */
+} 
 
 :root{
 --width:100%;
@@ -52,7 +52,7 @@ font:8px Arial gray;
 
 span {
 counter-reset: sp calc(sibling-index());
-/*counter-increment: sp 1;*/
+counter-increment: sp 1;
 display: inline grid;
 border: 0px solid turquoise;
 height:40px; width:40px;
@@ -71,7 +71,7 @@ border:none;
 
 p::before {
 counter-reset: sem calc(sibling-index());
-/*counter-set: sem calc(progress(var(--width),0%,100%));*/
+counter-set: sem calc(progress(var(--width),0%,100%));
 /* content: " " counter(sem) " "; */
 }
 
