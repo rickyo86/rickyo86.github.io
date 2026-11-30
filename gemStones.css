@@ -40,8 +40,8 @@ font:8px Arial gray;
 }
 
 p::after {
-  /* groups 4x4 tile by tile num or <span> 
-  content: counter(sp) " " ; */
+  /* groups 4x4 tile by tile num or <span> */
+  content: counter(sp) " " ; 
 }
 
 :root{
@@ -83,8 +83,8 @@ p:hover{
 }
 
 p:first-child, p:last-of-type{
- /*background-color: white;
- border: 1px gold solid;*/
+ background-color: white;
+ border: 1px gold solid;
 }
 
 p:hover + p:nth-last-of-type(n) + p:nth-last-of-type(n) + p:nth-child(n) + p:nth-child(n){
