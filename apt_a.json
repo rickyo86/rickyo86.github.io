@@ -1,0 +1,3299 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "a2boot,stable-security 4.2.3~ds-1+deb13u2 "
+  },
+  {
+    "apt": "a2d-doc 2.0.5-2 "
+  },
+  {
+    "apt": "a2d 2.0.5-2 "
+  },
+  {
+    "apt": "a2jmidid 9-3.1 "
+  },
+  {
+    "apt": "a2ps 1:4.15.6-1+b1 "
+  },
+  {
+    "apt": "a56 1.3+dfsg-12 "
+  },
+  {
+    "apt": "a7xpg-data 0.11.dfsg1-12 "
+  },
+  {
+    "apt": "a7xpg 0.11.dfsg1-12 "
+  },
+  {
+    "apt": "aa3d 1.0-8.3 "
+  },
+  {
+    "apt": "aaphoto 0.45-1+b2 "
+  },
+  {
+    "apt": "aapt 1:14~beta1-3 "
+  },
+  {
+    "apt": "aardvark-dns 1.14.0-3 "
+  },
+  {
+    "apt": "aasvg 0.3.2-1 "
+  },
+  {
+    "apt": "abacas-examples 1.3.1-9 "
+  },
+  {
+    "apt": "abacas 1.3.1-9 "
+  },
+  {
+    "apt": "abbtr 1.0.4-1 "
+  },
+  {
+    "apt": "abcde 2.9.3-1 "
+  },
+  {
+    "apt": "abcl 1.9.2-2 "
+  },
+  {
+    "apt": "abcm2ps 8.14.17-2 "
+  },
+  {
+    "apt": "abcmidi 20250216+ds-1 "
+  },
+  {
+    "apt": "abe-data 1.1+dfsg-5 "
+  },
+  {
+    "apt": "abe 1.1+dfsg-5 "
+  },
+  {
+    "apt": "abgate 1.2.0-2+b1 "
+  },
+  {
+    "apt": "abi-compliance-checker 2.3-3 "
+  },
+  {
+    "apt": "abi-dumper 1.4-1 "
+  },
+  {
+    "apt": "abi-monitor 1.12-2.1 "
+  },
+  {
+    "apt": "abi-tracker 1.11-1.1 "
+  },
+  {
+    "apt": "abicheck 1.2-10 "
+  },
+  {
+    "apt": "abigail-doc 2.6-2 "
+  },
+  {
+    "apt": "abigail-tools 2.6-2 "
+  },
+  {
+    "apt": "abisip-find 1.13.0-2 "
+  },
+  {
+    "apt": "abiword-common 3.0.6~dfsg-1 "
+  },
+  {
+    "apt": "abiword-plugin-grammar 3.0.6~dfsg-1 "
+  },
+  {
+    "apt": "abiword 3.0.6~dfsg-1 "
+  },
+  {
+    "apt": "ableton-link-dev 3.1.2+dfsg-1 "
+  },
+  {
+    "apt": "ableton-link-utils 3.1.2+dfsg-1 "
+  },
+  {
+    "apt": "abntex 0.9.beta2-2 "
+  },
+  {
+    "apt": "abook 0.6.1-3+b1 "
+  },
+  {
+    "apt": "abootimg 0.6-2 "
+  },
+  {
+    "apt": "abpoa 1.5.3-1+b4 "
+  },
+  {
+    "apt": "abr2gbr 1:1.0.2-7 "
+  },
+  {
+    "apt": "abs-guide 10-4 "
+  },
+  {
+    "apt": "abw2epub 0.9.6-3 "
+  },
+  {
+    "apt": "abw2odt 0.9.6-3 "
+  },
+  {
+    "apt": "abx 0.1-0.1 "
+  },
+  {
+    "apt": "abyss 2.3.10-1+b1 "
+  },
+  {
+    "apt": "accel-config-test 4.1.8-1 "
+  },
+  {
+    "apt": "accel-config 4.1.8-1 "
+  },
+  {
+    "apt": "accerciser 3.46.2-3 "
+  },
+  {
+    "apt": "accounts-qml-module-doc 0.7+git20231028.05e79eb-6 "
+  },
+  {
+    "apt": "accountsservice,now 23.13.9-7  [insted,automatic]"
+  },
+  {
+    "apt": "accountwizard 4:24.12.3-1+deb13u1 "
+  },
+  {
+    "apt": "acct 6.6.4-8 "
+  },
+  {
+    "apt": "ace-gperf 8.0.2+dfsg-2+b1 "
+  },
+  {
+    "apt": "ace-netsvcs 8.0.2+dfsg-2+b1 "
+  },
+  {
+    "apt": "ace-of-penguins 1.5~rc2-6 "
+  },
+  {
+    "apt": "ace 0.0.5-3.1+b23 "
+  },
+  {
+    "apt": "acetoneiso 2.4-6 "
+  },
+  {
+    "apt": "acheck-rules 0.3.6 "
+  },
+  {
+    "apt": "acheck 0.5.13 "
+  },
+  {
+    "apt": "achilles 2-13 "
+  },
+  {
+    "apt": "ack 3.8.1-1 "
+  },
+  {
+    "apt": "acl2-books-certs 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-books-source 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-books 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-doc 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-infix-source 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-infix 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2-source 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl2 8.6+dfsg-2 "
+  },
+  {
+    "apt": "acl,now 2.3.2-2+b1  [insted,automatic]"
+  },
+  {
+    "apt": "aclock.app 0.4.0+20210312-1+b2 "
+  },
+  {
+    "apt": "acm 6.0+20200416-1.2 "
+  },
+  {
+    "apt": "acme-tiny 1:5.0.1-1 "
+  },
+  {
+    "apt": "acme.sh 3.1.1-1 "
+  },
+  {
+    "apt": "acme 1:0.97~svn20211115+ds-2 "
+  },
+  {
+    "apt": "acmetool 0.2.2-3+b1 "
+  },
+  {
+    "apt": "aconnectgui 0.9.0rc2-1-11 "
+  },
+  {
+    "apt": "acorn-fdisk 3.0.6-13 "
+  },
+  {
+    "apt": "acpi-c-dkms 1.2.2-2.1 all"
+  },
+  {
+    "apt": "acpi-fakekey 0.143-5.2 "
+  },
+  {
+    "apt": "acpi-support-base 0.143-5.2 "
+  },
+  {
+    "apt": "acpi-support 0.143-5.2 "
+  },
+  {
+    "apt": "acpi 1.8-1 "
+  },
+  {
+    "apt": "acpica-tools 20250404-1 "
+  },
+  {
+    "apt": "acpid 1:2.0.34-1+b1 "
+  },
+  {
+    "apt": "acpitool 0.5.1-7+b1 "
+  },
+  {
+    "apt": "acr 2.2.0-1 "
+  },
+  {
+    "apt": "actiona 3.11.1-3 "
+  },
+  {
+    "apt": "activemq 5.17.6+dfsg-2 "
+  },
+  {
+    "apt": "activity-aware-firefox 0.4.2-1 "
+  },
+  {
+    "apt": "ada-reference-manual-2005 1:2020.1commit85143dcb-5 "
+  },
+  {
+    "apt": "ada-reference-manual-2012 1:2020.1commit85143dcb-5 "
+  },
+  {
+    "apt": "ada-reference-manual-2020 1:2020.1commit85143dcb-5 "
+  },
+  {
+    "apt": "adapterremoval-examples 2.3.4-1 "
+  },
+  {
+    "apt": "adapterremoval 2.3.4-1 "
+  },
+  {
+    "apt": "adarkroom 1.4+dfsg.1-2 "
+  },
+  {
+    "apt": "adb 1:34.0.5-12 "
+  },
+  {
+    "apt": "adbd 34.0.5-12 "
+  },
+  {
+    "apt": "adcli 0.9.2-1+b1 "
+  },
+  {
+    "apt": "addresses-goodies-for-gnustep 0.5.0-2 "
+  },
+  {
+    "apt": "addressmanager.app 0.5.0-2 "
+  },
+  {
+    "apt": "adduser,now 3.152  [installed]"
+  },
+  {
+    "apt": "adequate 0.17.5+b5 "
+  },
+  {
+    "apt": "adios2-data 2.10.2+dfsg1-2 "
+  },
+  {
+    "apt": "adios2-mpi-bin 2.10.2+dfsg1-2 "
+  },
+  {
+    "apt": "adios2-scripts 2.10.2+dfsg1-2 "
+  },
+  {
+    "apt": "adios2-serial-bin 2.10.2+dfsg1-2 "
+  },
+  {
+    "apt": "adjtimex 1.29-12 "
+  },
+  {
+    "apt": "admesh 0.98.5-1+b2 "
+  },
+  {
+    "apt": "adminer 5.2.1+dfsg-1 "
+  },
+  {
+    "apt": "adms 2.3.7-1+b2 "
+  },
+  {
+    "apt": "adns-tools 1.6.1-1 "
+  },
+  {
+    "apt": "adonthell-data 0.3.8-2 "
+  },
+  {
+    "apt": "adonthell 0.3.8-5 "
+  },
+  {
+    "apt": "adplay 1.8.1-4 "
+  },
+  {
+    "apt": "adplug-utils 2.3.3+dfsg-2 "
+  },
+  {
+    "apt": "adql-java-doc 2.0~beta+ds-4 "
+  },
+  {
+    "apt": "adql-java 2.0~beta+ds-4 "
+  },
+  {
+    "apt": "adr-tools 3.0.0-2 "
+  },
+  {
+    "apt": "adun-core 0.81-15+b1 "
+  },
+  {
+    "apt": "adun.app 0.81-15+b1 "
+  },
+  {
+    "apt": "advancecomp 2.5-1 "
+  },
+  {
+    "apt": "advi-examples 2.0.0-4 "
+  },
+  {
+    "apt": "advi 2.0.0-4 "
+  },
+  {
+    "apt": "adwaita-icon-theme-legacy 46.2-2 "
+  },
+  {
+    "apt": "adwaita-icon-theme,now 48.1-1  [installed,automatic]"
+  },
+  {
+    "apt": "adwaita-qt6 1.4.2-3+b4 "
+  },
+  {
+    "apt": "adwaita-qt 1.4.2-3+b4 "
+  },
+  {
+    "apt": "aegean 0.16.0+dfsg-4 "
+  },
+  {
+    "apt": "aegisub-common-backports 3.5.1-1~bpo13+1 "
+  },
+  {
+    "apt": "aegisub-l10n 3.2.2+dfsg-7.3 "
+  },
+  {
+    "apt": "aegisub 3.2.2+dfsg-7.3 "
+  },
+  {
+    "apt": "aeolus 0.10.4-1+b3 "
+  },
+  {
+    "apt": "aephea 12-248-3 "
+  },
+  {
+    "apt": "aerc 0.20.0-2+b1 "
+  },
+  {
+    "apt": "aesfix 1.0.1-8 "
+  },
+  {
+    "apt": "aeskeyfind 1:1.0-11 "
+  },
+  {
+    "apt": "aeson-pretty 0.8.10-1+b1 "
+  },
+  {
+    "apt": "aespipe 2.4h-1 "
+  },
+  {
+    "apt": "aevol 5.0+ds-4 "
+  },
+  {
+    "apt": "aewan 1.0.01-6 "
+  },
+  {
+    "apt": "aewm++-goodies 1.0-10.2 "
+  },
+  {
+    "apt": "aewm++ 1.1.2-5.3 "
+  },
+  {
+    "apt": "afdko-bin 4.0.1+dfsg1-2 "
+  },
+  {
+    "apt": "afdko-doc 4.0.1+dfsg1-2 "
+  },
+  {
+    "apt": "afdko 4.0.1+dfsg1-2 "
+  },
+  {
+    "apt": "afew 3.0.1-8 "
+  },
+  {
+    "apt": "affiche.app 0.6.0-13 "
+  },
+  {
+    "apt": "afflib-tools 3.7.21-1 "
+  },
+  {
+    "apt": "afio 2.5.2-3+b1 "
+  },
+  {
+    "apt": "afl++-doc 4.21c-5 "
+  },
+  {
+    "apt": "afl++ 4.21c-5 "
+  },
+  {
+    "apt": "afnix-doc 3.8.0-1.1 "
+  },
+  {
+    "apt": "afnix 3.8.0-1.1 "
+  },
+  {
+    "apt": "aft 2:5.098-7 "
+  },
+  {
+    "apt": "afterstep-data 2.2.12-18 "
+  },
+  {
+    "apt": "afterstep 2.2.12-18 "
+  },
+  {
+    "apt": "afuse 0.5.0-0.1+b1 "
+  },
+  {
+    "apt": "agda-bin 2.6.4.3-1+b2 "
+  },
+  {
+    "apt": "agda-stdlib-doc 2.1-4 "
+  },
+  {
+    "apt": "agda-stdlib 2.1-4 "
+  },
+  {
+    "apt": "agda 2.6.4.3-1 "
+  },
+  {
+    "apt": "age 1.2.1-1+b5 "
+  },
+  {
+    "apt": "agedu 20211129.8cd63c5-1 "
+  },
+  {
+    "apt": "agenda.app 0.47-2 "
+  },
+  {
+    "apt": "aggregate 1.6-8 "
+  },
+  {
+    "apt": "aghermann 1.1.2-5+b3 "
+  },
+  {
+    "apt": "aglfn 1.7+git20191031.4036a9c-2 "
+  },
+  {
+    "apt": "aha 0.5.1-3 "
+  },
+  {
+    "apt": "ahcpd 0.53-3 "
+  },
+  {
+    "apt": "aide-common 0.19.1-2+deb13u6 "
+  },
+  {
+    "apt": "aide-dynamic 0.19.1-2+deb13u6 "
+  },
+  {
+    "apt": "aide 0.19.1-2+deb13u6 "
+  },
+  {
+    "apt": "aidl 1:10.0.0+r36-4+b1 "
+  },
+  {
+    "apt": "aiksaurus 1.2.1+dev-0.12-7.2 "
+  },
+  {
+    "apt": "aiohttp-wsgi-serve 0.10.0-1 "
+  },
+  {
+    "apt": "aionostr-backports 0.1.0-1~bpo13+1 "
+  },
+  {
+    "apt": "air-quality-sensor 0.1.5-1+b1 "
+  },
+  {
+    "apt": "aircrack-ng 1:1.7+git20230807.4bf83f1a-2 "
+  },
+  {
+    "apt": "airgraph-ng 1:1.7+git20230807.4bf83f1a-2 "
+  },
+  {
+    "apt": "airspy 1.0.10-3+b3 "
+  },
+  {
+    "apt": "airspyhf 1.6.8-4+b2 "
+  },
+  {
+    "apt": "airstrike-common,now 0.99+1.0pre6a-11  [installed,automatic]"
+  },
+  {
+    "apt": "airstrike,now 0.99+1.0pre6a-11  [insted]"
+  },
+  {
+    "apt": "aisleriot 1:3.22.35-1 "
+  },
+  {
+    "apt": "aj-snapshot 0.9.9-4+b1 "
+  },
+  {
+    "apt": "akira,now 0.0.16-2+b1  [insted]"
+  },
+  {
+    "apt": "akonadi-backend-mysql 4:24.12.3-2~deb13u1 "
+  },
+  {
+    "apt": "akonadi-backend-postgresql 4:24.12.3-2~deb13u1 "
+  },
+  {
+    "apt": "akonadi-backend-sqlite 4:24.12.3-2~deb13u1 "
+  },
+  {
+    "apt": "akonadi-contacts-data 4:24.12.3-1 "
+  },
+  {
+    "apt": "akonadi-import-wizard 4:24.12.3-1 "
+  },
+  {
+    "apt": "akonadi-mime-data 4:24.12.3-1 "
+  },
+  {
+    "apt": "akonadi-server 4:24.12.3-2~deb13u1 "
+  },
+  {
+    "apt": "akonadiconsole 4:24.12.3-1 "
+  },
+  {
+    "apt": "akregator 4:24.12.3-1 "
+  },
+  {
+    "apt": "alacarte 3.56.0-2 "
+  },
+  {
+    "apt": "alacritty 0.15.1-3 "
+  },
+  {
+    "apt": "aladin 12.060+dfsg-3 "
+  },
+  {
+    "apt": "alarm-clock-applet 0.4.1-5+b1 "
+  },
+  {
+    "apt": "aldo 0.7.8-2 "
+  },
+  {
+    "apt": "ale 0.9.0.3-6 "
+  },
+  {
+    "apt": "alembic 1.13.2-4 "
+  },
+  {
+    "apt": "alertmanager-irc-relay 0.5.1-3 "
+  },
+  {
+    "apt": "alevt 1:1.8.2-2 "
+  },
+  {
+    "apt": "alevtd 3.107-4 "
+  },
+  {
+    "apt": "alex 3.4.0.1-1+b1 "
+  },
+  {
+    "apt": "alfa 2.2-1+b2 "
+  },
+  {
+    "apt": "alfred 2025.0-2 "
+  },
+  {
+    "apt": "algobox 1.1.1+dfsg-1+b1 "
+  },
+  {
+    "apt": "algol68g 3.1.2-1+b1 "
+  },
+  {
+    "apt": "algotutor 0.8.6-6 "
+  },
+  {
+    "apt": "alice 0.19-3 "
+  },
+  {
+    "apt": "alien-hunter 1.7-10 "
+  },
+  {
+    "apt": "alien 8.95.8 "
+  },
+  {
+    "apt": "alienblaster-data 1.1.0-12 "
+  },
+  {
+    "apt": "alienblaster 1.1.0-12 "
+  },
+  {
+    "apt": "aliki 0.3.0-6+b1 "
+  },
+  {
+    "apt": "alire 1.2.1-2.1+b1 "
+  },
+  {
+    "apt": "alkimia-bin 8.1.2-2.1 "
+  },
+  {
+    "apt": "alkimia-data 8.1.2-2.1 "
+  },
+  {
+    "apt": "-knowing-dns 1.7-7 all"
+  },
+  {
+    "apt": "egro4-doc 2:4.4.3.1-5 all"
+  },
+  {
+    "apt": "egro5-doc 2:5.2.10.1+dfsg-1 all"
+  },
+  {
+    "apt": "elecount 4.3.0-3 "
+  },
+  {
+    "apt": "igator 25.04.3-1 "
+  },
+  {
+    "apt": "ure 0.11.0.0-1 "
+  },
+  {
+    "apt": "almanah 0.12.4-1 "
+  },
+  {
+    "apt": "alot-doc 0.11-2 "
+  },
+  {
+    "apt": "alot 0.11-2 "
+  },
+  {
+    "apt": "alpine-chroot-inst 0.14.0-1 all"
+  },
+  {
+    "apt": "alpine-doc 2.26+dfsg-3 "
+  },
+  {
+    "apt": "alpine-pico 2.26+dfsg-3 "
+  },
+  {
+    "apt": "alpine 2.26+dfsg-3 "
+  },
+  {
+    "apt": "alqalam 0.2-10 "
+  },
+  {
+    "apt": "alsa-scarlett-gui 0.5.1-1 "
+  },
+  {
+    "apt": "alsa-tools-gui 1.2.14-1 "
+  },
+  {
+    "apt": "alsa-tools 1.2.14-1 "
+  },
+  {
+    "apt": "alsa-topology-conf,now 1.2.5.1-3  [installed,automatic]"
+  },
+  {
+    "apt": "alsa-ucm-conf-asahi 8-2+deb13u1 "
+  },
+  {
+    "apt": "alsa-ucm-conf,now 1.2.14-1  [installed,automatic]"
+  },
+  {
+    "apt": "alsa-utils,now 1.2.14-1  [insted,automatic]"
+  },
+  {
+    "apt": "alsamixergui 0.9.0rc2-1-11 "
+  },
+  {
+    "apt": "alsaplayer-alsa 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-common 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-daemon 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-jack 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-nas 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-oss 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-text 0.99.82-2+b1 "
+  },
+  {
+    "apt": "alsaplayer-xosd 0.99.82-2+b1 "
+  },
+  {
+    "apt": "altdns 1.0.2+git20250109.6728272-1 "
+  },
+  {
+    "apt": "alter-sequence-alignment 1.3.4-8 "
+  },
+  {
+    "apt": "altermime 0.3.10-13 "
+  },
+  {
+    "apt": "altos 1.9.21-1 "
+  },
+  {
+    "apt": "altree-examples 1.3.2-2 "
+  },
+  {
+    "apt": "altree 1.3.2-2+b4 "
+  },
+  {
+    "apt": "alttab 1.7.1-4 "
+  },
+  {
+    "apt": "alure-doc 1.2-10 "
+  },
+  {
+    "apt": "alure-utils 1.2-10+b1 "
+  },
+  {
+    "apt": "amanda-client 1:3.5.4-2 "
+  },
+  {
+    "apt": "amanda-common 1:3.5.4-2 "
+  },
+  {
+    "apt": "amanda-server 1:3.5.4-2 "
+  },
+  {
+    "apt": "amap-align 2.2+git20080214.600fc29+dfsg-2 "
+  },
+  {
+    "apt": "amarok-common 3.2.2-1 "
+  },
+  {
+    "apt": "amarok-doc 3.2.2-1 "
+  },
+  {
+    "apt": "amarok-utils 3.2.2-1 "
+  },
+  {
+    "apt": "amarok 3.2.2-1 "
+  },
+  {
+    "apt": "amavisd-milter 1.7.2-1 "
+  },
+  {
+    "apt": "amavisd-new 1:2.13.0-7 "
+  },
+  {
+    "apt": "amazon-ec2-net-utils 2.4.1-2 "
+  },
+  {
+    "apt": "amazon-ec2-utils 2.1.0-1.1 "
+  },
+  {
+    "apt": "amazon-ecr-credential-helper 0.7.1-2.1+b6 "
+  },
+  {
+    "apt": "amb-plugins 0.8.1-8 "
+  },
+  {
+    "apt": "ambdec 0.7.1-1+b1 "
+  },
+  {
+    "apt": "amber 0.0~git20171010.cdade1c-2+b16 "
+  },
+  {
+    "apt": "amberol 2025.1-3 "
+  },
+  {
+    "apt": "amd-dbgapi-dev 5.7.1-2 "
+  },
+  {
+    "apt": "amd-smi 6.1.2+ds-2 "
+  },
+  {
+    "apt": "amdgcn-tools-19 19.1 "
+  },
+  {
+    "apt": "amdgcn-tools 17 "
+  },
+  {
+    "apt": "ament-cmake-clang-format 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-clang-tidy 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-copyright 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-core 2.7.2-2 "
+  },
+  {
+    "apt": "ament-cmake-cppcheck 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-cpplint 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-flake8 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-googletest 2.7.2-2 "
+  },
+  {
+    "apt": "ament-cmake-lint-cmake 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-mypy 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-pep257 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-pycodestyle 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-pyflakes 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-pytest 2.7.2-2 "
+  },
+  {
+    "apt": "ament-cmake-python 2.7.2-2 "
+  },
+  {
+    "apt": "ament-cmake-ros 0.13.1-2 "
+  },
+  {
+    "apt": "ament-cmake-uncrustify 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake-xmllint 0.19.1-1 "
+  },
+  {
+    "apt": "ament-cmake 2.7.2-2 "
+  },
+  {
+    "apt": "ament-lint 0.19.1-1 "
+  },
+  {
+    "apt": "amfora 1.10.0-1+b10 "
+  },
+  {
+    "apt": "amide 1.0.6-5+b5 "
+  },
+  {
+    "apt": "amideco 0.31e-4 "
+  },
+  {
+    "apt": "amiga-fdisk-cross 0.04-18 "
+  },
+  {
+    "apt": "amispammer 3.3-2.1 "
+  },
+  {
+    "apt": "amoebax-data 0.2.1+dfsg-6 "
+  },
+  {
+    "apt": "amoebax 0.2.1+dfsg-6 "
+  },
+  {
+    "apt": "amphetamine-data 0.8.7-19 "
+  },
+  {
+    "apt": "amphetamine 0.8.10-21 "
+  },
+  {
+    "apt": "ample 0.5.7-15 "
+  },
+  {
+    "apt": "ampliconnoise 1.29-15+b1 "
+  },
+  {
+    "apt": "ampr-ripd 2.4.1-1+b3 "
+  },
+  {
+    "apt": "amqp-specs 1-0r0-4 "
+  },
+  {
+    "apt": "amqp-tools,stable-security 0.15.0-1+deb13u2 "
+  },
+  {
+    "apt": "ams 2.2.1-2 "
+  },
+  {
+    "apt": "amsynth 1.13.4-2 "
+  },
+  {
+    "apt": "amtterm 1.4-3 "
+  },
+  {
+    "apt": "amule-common 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "amule-daemon 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "amule-emc 0.5.2-4+b1 "
+  },
+  {
+    "apt": "amule-gnome-support 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "amule-utils-gui 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "amule-utils 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "amule 1:2.3.3-3.2 "
+  },
+  {
+    "apt": "an 1.2-7+b2 "
+  },
+  {
+    "apt": "anacrolix-dms 1.5.0-2+b16 "
+  },
+  {
+    "apt": "anacron,now 2.3-43  [insted,automatic]"
+  },
+  {
+    "apt": "analitza-common 4:25.04.0-1 "
+  },
+  {
+    "apt": "analizo 1.25.5-1 "
+  },
+  {
+    "apt": "analog 2:6.0.17-3 "
+  },
+  {
+    "apt": "anarchism 15.3-4 "
+  },
+  {
+    "apt": "ancient 2.2.0-1 "
+  },
+  {
+    "apt": "and 1.2.2-4.3+b2 "
+  },
+  {
+    "apt": "andi 0.14-3+b1 "
+  },
+  {
+    "apt": "androguard 3.4.0~a1-17 "
+  },
+  {
+    "apt": "android-boringssl 14.0.0+r45-2 "
+  },
+  {
+    "apt": "android-file-transfer 4.3-1+b1 "
+  },
+  {
+    "apt": "android-framework-res 1:14~beta1-3 "
+  },
+  {
+    "apt": "android-libaapt 1:14~beta1-3 "
+  },
+  {
+    "apt": "android-libandroidfw-dev 1:14~beta1-3 "
+  },
+  {
+    "apt": "android-libandroidfw 1:14~beta1-3 "
+  },
+  {
+    "apt": "android-libart 14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "android-libbacktrace-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libbacktrace 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libbase-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libbase 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libboringssl-dev 14.0.0+r45-2 "
+  },
+  {
+    "apt": "android-libboringssl 14.0.0+r45-2 "
+  },
+  {
+    "apt": "android-libcutils-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libcutils 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libext4-utils-dev 10.0.0+r36+ds-2.1 "
+  },
+  {
+    "apt": "android-libext4-utils 10.0.0+r36+ds-2.1 "
+  },
+  {
+    "apt": "android-libfec-dev 10.0.0+r36+ds-2.1 "
+  },
+  {
+    "apt": "android-libfec 10.0.0+r36+ds-2.1 "
+  },
+  {
+    "apt": "android-liblog-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-liblog 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libnativebridge 1:14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "android-libnativehelper-dev 34.0.5-12 "
+  },
+  {
+    "apt": "android-libnativehelper 34.0.5-12 "
+  },
+  {
+    "apt": "android-libnativeloader 1:14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "android-libselinux-dev 10.0.0+r36-2 "
+  },
+  {
+    "apt": "android-libselinux 10.0.0+r36-2 "
+  },
+  {
+    "apt": "android-libsepol-dev 10.0.0+r36-2 "
+  },
+  {
+    "apt": "android-libsepol 10.0.0+r36-2 "
+  },
+  {
+    "apt": "android-libsparse-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libsparse 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libunwind-dev 10.0.0+r36-4.1 "
+  },
+  {
+    "apt": "android-libunwind 10.0.0+r36-4.1 "
+  },
+  {
+    "apt": "android-libutils-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libutils 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libziparchive-dev 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-libziparchive 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-logtags-tools 1:10.0.0+r36-1.1 "
+  },
+  {
+    "apt": "android-platform-frameworks-native-headers 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-platform-libcore-headers 10.0.0+r36-1 "
+  },
+  {
+    "apt": "android-platform-system-core-headers 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-platform-tools-base 2.2.2-6 "
+  },
+  {
+    "apt": "android-sdk-build-tools-common 29.0.3+12 "
+  },
+  {
+    "apt": "android-sdk-build-tools 29.0.3+12 "
+  },
+  {
+    "apt": "android-sdk-common 28.0.2+12 "
+  },
+  {
+    "apt": "android-sdk-helper 0.2 "
+  },
+  {
+    "apt": "android-sdk-libsparse-utils 1:34.0.5-12 "
+  },
+  {
+    "apt": "android-sdk-platform-tools-common 28.0.2+12 "
+  },
+  {
+    "apt": "android-sdk-platform-tools 28.0.2+12 "
+  },
+  {
+    "apt": "android-sdk 28.0.2+12 "
+  },
+  {
+    "apt": "android-udev-rules 0~20250314+ds-5 "
+  },
+  {
+    "apt": "angband-data 1:4.2.5+dfsg1-3 "
+  },
+  {
+    "apt": "angband 1:4.2.5+dfsg1-3 "
+  },
+  {
+    "apt": "angelfish 25.04.0-2 "
+  },
+  {
+    "apt": "angelscript-dev 2.35.1+ds-3.1+b2 "
+  },
+  {
+    "apt": "angelscript-doc 2.35.1+ds-3.1 "
+  },
+  {
+    "apt": "angrydd 1.0.1-14 "
+  },
+  {
+    "apt": "ani-cli 4.10-1 "
+  },
+  {
+    "apt": "animals 201207131226-2.3 "
+  },
+  {
+    "apt": "ann-tools 1.1.2+doc-9+b1 "
+  },
+  {
+    "apt": "anomaly 1.1.0-4 "
+  },
+  {
+    "apt": "anonip 1.1.0-2.1 "
+  },
+  {
+    "apt": "anope-security 2.0.17-1+deb13u1 "
+  },
+  {
+    "apt": "anorack 0.2.8-1 "
+  },
+  {
+    "apt": "ansible-core 2.19.11-0+deb13u1 "
+  },
+  {
+    "apt": "ansible-lint 25.6.1+rey25.2.1-1 all"
+  },
+  {
+    "apt": "ansible-mitogen 0.3.25~a2-1 "
+  },
+  {
+    "apt": "ansible 12.0.0+dfsg-0+deb13u1 "
+  },
+  {
+    "apt": "ansifilter-gui 2.21-1 "
+  },
+  {
+    "apt": "ansifilter 2.21-1 "
+  },
+  {
+    "apt": "ansilove 4.2.0-2 "
+  },
+  {
+    "apt": "ansiweather 1.19.0-1 "
+  },
+  {
+    "apt": "ant-contrib-cpptasks 1.0~b5-5 "
+  },
+  {
+    "apt": "ant-contrib 1.0~b3+svn177-12 "
+  },
+  {
+    "apt": "ant-doc 1.10.15-1 "
+  },
+  {
+    "apt": "ant-optional 1.10.15-1 "
+  },
+  {
+    "apt": "ant 1.10.15-1 "
+  },
+  {
+    "apt": "anthy-common 1:0.4-3 "
+  },
+  {
+    "apt": "anthy-el 1:0.4-3 "
+  },
+  {
+    "apt": "anthy 1:0.4-3+b1 "
+  },
+  {
+    "apt": "antigravitaattori 0.0.3-12 "
+  },
+  {
+    "apt": "antimicro 3.5.0-1 "
+  },
+  {
+    "apt": "antimony 0.9.3-2+b9 "
+  },
+  {
+    "apt": "antiword 0.37-17 "
+  },
+  {
+    "apt": "antlr-doc 2.7.7+dfsg-14 "
+  },
+  {
+    "apt": "antlr3-gunit-maven-plugin 3.5.3-2 "
+  },
+  {
+    "apt": "antlr3-maven-plugin 3.5.3-2 "
+  },
+  {
+    "apt": "antlr3 3.5.3-2 "
+  },
+  {
+    "apt": "antlr4-doc 4.9.2-3 "
+  },
+  {
+    "apt": "antlr4-maven-plugin 4.9.2-3 "
+  },
+  {
+    "apt": "antlr4 4.9.2-3 "
+  },
+  {
+    "apt": "antlr 2.7.7+dfsg-14 "
+  },
+  {
+    "apt": "antpm 1.24-1 "
+  },
+  {
+    "apt": "ants 2.5.4+dfsg-1 "
+  },
+  {
+    "apt": "any2fasta-examples 0.4.2-2 "
+  },
+  {
+    "apt": "any2fasta 0.4.2-2 "
+  },
+  {
+    "apt": "anymeal 1.33-1 "
+  },
+  {
+    "apt": "anyremote-data 6.7.3-5 "
+  },
+  {
+    "apt": "anyremote-doc 6.7.3-5 "
+  },
+  {
+    "apt": "anyremote 6.7.3-5+b1 "
+  },
+  {
+    "apt": "anytun 0.3.8-1.1 "
+  },
+  {
+    "apt": "aobook 1.0.3-3+b1 "
+  },
+  {
+    "apt": "aodh-api 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-common 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-doc 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-evaluator 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-expirer 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-listener 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aodh-notifier 20.0.0-2+deb13u2 "
+  },
+  {
+    "apt": "aoetools 36-6 "
+  },
+  {
+    "apt": "aoeui 1.7+20160302.git4e5dee9-3 "
+  },
+  {
+    "apt": "aoflagger-dev 3.4.0-3+b2 "
+  },
+  {
+    "apt": "aoflagger 3.4.0-3+b2 "
+  },
+  {
+    "apt": "aom-tools,stable-security 3.12.1-1+deb13u1 "
+  },
+  {
+    "apt": "aosd-cat 0.2.7-1.1+b2 "
+  },
+  {
+    "apt": "ap51-flash 2025.0-1 "
+  },
+  {
+    "apt": "apache2-bin,stable-security 2.4.71-1~deb13u1  [upgradable from: 2.4.65-2]"
+  },
+  {
+    "apt": "apache2-data,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-dev,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-doc,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-ssl-dev,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-suexec-custom,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-suexec-pristine,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2-utils,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apache2,stable-security 2.4.71-1~deb13u1 "
+  },
+  {
+    "apt": "apacheds 2.0.0~M26-5 "
+  },
+  {
+    "apt": "apachetop 0.23.2-3 "
+  },
+  {
+    "apt": "apbs-data 3.4.1-6 "
+  },
+  {
+    "apt": "apbs-doc 3.4.1-6 "
+  },
+  {
+    "apt": "apbs 3.4.1-6+b3 "
+  },
+  {
+    "apt": "apcupsd-cgi 3.14.14-5 "
+  },
+  {
+    "apt": "apcupsd-doc 3.14.14-5 "
+  },
+  {
+    "apt": "apcupsd 3.14.14-5 "
+  },
+  {
+    "apt": "apel 10.8+0.20220720-1 "
+  },
+  {
+    "apt": "apertium-af-nl 0.3.0-3 "
+  },
+  {
+    "apt": "apertium-afr-nld 0.3.0-3 "
+  },
+  {
+    "apt": "apertium--dev 3.8.1-3 all"
+  },
+  {
+    "apt": "apertium-anaphora 1.1.1-1+b2 "
+  },
+  {
+    "apt": "apertium-apy 0.13.0-1 "
+  },
+  {
+    "apt": "apertium-arg-cat 0.3.0-2 "
+  },
+  {
+    "apt": "apertium-bel-rus 0.2.1-2 "
+  },
+  {
+    "apt": "apertium-br-fr 0.5.1-1 "
+  },
+  {
+    "apt": "apertium-ca-it 1.1.0-1 "
+  },
+  {
+    "apt": "apertium-cat-ita 1.1.0-1 "
+  },
+  {
+    "apt": "apertium-cat-srd 1.2.0-1 "
+  },
+  {
+    "apt": "apertium-dan-nor 1.5.0-2 "
+  },
+  {
+    "apt": "apertium-dev 3.9.12-1 "
+  },
+  {
+    "apt": "apertium-en-ca 1.0.1-5 "
+  },
+  {
+    "apt": "apertium-en-es 0.8.1-2 "
+  },
+  {
+    "apt": "apertium-eng-cat 1.0.1-5 "
+  },
+  {
+    "apt": "apertium-eng-spa 0.8.1-2 "
+  },
+  {
+    "apt": "apertium-eo-ca 1:0.9.2-1 "
+  },
+  {
+    "apt": "apertium-eo-es 1:0.9.2-1 "
+  },
+  {
+    "apt": "apertium-eo-fr 0.9.1-1 "
+  },
+  {
+    "apt": "apertium-es-ast 1.1.1-2 "
+  },
+  {
+    "apt": "apertium-es-ca 2.2.0-3 "
+  },
+  {
+    "apt": "apertium-es-gl 1.0.9-3 "
+  },
+  {
+    "apt": "apertium-es-it 0.2.1-3 "
+  },
+  {
+    "apt": "apertium-es-pt 1.1.6-1 "
+  },
+  {
+    "apt": "apertium-eu-es 0.3.4-1 "
+  },
+  {
+    "apt": "apertium-eval-translator 1.2.1-3 "
+  },
+  {
+    "apt": "apertium-fr-es 0.9.4-1 "
+  },
+  {
+    "apt": "apertium-fra-cat 1.10.0-1 "
+  },
+  {
+    "apt": "apertium-fra-frp 1.1.0-1 "
+  },
+  {
+    "apt": "apertium-get 1.0.0-3 "
+  },
+  {
+    "apt": "apertium-hbs-eng 0.5.1-2 "
+  },
+  {
+    "apt": "apertium-hbs-mkd 0.1.1-1 "
+  },
+  {
+    "apt": "apertium-hbs-slv 0.5.1-2 "
+  },
+  {
+    "apt": "apertium-hin 0.1.0~r59158-4 "
+  },
+  {
+    "apt": "apertium-id-ms 0.1.2-3 "
+  },
+  {
+    "apt": "apertium-ind-zlm 0.1.2-3 "
+  },
+  {
+    "apt": "apertium-is-sv 0.1.1-2 "
+  },
+  {
+    "apt": "apertium-isl-swe 0.1.1-2 "
+  },
+  {
+    "apt": "apertium-lex-tools-dev 0.5.0-1 "
+  },
+  {
+    "apt": "apertium-lex-tools 0.5.0-1 "
+  },
+  {
+    "apt": "apertium-mk-bg 0.2.1-2 "
+  },
+  {
+    "apt": "apertium-mk-en 0.1.3-2 "
+  },
+  {
+    "apt": "apertium-mkd-bul 0.2.1-2 "
+  },
+  {
+    "apt": "apertium-mkd-eng 0.1.3-2 "
+  },
+  {
+    "apt": "apertium-nno-nob 1.6.0-1 "
+  },
+  {
+    "apt": "apertium-oc-ca 1.0.7-1 "
+  },
+  {
+    "apt": "apertium-oci-fra 1.0.0-2 "
+  },
+  {
+    "apt": "apertium-pol-szl 0.2.1-3 "
+  },
+  {
+    "apt": "apertium-por-cat 0.10.1-2 "
+  },
+  {
+    "apt": "apertium-pt-ca 0.10.1-2 "
+  },
+  {
+    "apt": "apertium-pt-gl 0.9.3-1 "
+  },
+  {
+    "apt": "apertium-recursive 1.2.1-1 "
+  },
+  {
+    "apt": "apertium-regtest 0.9.2-1 "
+  },
+  {
+    "apt": "apertium-rus-ukr 0.2.1-4 "
+  },
+  {
+    "apt": "apertium-separable 0.7.1-1 "
+  },
+  {
+    "apt": "apertium-spa-arg 0.6.0-2 "
+  },
+  {
+    "apt": "apertium-spa-ast 1.1.1-2 "
+  },
+  {
+    "apt": "apertium-spa-cat 2.2.0-3 "
+  },
+  {
+    "apt": "apertium-spa-ita 0.2.1-3 "
+  },
+  {
+    "apt": "apertium-srd-ita 1.3.0-1 "
+  },
+  {
+    "apt": "apertium-swe-dan 0.8.1-3 "
+  },
+  {
+    "apt": "apertium-swe-nor 0.4.0-1 "
+  },
+  {
+    "apt": "apertium-urd-hin 0.1.0~r64379-4 "
+  },
+  {
+    "apt": "apertium-urd 0.1.0~r61311-3 "
+  },
+  {
+    "apt": "apertium 3.9.12-1 "
+  },
+  {
+    "apt": "aperture-0-examples 0.1.0+git20221220-1+b2 "
+  },
+  {
+    "apt": "apfs-dkms 0.3.13-1 "
+  },
+  {
+    "apt": "apfsprogs 0.2.0-1 "
+  },
+  {
+    "apt": "apg 2.2.3.dfsg.1-7 "
+  },
+  {
+    "apt": "apgdiff 2.7.0-1 "
+  },
+  {
+    "apt": "api-sanity-checker 1.98.7-2.2 "
+  },
+  {
+    "apt": "apitrace-gui 11.1+repack-2+b1 "
+  },
+  {
+    "apt": "apitrace-tracers 11.1+repack-2+b1 "
+  },
+  {
+    "apt": "apitrace 11.1+repack-2+b1 "
+  },
+  {
+    "apt": "apkinfo 0.3.31-1 "
+  },
+  {
+    "apt": "apksigcopier 1.1.1-1 "
+  },
+  {
+    "apt": "apksigner 35.0.2-1 "
+  },
+  {
+    "apt": "apktool 2.7.0+dfsg-7 "
+  },
+  {
+    "apt": "apkverifier 0.0~git20191015.7330a51-11+b15 "
+  },
+  {
+    "apt": "apng2gif 1.8-5+b1 "
+  },
+  {
+    "apt": "apngasm 2.91-5+b1 "
+  },
+  {
+    "apt": "apngdis 2.9-6+b1 "
+  },
+  {
+    "apt": "apngopt 1.4-3+b1 "
+  },
+  {
+    "apt": "apophenia-bin 1.0+ds-10 "
+  },
+  {
+    "apt": "apophenia-doc 1.0+ds-10 "
+  },
+  {
+    "apt": "apostrophe 3.2-3 "
+  },
+  {
+    "apt": "apparix 11-062-3 "
+  },
+  {
+    "apt": "apparmor-notify 4.1.0-1 "
+  },
+  {
+    "apt": "apparmor-profiles-extra 1.35 "
+  },
+  {
+    "apt": "apparmor-profiles 4.1.0-1 "
+  },
+  {
+    "apt": "apparmor-utils 4.1.0-1 "
+  },
+  {
+    "apt": "apparmor,now 4.1.0-1  [insted,automatic]"
+  },
+  {
+    "apt": "appmenu-gtk-module-common 25.04-1 "
+  },
+  {
+    "apt": "appmenu-gtk3-module 25.04-1 "
+  },
+  {
+    "apt": "appmenu-registrar 25.04-1 "
+  },
+  {
+    "apt": "apprise 1.9.3-1 "
+  },
+  {
+    "apt": "approx 5.13-1+b5 "
+  },
+  {
+    "apt": "appstream-compose 1.0.5-1 "
+  },
+  {
+    "apt": "appstream-doc 1.0.5-1 "
+  },
+  {
+    "apt": "appstream-generator 0.9.1-1+b3 "
+  },
+  {
+    "apt": "appstream-glib-doc 0.8.3-1 "
+  },
+  {
+    "apt": "appstream-util 0.8.3-1 "
+  },
+  {
+    "apt": "appstream,now 1.0.5-1  [insted,automatic]"
+  },
+  {
+    "apt": "apriltag 3.4.2-1+b2 "
+  },
+  {
+    "apt": "aprsdigi 3.11.0-1 "
+  },
+  {
+    "apt": "aprx 2.9.1-3 "
+  },
+  {
+    "apt": "apsfilter 7.2.6-5 "
+  },
+  {
+    "apt": "apt-build 0.12.51 "
+  },
+  {
+    "apt": "apt-cacher-ng 3.7.5-1 "
+  },
+  {
+    "apt": "apt-cacher 1.7.31 "
+  },
+  {
+    "apt": "apt-config-auto-update 2.2 "
+  },
+  {
+    "apt": "apt-config-icons-hidpi 1.0.5-1 "
+  },
+  {
+    "apt": "apt-config-icons-large-hidpi 1.0.5-1 "
+  },
+  {
+    "apt": "apt-config-icons-large 1.0.5-1 "
+  },
+  {
+    "apt": "apt-config-icons,now 1.0.5-1  [installed,automatic]"
+  },
+  {
+    "apt": "apt-cudf 7.0.0-6+b1 "
+  },
+  {
+    "apt": "apt-dater-host 1.0.1-6 "
+  },
+  {
+    "apt": "apt-dater 1.0.4-8+b2 "
+  },
+  {
+    "apt": "apt-doc,stable-security 3.0.4 "
+  },
+  {
+    "apt": "apt-eatmydata 1 "
+  },
+  {
+    "apt": "apt-file 3.3 "
+  },
+  {
+    "apt": "apt-forktracer 0.11 "
+  },
+  {
+    "apt": "apt-listbugs 0.1.47 "
+  },
+  {
+    "apt": "apt-listchanges 4.8 "
+  },
+  {
+    "apt": "apt-listdifferences 1.20230122 "
+  },
+  {
+    "apt": "apt-mirror2-backports 16-1~bpo13+1 "
+  },
+  {
+    "apt": "apt-mirror 0.5.4-2 "
+  },
+  {
+    "apt": "apt-move 4.2.27-7+b1 "
+  },
+  {
+    "apt": "apt-offline-gui 1.8.6-1 "
+  },
+  {
+    "apt": "apt-offline 1.8.6-1 "
+  },
+  {
+    "apt": "apt-rdepends 1.3.0-10 "
+  },
+  {
+    "apt": "apt-show-source 0.11+nmu1 "
+  },
+  {
+    "apt": "apt-show-versions 0.22.15+nmu1 "
+  },
+  {
+    "apt": "apt-src 0.25.5 "
+  },
+  {
+    "apt": "apt-transport-https,stable-security 3.0.4 "
+  },
+  {
+    "apt": "apt-transport-s3 2.2.1-1 "
+  },
+  {
+    "apt": "apt-transport-tor 0.5 "
+  },
+  {
+    "apt": "apt-utils,stable-security 3.0.4  [upgradable from: 3.0.3]"
+  },
+  {
+    "apt": "apt-venv 1.0.0-6 "
+  },
+  {
+    "apt": "apt,stable-security 3.0.4  [upgradable from: 3.0.3]"
+  },
+  {
+    "apt": "apticron-systemd 1.2.10 "
+  },
+  {
+    "apt": "apticron 1.2.10 "
+  },
+  {
+    "apt": "aptitude-common 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-cs 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-en 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-es 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-fi 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-fr 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-it 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-ja 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-nl 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-doc-ru 0.8.13-7 "
+  },
+  {
+    "apt": "aptitude-robot 1.5.5-1.1 "
+  },
+  {
+    "apt": "aptitude 0.8.13-7 "
+  },
+  {
+    "apt": "aptly-api 1.6.1+ds1-3 "
+  },
+  {
+    "apt": "aptly-publisher 0.12.12-1 "
+  },
+  {
+    "apt": "aptly 1.6.1+ds1-3 "
+  },
+  {
+    "apt": "apulse 0.1.13-2+b3 "
+  },
+  {
+    "apt": "apvlv 0.7.0-final-1 "
+  },
+  {
+    "apt": "apwal 0.4.5-1.3 "
+  },
+  {
+    "apt": "aqbanking-tools 6.6.0-1 "
+  },
+  {
+    "apt": "aqemu 0.9.2-5 "
+  },
+  {
+    "apt": "arachne-pnr-chipdb 0.1+20190728gitc40fb22-3 "
+  },
+  {
+    "apt": "arachne-pnr 0.1+20190728gitc40fb22-3 "
+  },
+  {
+    "apt": "aragorn 1.2.41-3 "
+  },
+  {
+    "apt": "arandr 0.1.11-2 "
+  },
+  {
+    "apt": "aranym 1.1.0-3 "
+  },
+  {
+    "apt": "aravis-tools-cli 0.8.34-1 "
+  },
+  {
+    "apt": "aravis-tools 0.8.34-1 "
+  },
+  {
+    "apt": "arc-kde 20220908-3 "
+  },
+  {
+    "apt": "arc-theme 20221218-1 "
+  },
+  {
+    "apt": "arc 5.21q-15 "
+  },
+  {
+    "apt": "arch-inst-scripts 28-1 all"
+  },
+  {
+    "apt": "arch-test 0.22-1 "
+  },
+  {
+    "apt": "architecture-properties 0.2.6 "
+  },
+  {
+    "apt": "archivemount 1b-1 "
+  },
+  {
+    "apt": "archlinux-keyring 0~20260420-1~deb13u1 "
+  },
+  {
+    "apt": "archmage 1:0.4.2.1-3 "
+  },
+  {
+    "apt": "arctica-greeter-guest-session 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-remote-logon 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian-ceratopsian 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian-emerald 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian-futureprototype 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian-homeworld 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian-softwaves 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter-theme-debian 0.99.9.4-1 "
+  },
+  {
+    "apt": "arctica-greeter 0.99.9.4-1 "
+  },
+  {
+    "apt": "arden 1.0-6 "
+  },
+  {
+    "apt": "ardentryst 1.71-11 "
+  },
+  {
+    "apt": "ardour-data 1:8.12.0+ds-1 "
+  },
+  {
+    "apt": "ardour-lv2-plugins 1:8.12.0+ds-1 "
+  },
+  {
+    "apt": "ardour-video-timeline 1:8.12.0+ds-1 "
+  },
+  {
+    "apt": "ardour 1:8.12.0+ds-1 "
+  },
+  {
+    "apt": "arduino-builder 1.3.25-5+b2 "
+  },
+  {
+    "apt": "arduino-core-avr 1.8.7+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "arduino-ctags 5.8-arduino11-3 "
+  },
+  {
+    "apt": "arduino-mighty-1284p 1-5 "
+  },
+  {
+    "apt": "arduino-mk 1.5.2-2.1 "
+  },
+  {
+    "apt": "arduino 2:1.8.19+dfsg1-3 "
+  },
+  {
+    "apt": "arename 4.1-1 "
+  },
+  {
+    "apt": "ares 134+dfsg-1+b1 "
+  },
+  {
+    "apt": "argagg-dev-doc 0.4.7-2 "
+  },
+  {
+    "apt": "argagg-dev 0.4.7-2 "
+  },
+  {
+    "apt": "argon2 0~20190702+dfsg-4+b2 "
+  },
+  {
+    "apt": "argus-client 1:5.0.2+git20250321.41f65e2-2 "
+  },
+  {
+    "apt": "argus-server 2:5.0.2-3 "
+  },
+  {
+    "apt": "argyll-doc 3.3.0+repack-1 "
+  },
+  {
+    "apt": "argyll-ref 3.3.0+repack-1 "
+  },
+  {
+    "apt": "argyll 3.3.0+repack-1 "
+  },
+  {
+    "apt": "aria2 1.37.0+debian-3 "
+  },
+  {
+    "apt": "arianna 25.04.0-1 "
+  },
+  {
+    "apt": "ariba 2.14.7+ds-7+b1 "
+  },
+  {
+    "apt": "ario-common 1.6-1.4 "
+  },
+  {
+    "apt": "ario 1.6-1.4 "
+  },
+  {
+    "apt": "arj 3.10.22-28 "
+  },
+  {
+    "apt": "arjun 2.2.7-1 "
+  },
+  {
+    "apt": "ark 4:25.04.3-1 "
+  },
+  {
+    "apt": "arm-trusted-firmware-tools 2.12.1+dfsg-1 "
+  },
+  {
+    "apt": "armagetronad-common 0.2.9.1.1-1 "
+  },
+  {
+    "apt": "armagetronad-dedicated 0.2.9.1.1-1+b2 "
+  },
+  {
+    "apt": "armagetronad 0.2.9.1.1-1+b2 "
+  },
+  {
+    "apt": "armnn-latest- 23.08-5 "
+  },
+  {
+    "apt": "armnn-latest-ref 23.08-5 "
+  },
+  {
+    "apt": "arno-iptables-firew 2.1.2a-3 all"
+  },
+  {
+    "apt": "arp-scan 1.10.0-2+b1 "
+  },
+  {
+    "apt": "arpalert 2.0.12-6+b2 "
+  },
+  {
+    "apt": "arping 2.25-1 "
+  },
+  {
+    "apt": "arpon 3.0-ng+dfsg1-5+b1 "
+  },
+  {
+    "apt": "arptables 0.0.5-5 "
+  },
+  {
+    "apt": "arpwatch 2.1a15-9 "
+  },
+  {
+    "apt": "arqiver 0.9.0-1+b2 "
+  },
+  {
+    "apt": "array-info 0.16-11 "
+  },
+  {
+    "apt": "art-nextgen-simulation-tools-profiles 20160605+dfsg-5 "
+  },
+  {
+    "apt": "art-nextgen-simulation-tools 20160605+dfsg-5+b1 "
+  },
+  {
+    "apt": "artemis 18.2.0+dfsg-4 "
+  },
+  {
+    "apt": "artfastqgenerator-doc 0.0.20150519-5 "
+  },
+  {
+    "apt": "artfastqgenerator-examples 0.0.20150519-5 "
+  },
+  {
+    "apt": "artfastqgenerator 0.0.20150519-5 "
+  },
+  {
+    "apt": "artha 1.0.5-5 "
+  },
+  {
+    "apt": "artikulate 4:25.04.0-1 "
+  },
+  {
+    "apt": "as31 2.3.1-12 "
+  },
+  {
+    "apt": "asahi-bless 0.4.2-6 "
+  },
+  {
+    "apt": "asahi-btsync 0.2.4-7 "
+  },
+  {
+    "apt": "asahi-fwextract 0.7.8-2 "
+  },
+  {
+    "apt": "asahi-nvram 0.2.3-6 "
+  },
+  {
+    "apt": "asahi-scripts 20250130-3+deb13u2 "
+  },
+  {
+    "apt": "asahi-wifisync 0.2.2-6 "
+  },
+  {
+    "apt": "asc-data 2.6.1.0-9 "
+  },
+  {
+    "apt": "asc-music 1.3-6 "
+  },
+  {
+    "apt": "asc 2.6.1.0-9+b8 "
+  },
+  {
+    "apt": "ascd 0.13.2-9 "
+  },
+  {
+    "apt": "ascdc 0.3-15.1+deb13u1 "
+  },
+  {
+    "apt": "ascii-patrol 1.7+dfsg-1+b1 "
+  },
+  {
+    "apt": "ascii2binary 2.14-1.1+b1 "
+  },
+  {
+    "apt": "ascii 3.18-5 "
+  },
+  {
+    "apt": "asciiart 0.3.0-3 "
+  },
+  {
+    "apt": "asciidoc-base 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoc-common 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoc-dblatex 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoc-fop 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoc-tests 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoc 10.2.1-1 "
+  },
+  {
+    "apt": "asciidoctor-doc 2.0.23-1 "
+  },
+  {
+    "apt": "asciidoctor 2.0.23-1 "
+  },
+  {
+    "apt": "asciijump 1.0.2~beta-11 "
+  },
+  {
+    "apt": "asciinema 2.4.0-1 "
+  },
+  {
+    "apt": "asclock-themes 2.0.12-35 "
+  },
+  {
+    "apt": "asclock 2.0.12-35 "
+  },
+  {
+    "apt": "asdftool 4.1.0-2 "
+  },
+  {
+    "apt": "ase 3.24.0-1 "
+  },
+  {
+    "apt": "aseqjoy 0.0.2-1+b2 "
+  },
+  {
+    "apt": "asfsmd 1.4.1-2 "
+  },
+  {
+    "apt": "asl-doc 0.1.7-4.1 "
+  },
+  {
+    "apt": "asl-tools 0.1.7-4.1+b5 "
+  },
+  {
+    "apt": "asmail 2.1-7+b2 "
+  },
+  {
+    "apt": "asmc-linux 0.0~git20250329.4ee70bd+ds-2 "
+  },
+  {
+    "apt": "asmixer 0.5-16.1+deb13u1 "
+  },
+  {
+    "apt": "asmon 0.71-8.1 "
+  },
+  {
+    "apt": "asn1c-doc 0.9.28+dfsg-5 "
+  },
+  {
+    "apt": "asn1c 0.9.28+dfsg-5 "
+  },
+  {
+    "apt": "asn 0.78.0-1 "
+  },
+  {
+    "apt": "asncounter-backports 0.7.0~bpo13+1 "
+  },
+  {
+    "apt": "aspcud 1:1.9.6-2 "
+  },
+  {
+    "apt": "aspectc++ 1:2.3+git20241211-1 "
+  },
+  {
+    "apt": "aspectj-doc 1.9.6-1 "
+  },
+  {
+    "apt": "aspectj 1.9.6-1 "
+  },
+  {
+    "apt": "aspell-am 0.03-1-5.2 "
+  },
+  {
+    "apt": "aspell-ar-large 1.2-0-5 "
+  },
+  {
+    "apt": "aspell-ar 0.0.20060329-6 "
+  },
+  {
+    "apt": "aspell-bg 4.1-7.1 "
+  },
+  {
+    "apt": "aspell-bn 1:0.01.1-1-5 "
+  },
+  {
+    "apt": "aspell-br 0.50-2-11 "
+  },
+  {
+    "apt": "aspell-ca 0.20111230b-14 "
+  },
+  {
+    "apt": "aspell-cs 0.51.0-1.3 "
+  },
+  {
+    "apt": "aspell-cy 0.50-3-8 "
+  },
+  {
+    "apt": "aspell-da 1.6.36-17 "
+  },
+  {
+    "apt": "aspell-de-1901 1:2-39 "
+  },
+  {
+    "apt": "aspell-de 20161207-15 "
+  },
+  {
+    "apt": "aspell-doc 0.60.8.1-4 "
+  },
+  {
+    "apt": "aspell-el 0.50-3-8 "
+  },
+  {
+    "apt": "aspell-en,now 2020.12.07-0-1  [installed,automatic]"
+  },
+  {
+    "apt": "aspell-eo-cx7 3.7-2 "
+  },
+  {
+    "apt": "aspell-eo 3.7-2 "
+  },
+  {
+    "apt": "aspell-es 1.11-20 "
+  },
+  {
+    "apt": "aspell-et 1:20030606-32 "
+  },
+  {
+    "apt": "aspell-eu 3.0.20070215-2 "
+  },
+  {
+    "apt": "aspell-fa 0.11-0-4 "
+  },
+  {
+    "apt": "aspell-fo 0.4.2+repack1-5 "
+  },
+  {
+    "apt": "aspell-fr 0.50-3-9 "
+  },
+  {
+    "apt": "aspell-ga 0.50-4-6 "
+  },
+  {
+    "apt": "aspell-gl-minimos 0.5-48 "
+  },
+  {
+    "apt": "aspell-gu 0.03-0-12 "
+  },
+  {
+    "apt": "aspell-he 1.0-0-8.1 "
+  },
+  {
+    "apt": "aspell-hi 0.02-9 "
+  },
+  {
+    "apt": "aspell-hr 0.51-6.1 "
+  },
+  {
+    "apt": "aspell-hsb 0.02.0-2 "
+  },
+  {
+    "apt": "aspell-hu 0.99.4.2-0-5 "
+  },
+  {
+    "apt": "aspell-hy 0.10.0-0-3.2 "
+  },
+  {
+    "apt": "aspell-is 0.51.1-0-2 "
+  },
+  {
+    "apt": "aspell-it 2.4-20070901-0-4 "
+  },
+  {
+    "apt": "aspell-kk 0.2-3 "
+  },
+  {
+    "apt": "aspell-kn 0.01-3-3 "
+  },
+  {
+    "apt": "aspell-ku 0.20-0-8 "
+  },
+  {
+    "apt": "aspell-lt 1.3.2-3 "
+  },
+  {
+    "apt": "aspell-lv 0.9.6-12 "
+  },
+  {
+    "apt": "aspell-ml 0.04-1-10 "
+  },
+  {
+    "apt": "aspell-mr 0.10-12 "
+  },
+  {
+    "apt": "aspell-nl 1:2.20.19+1-3 "
+  },
+  {
+    "apt": "aspell-no 2.2-4 "
+  },
+  {
+    "apt": "aspell-or 0.03-1-8 "
+  },
+  {
+    "apt": "aspell-pa 0.01-1-7 "
+  },
+  {
+    "apt": "aspell-pl 20250101-1 "
+  },
+  {
+    "apt": "aspell-pt-br 20131030-19 "
+  },
+  {
+    "apt": "aspell-pt-pt 20220621-1 "
+  },
+  {
+    "apt": "aspell-pt 1.10 "
+  },
+  {
+    "apt": "aspell-ro 3.3.10-1 "
+  },
+  {
+    "apt": "aspell-ru 0.99g5-30 "
+  },
+  {
+    "apt": "aspell-sk 1:25.2.3-1+2.04+ds.9 "
+  },
+  {
+    "apt": "aspell-sl 0.60-4.1 "
+  },
+  {
+    "apt": "aspell-sv 0.51-0-4 "
+  },
+  {
+    "apt": "aspell-ta 20040424-1-4 "
+  },
+  {
+    "apt": "aspell-te 0.01-2-7 "
+  },
+  {
+    "apt": "aspell-tl 0.4-0-22 "
+  },
+  {
+    "apt": "aspell-uk 1.8.0+dfsg-1 "
+  },
+  {
+    "apt": "aspell-uz 0.6.0-4 "
+  },
+  {
+    "apt": "aspell,now 0.60.8.1-4  [insted,automatic]"
+  },
+  {
+    "apt": "aspic 2.00+dfsg-4 "
+  },
+  {
+    "apt": "asql 1.7-1 "
+  },
+  {
+    "apt": "assembly-stats 1.0.1+ds-6 "
+  },
+  {
+    "apt": "assemblytics 1.2.1+dfsg-2 "
+  },
+  {
+    "apt": "assetfinder 0.1.1-1+b10 "
+  },
+  {
+    "apt": "assimp-testmodels 5.4.3+ds-2 "
+  },
+  {
+    "apt": "assimp-utils 5.4.3+ds-2 "
+  },
+  {
+    "apt": "assistant-qt6 6.8.2-5 "
+  },
+  {
+    "apt": "astap-cli 2024.05.01-1 "
+  },
+  {
+    "apt": "astap 2024.05.01-1 "
+  },
+  {
+    "apt": "astcenc 5.2.0+ds-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-en-g722 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-en-gsm 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-en-wav 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-en 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-es-g722 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-es-gsm 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-es-wav 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-es 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-fr-g722 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-fr-gsm 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-fr-wav 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-fr 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-it-g722 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-it-gsm 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-it-wav 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-it 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-ru-g722 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-ru-gsm 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-ru-wav 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-core-sounds-ru 1.6.1-1 "
+  },
+  {
+    "apt": "asterisk-moh-opsound-g722 2.03-1.1 "
+  },
+  {
+    "apt": "asterisk-moh-opsound-gsm 2.03-1.1 "
+  },
+  {
+    "apt": "asterisk-moh-opsound-wav 2.03-1.1 "
+  },
+  {
+    "apt": "asterisk-prompt-de 2.0-1.3 "
+  },
+  {
+    "apt": "asterisk-prompt-es-co 0.20070403-4 "
+  },
+  {
+    "apt": "asterisk-prompt-fr-armelle 20070613-3 "
+  },
+  {
+    "apt": "asterisk-prompt-it-menardi-alaw 1:1.4.22+mm20110907-3.2 "
+  },
+  {
+    "apt": "asterisk-prompt-it-menardi-gsm 1:1.4.22+mm20110907-3.2 "
+  },
+  {
+    "apt": "asterisk-prompt-it-menardi-wav 1:1.4.22+mm20110907-3.2 "
+  },
+  {
+    "apt": "asterisk-prompt-it-menardi 1:1.4.22+mm20110907-3.2 "
+  },
+  {
+    "apt": "astro- 5.0 all"
+  },
+  {
+    "apt": "astro-catalogs 5.0 "
+  },
+  {
+    "apt": "astro-datareduction 5.0 "
+  },
+  {
+    "apt": "astro-development 5.0 "
+  },
+  {
+    "apt": "astro-education 5.0 "
+  },
+  {
+    "apt": "astro-frameworks 5.0 "
+  },
+  {
+    "apt": "astro-gdl 5.0 "
+  },
+  {
+    "apt": "astro-iraf 5.0 "
+  },
+  {
+    "apt": "astro-java 5.0 "
+  },
+  {
+    "apt": "astro-publication 5.0 "
+  },
+  {
+    "apt": "astro-python3 5.0 "
+  },
+  {
+    "apt": "astro-radioastronomy 5.0 "
+  },
+  {
+    "apt": "astro-simulation 5.0 "
+  },
+  {
+    "apt": "astro-tasks 5.0 "
+  },
+  {
+    "apt": "astro-tcltk 5.0 "
+  },
+  {
+    "apt": "astro-telescopecontrol 5.0 "
+  },
+  {
+    "apt": "astro-tools 5.0 "
+  },
+  {
+    "apt": "astro-viewers 5.0 "
+  },
+  {
+    "apt": "astro-virtual-observatory 5.0 "
+  },
+  {
+    "apt": "astroid 0.16+20240629-1 "
+  },
+  {
+    "apt": "astromatic 1.3 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-07-bigendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-07-littleendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-07 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-08-bigendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-08-littleendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-08 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-09-bigendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-09-littleendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-09 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-10-19-bigendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-10-19-littleendian 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2-10-19 2-5 "
+  },
+  {
+    "apt": "astrometry-data-tycho2 2-5 "
+  },
+  {
+    "apt": "astrometry.net 0.97+dfsg-2 "
+  },
+  {
+    "apt": "astronomical-almanac 5.6-8 "
+  },
+  {
+    "apt": "astropy-utils 7.0.1-3 "
+  },
+  {
+    "apt": "astyle 3.1-3+b3 "
+  },
+  {
+    "apt": "asunder 3.0.1+ds-1+b1 "
+  },
+  {
+    "apt": "asused 3.72-14 "
+  },
+  {
+    "apt": "asylum-data 0.3.2-4 "
+  },
+  {
+    "apt": "asylum 0.3.2-4 "
+  },
+  {
+    "apt": "asymptote-doc 3.02+ds-1 "
+  },
+  {
+    "apt": "asymptote-x11 3.02+ds-1 "
+  },
+  {
+    "apt": "asymptote 3.02+ds-1 "
+  },
+  {
+    "apt": "at-spi2-common 2.56.2-1+deb13u2  [upgradable from: 2.56.2-1]"
+  },
+  {
+    "apt": "at-spi2-core 2.56.2-1+deb13u2  [upgradable from: 2.56.2-1]"
+  },
+  {
+    "apt": "at-spi2-doc 2.56.2-1+deb13u2 "
+  },
+  {
+    "apt": "at 3.2.5-2.2 "
+  },
+  {
+    "apt": "atac 0~20150903+r2013-9+b1 "
+  },
+  {
+    "apt": "atalkd,stable-security 4.2.3~ds-1+deb13u2 "
+  },
+  {
+    "apt": "atanks-data 6.6~dfsg-1 "
+  },
+  {
+    "apt": "atanks 6.6~dfsg-1+b1 "
+  },
+  {
+    "apt": "ataqv 1.3.1+ds-2+b2 "
+  },
+  {
+    "apt": "atdts 2.16.0-2+b1 "
+  },
+  {
+    "apt": "atf-sh 0.22-3 "
+  },
+  {
+    "apt": "atftp 0.8.0-8 "
+  },
+  {
+    "apt": "atftpd 0.8.0-8 "
+  },
+  {
+    "apt": "atheme-services-contrib 7.2.12-2 "
+  },
+  {
+    "apt": "atheme-services 7.2.12-2 "
+  },
+  {
+    "apt": "athena-jot 9.0-8+b1 "
+  },
+  {
+    "apt": "atlc-examples 4.6.1-6 "
+  },
+  {
+    "apt": "atlc 4.6.1-6 "
+  },
+  {
+    "apt": "atm-tools 1:2.5.1-7 "
+  },
+  {
+    "apt": "atom4 4.1-9+b1 "
+  },
+  {
+    "apt": "atomes-data 1.1.17-1 "
+  },
+  {
+    "apt": "atomes 1.1.17-1 "
+  },
+  {
+    "apt": "atomicparsley 20240608.083822.1ed9031-1 "
+  },
+  {
+    "apt": "atomix-data 44.0-4 "
+  },
+  {
+    "apt": "atomix 44.0-4 "
+  },
+  {
+    "apt": "atool 0.39.0-14 "
+  },
+  {
+    "apt": "atop 2.11.1-3 "
+  },
+  {
+    "apt": "atril-common,stable-security 1.26.2-4+deb13u1 "
+  },
+  {
+    "apt": "atril,stable-security 1.26.2-4+deb13u1 "
+  },
+  {
+    "apt": "atropos 1.1.32+dfsg-2+b2 "
+  },
+  {
+    "apt": "ats2-lang 0.4.2-3 "
+  },
+  {
+    "apt": "attest-tool-backports 0.6.0-1~bpo13+1 "
+  },
+  {
+    "apt": "attr 1:2.5.2-3 "
+  },
+  {
+    "apt": "atuin 18.6.1-1+b1 "
+  },
+  {
+    "apt": "aubio-tools 0.4.9-4.7+b2 "
+  },
+  {
+    "apt": "auctex 13.2-1.1 "
+  },
+  {
+    "apt": "audacious-dev 4.4.2-1 "
+  },
+  {
+    "apt": "audacious-plugins-data 4.4.2-2 "
+  },
+  {
+    "apt": "audacious-plugins 4.4.2-2+b1 "
+  },
+  {
+    "apt": "audacious 4.4.2-1 "
+  },
+  {
+    "apt": "audacity-data 3.7.3+dfsg-1 "
+  },
+  {
+    "apt": "audacity 3.7.3+dfsg-1 "
+  },
+  {
+    "apt": "audiofile-tools 0.3.6-7+b1 "
+  },
+  {
+    "apt": "audiolink 0.05-4 "
+  },
+  {
+    "apt": "audispd-plugins 1:4.0.2-2+deb13u1 "
+  },
+  {
+    "apt": "auditd 1:4.0.2-2+deb13u1 "
+  },
+  {
+    "apt": "audmes 2025.04.05-1 "
+  },
+  {
+    "apt": "audtty 0.1.12-6 "
+  },
+  {
+    "apt": "augeas-doc 1.14.1-1.1~deb13u1 "
+  },
+  {
+    "apt": "augeas-lenses 1.14.1-1.1~deb13u1 "
+  },
+  {
+    "apt": "augeas-tools 1.14.1-1.1~deb13u1 "
+  },
+  {
+    "apt": "augur 24.4.0-1 "
+  },
+  {
+    "apt": "augustus-data 3.5.0+dfsg-5 "
+  },
+  {
+    "apt": "augustus-doc 3.5.0+dfsg-5 "
+  },
+  {
+    "apt": "augustus 3.5.0+dfsg-5 "
+  },
+  {
+    "apt": "aumix-common 2.9.1-7.1 "
+  },
+  {
+    "apt": "aumix 2.9.1-7.1 "
+  },
+  {
+    "apt": "auralquiz 1.0.0-4 "
+  },
+  {
+    "apt": "austin 3.7.0-4 "
+  },
+  {
+    "apt": "ausweisapp2 2.3.1-1 "
+  },
+  {
+    "apt": "ausweisapp 2.3.1-1 "
+  },
+  {
+    "apt": "authbind 2.2.0 "
+  },
+  {
+    "apt": "authprogs 0.7.5-2 "
+  },
+  {
+    "apt": "authselect 1.5.0-1 "
+  },
+  {
+    "apt": "auto-07p 0.9.2+dfsg-3.1 "
+  },
+  {
+    "apt": "auto-apt-proxy 16.8+deb13u2 "
+  },
+  {
+    "apt": "auto-complete-el 1.5.1-0.3 "
+  },
+  {
+    "apt": "auto-editor 26.3.1+ds-1 "
+  },
+  {
+    "apt": "auto-inst-el 1.58-1.1 all"
+  },
+  {
+    "apt": "auto-multiple-choice-common 1.7.0-3 "
+  },
+  {
+    "apt": "auto-multiple-choice-doc-pdf 1.7.0-3 "
+  },
+  {
+    "apt": "auto-multiple-choice-doc 1.7.0-3 "
+  },
+  {
+    "apt": "auto-multiple-choice 1.7.0-3 "
+  },
+  {
+    "apt": "autobahn-cpp-dev 17.5.1+git7cc5d37-4 "
+  },
+  {
+    "apt": "autobahn-cpp-doc 17.5.1+git7cc5d37-4 "
+  },
+  {
+    "apt": "autoclass 3.3.6.dfsg.2-2 "
+  },
+  {
+    "apt": "autoconf-archive 20220903-3 "
+  },
+  {
+    "apt": "autoconf-dickey 2.52+20250126-1 "
+  },
+  {
+    "apt": "autoconf-doc 2.72-3.1 "
+  },
+  {
+    "apt": "autoconf2.69 2.69-3.1 "
+  },
+  {
+    "apt": "autoconf 2.72-3.1 "
+  },
+  {
+    "apt": "autocutsel 0.10.1-1+b1 "
+  },
+  {
+    "apt": "autodep8 0.29 "
+  },
+  {
+    "apt": "autodia 2.14-5 "
+  },
+  {
+    "apt": "autodir 0.99.9-18+b1 "
+  },
+  {
+    "apt": "autodock-getdata 4.2.6-9 "
+  },
+  {
+    "apt": "autodock-test 4.2.6-9 "
+  },
+  {
+    "apt": "autodock-vina 1.2.7-1 "
+  },
+  {
+    "apt": "autodock 4.2.6-9 "
+  },
+  {
+    "apt": "autofdo 0.19-3+b1 "
+  },
+  {
+    "apt": "autoflake 2.3.1-2 "
+  },
+  {
+    "apt": "autofs-hesiod 5.1.9-1.2+b1 "
+  },
+  {
+    "apt": "autofs-ldap 5.1.9-1.2+b1 "
+  },
+  {
+    "apt": "autofs 5.1.9-1.2+b1 "
+  },
+  {
+    "apt": "autogen-doc 1:5.18.16-7 "
+  },
+  {
+    "apt": "autogen 1:5.18.16-7 "
+  },
+  {
+    "apt": "autogrid-test 4.2.6-9 "
+  },
+  {
+    "apt": "autogrid 4.2.6-9 "
+  },
+  {
+    "apt": "autoimport 1.6.0-2 "
+  },
+  {
+    "apt": "autojump 22.5.1-1.1 "
+  },
+  {
+    "apt": "autokey-common 0.96.0-1 "
+  },
+  {
+    "apt": "autokey-gtk 0.96.0-1 "
+  },
+  {
+    "apt": "autokey-qt 0.96.0-1 "
+  },
+  {
+    "apt": "autolog 0.42.1-2 "
+  },
+  {
+    "apt": "automake 1:1.17-4 "
+  },
+  {
+    "apt": "automysqlbackup 2.6+debian.4-4 "
+  },
+  {
+    "apt": "autopkgtest 5.49 "
+  },
+  {
+    "apt": "autopoint 0.23.1-2 "
+  },
+  {
+    "apt": "autopostgresqlbackup 2.5-1 "
+  },
+  {
+    "apt": "autoproject 0.20-15 "
+  },
+  {
+    "apt": "autopsy 2.24-6 "
+  },
+  {
+    "apt": "autoradio 3.6.4-1 "
+  },
+  {
+    "apt": "autorandr 1.15-1 "
+  },
+  {
+    "apt": "autorenamer 0.6-2 "
+  },
+  {
+    "apt": "autorevision 1.22-2 "
+  },
+  {
+    "apt": "autossh 1.4g-1+b1 "
+  },
+  {
+    "apt": "autosuspend 7.2.0-1 "
+  },
+  {
+    "apt": "autotalent 0.2-6 "
+  },
+  {
+    "apt": "autotiling 1.9.3-1 "
+  },
+  {
+    "apt": "autotools-dev 20240727.1 "
+  },
+  {
+    "apt": "auxilium 0.0.26 "
+  },
+  {
+    "apt": "ava 5.3.1+dfsg+~cs46.3.10-3 "
+  },
+  {
+    "apt": "avahi-autoipd 0.8-16 "
+  },
+  {
+    "apt": "avahi-daemon,now 0.8-16  [insted,automatic]"
+  },
+  {
+    "apt": "avahi-discover 0.8-16 "
+  },
+  {
+    "apt": "avahi-dnsconfd 0.8-16 "
+  },
+  {
+    "apt": "avahi-ui-utils 0.8-16 "
+  },
+  {
+    "apt": "avahi-utils 0.8-16 "
+  },
+  {
+    "apt": "avarice 2.14+svn427-2 "
+  },
+  {
+    "apt": "avce00 2.0.0-10 "
+  },
+  {
+    "apt": "avfs 1.2.0-2 "
+  },
+  {
+    "apt": "aview 1.3.0rc1-11 "
+  },
+  {
+    "apt": "avldrums.lv2-soundfont 0.7.3-1 "
+  },
+  {
+    "apt": "avldrums.lv2 0.7.3-1 "
+  },
+  {
+    "apt": "avogadro-utils 1.100.0-1 "
+  },
+  {
+    "apt": "avogadro 1.100.0-2 "
+  },
+  {
+    "apt": "avr-evtd 1.7.7-5 "
+  },
+  {
+    "apt": "avr-libc 1:2.2.1-1 "
+  },
+  {
+    "apt": "avra 1.4.2+dfsg-1 "
+  },
+  {
+    "apt": "avrdude-doc 7.1+dfsg-3 "
+  },
+  {
+    "apt": "avrdude 7.1+dfsg-3+b2 "
+  },
+  {
+    "apt": "avro-bin 1.12.0-3 "
+  },
+  {
+    "apt": "avrp 1.0beta3-8 "
+  },
+  {
+    "apt": "awardeco 0.2-7 "
+  },
+  {
+    "apt": "away 0.9.5+ds-0+nmu2+b2 "
+  },
+  {
+    "apt": "awesome-doc 4.3-7 "
+  },
+  {
+    "apt": "awesome-extra 2023010601 "
+  },
+  {
+    "apt": "awesome 4.3-7+b2 "
+  },
+  {
+    "apt": "awf-gtk3 2.9.0-1 "
+  },
+  {
+    "apt": "awf-gtk4 2.9.0-1 "
+  },
+  {
+    "apt": "awffull 3.10.2-10+deb13u2 "
+  },
+  {
+    "apt": "awit-dbackup 0.0.22-1.1 "
+  },
+  {
+    "apt": "awl-doc 0.64-1.1 "
+  },
+  {
+    "apt": "aws-nuke 2.16.0-1+b19 "
+  },
+  {
+    "apt": "awscli 2.23.6-1 "
+  },
+  {
+    "apt": "awstats 7.9-1+deb13u2 "
+  },
+  {
+    "apt": "ax25-apps 0.0.8-rc5+git20230513+afc4a5f-3 "
+  },
+  {
+    "apt": "ax25-tools 0.0.10-rc5+git20230513+d3e6d4f-3 "
+  },
+  {
+    "apt": "ax25-xtools 0.0.10-rc5+git20230513+d3e6d4f-3 "
+  },
+  {
+    "apt": "ax25mail-utils 0.15-1+b1 "
+  },
+  {
+    "apt": "axe-demultiplexer 0.3.3+dfsg-4+b1 "
+  },
+  {
+    "apt": "axel 2.17.14-2 "
+  },
+  {
+    "apt": "axfrdns 1:1.05-22 "
+  },
+  {
+    "apt": "axiom-databases 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-doc 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-graphics-data 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-graphics 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-hypertex-data 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-hypertex 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-source 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-test 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom-tex 20210105dp1-1 "
+  },
+  {
+    "apt": "axiom 20210105dp1-1 "
+  },
+  {
+    "apt": "axmail 2.13-1 "
+  },
+  {
+    "apt": "ayatana-greeter-badges 0.3-1 "
+  },
+  {
+    "apt": "ayatana-indicator-a11y 25.4.0-1 "
+  },
+  {
+    "apt": "ayatana-indicator-application 22.2.0-2 "
+  },
+  {
+    "apt": "ayatana-indicator-bluetooth 24.5.0-3 "
+  },
+  {
+    "apt": "ayatana-indicator-common 0.9.11-2 "
+  },
+  {
+    "apt": "ayatana-indicator-datetime-common 25.4.0-2 "
+  },
+  {
+    "apt": "ayatana-indicator-datetime 25.4.0-2 "
+  },
+  {
+    "apt": "ayatana-indicator-display 24.5.2-1 "
+  },
+  {
+    "apt": "ayatana-indicator-keyboard 24.7.2-5 "
+  },
+  {
+    "apt": "ayatana-indicator-messages 24.5.1-1 "
+  },
+  {
+    "apt": "ayatana-indicator-notifications 23.10.1-1 "
+  },
+  {
+    "apt": "ayatana-indicator-power 24.5.2-1 "
+  },
+  {
+    "apt": "ayatana-indicator-printers 23.10.1-2 "
+  },
+  {
+    "apt": "ayatana-indicator-session 24.5.1-2 "
+  },
+  {
+    "apt": "ayatana-indicator-sound 24.5.2-1 "
+  },
+  {
+    "apt": "ayatana-settings 24.8.27-1 "
+  },
+  {
+    "apt": "ayatana-webmail 24.5.17+dfsg-1 "
+  },
+  {
+    "apt": "azote 1.14.1-1 "
+  },
+  {
+    "apt": "azure-cli 2.74.0-1 "
+  },
+  {
+    "apt": "azure-vm-utils 0.6.0-2 "
+  }
+]
