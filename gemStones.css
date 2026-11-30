@@ -35,15 +35,15 @@ height: 20px;
 width: 20px;
 --pwidth:20px;
 
-counter-increment: count 1 ;  
+/*counter-increment: count 1 ; */ 
 font:8px Arial gray;
 
 }
 
-p::after {
-  /* groups 4x4 tile by tile num or <span> */
+/* p::after {
+   groups 4x4 tile by tile num or <span> 
   content: counter(sp) " " ; 
-}
+} */
 
 :root{
 --width:100%;
