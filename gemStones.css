@@ -148,3 +148,8 @@ grid-template-columns: repeat(auto-fit, 40px);
 grid-template-rows: repeat(auto-fit, 40px); 
 
 }
+
+footer{
+  width: 400px;
+  height: 400px;
+}
