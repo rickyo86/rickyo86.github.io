@@ -85,7 +85,7 @@ p:hover{
 
 p:first-child, p:last-of-type{
  background-color: white;
- border: 1px gold solid;
+ /*border: 1px gold solid;*/
 }
 
 p:hover + p:nth-last-of-type(n) + p:nth-last-of-type(n) + p:nth-child(n) + p:nth-child(n){
