@@ -1,0 +1,4949 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "c++-annotations-contrib 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-dvi 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-html 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-latex 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-pdf 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-ps 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations-txt 13.02.01-1 "
+  },
+  {
+    "apt": "c++-annotations 13.02.01-1 "
+  },
+  {
+    "apt": "c-evo-dh-data 2.5-1 "
+  },
+  {
+    "apt": "c-evo-dh-gtk2 2.5-1 "
+  },
+  {
+    "apt": "c-evo-dh-stdai 2.5-1 "
+  },
+  {
+    "apt": "c-evo-map-gen 38.1-3 "
+  },
+  {
+    "apt": "c-icap 1:0.5.10-6.1+b2 "
+  },
+  {
+    "apt": "c-munipack-share 2.1.37-1 "
+  },
+  {
+    "apt": "c-munipack 2.1.37-1 "
+  },
+  {
+    "apt": "c-sig 3.8-26 "
+  },
+  {
+    "apt": "c2go 0.26.11-1+b7 "
+  },
+  {
+    "apt": "c2hs-doc 0.28.8-1 "
+  },
+  {
+    "apt": "c2hs 0.28.8-1 "
+  },
+  {
+    "apt": "c2x 2.42+ds-1 "
+  },
+  {
+    "apt": "c3270 4.3ga10-5 "
+  },
+  {
+    "apt": "ca-certificates-java 20240118 "
+  },
+  {
+    "apt": "ca-certificates-mono 6.12.0.199+dfsg-6 "
+  },
+  {
+    "apt": "ca-certificates,stable-security 20250419+deb13u1  [upgradable from: 20250419]"
+  },
+  {
+    "apt": "cabal-debian 5.2.4-1 "
+  },
+  {
+    "apt": "cabal-inst 3.10.3.0-1+b1 "
+  },
+  {
+    "apt": "cabextract 1.11-2 "
+  },
+  {
+    "apt": "caca-utils 0.99.beta20-5+deb13u1 "
+  },
+  {
+    "apt": "cachefilesd 0.10.10-0.4 "
+  },
+  {
+    "apt": "cackey 0.7.11-2 "
+  },
+  {
+    "apt": "cacti-spine 1.2.30-1 "
+  },
+  {
+    "apt": "cacti 1.2.30+ds1-1 "
+  },
+  {
+    "apt": "cadaver 0.26+dfsg-2 "
+  },
+  {
+    "apt": "caddy,stable-security 2.6.2-12+deb13u1 "
+  },
+  {
+    "apt": "cadical 1.7.4-1+b1 "
+  },
+  {
+    "apt": "cado 0.9.6-1+b1 "
+  },
+  {
+    "apt": "cadubi 1.3.4-7 "
+  },
+  {
+    "apt": "caffeine 2.9.12-1 "
+  },
+  {
+    "apt": "cage 0.2.0-2 "
+  },
+  {
+    "apt": "cairo-5c 1.21 "
+  },
+  {
+    "apt": "cairo-dock-alsamixer-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-animated-icons-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-cairo-penguin-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-clipper-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-clock-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-core 3.5.1-2 "
+  },
+  {
+    "apt": "cairo-dock-dbus-plug-in-interface-python 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dbus-plug-in-interface-ruby 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dbus-plug-in-interface-vala 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dbus-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-desklet-rendering-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dev 3.5.1-2 "
+  },
+  {
+    "apt": "cairo-dock-dialog-rendering-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dnd2share-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-drop-indicator-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-dustbin-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-folders-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-gmenu-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-gnome-integration-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-icon-effect-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-illusion-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-impulse-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-kde-integration-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-keyboard-indicator-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-logout-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-mail-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-messaging-menu-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-motion-blur-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-musicplayer-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-netspeed-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-plug-in-data 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-plug-ins 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-powermanager-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-quick-browser-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-recent-events-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-remote-control-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-rendering-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-rssreader-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-shortcuts-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-showdesktop-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-showmouse-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-slider-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-stack-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-switcher-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-system-monitor-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-systray-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-terminal-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-tomboy-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-toons-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-weather-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-wifi-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-xfce-integration-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock-xgamma-plug-in 3.5.1-1 "
+  },
+  {
+    "apt": "cairo-dock 3.5.1-2 "
+  },
+  {
+    "apt": "cairosvg 2.7.1-2 "
+  },
+  {
+    "apt": "caja-actions-common 1.27.0-1 "
+  },
+  {
+    "apt": "caja-actions-dev 1.27.0-1+b1 "
+  },
+  {
+    "apt": "caja-actions 1.27.0-1+b1 "
+  },
+  {
+    "apt": "caja-admin 0.0.5-2 "
+  },
+  {
+    "apt": "caja-common 1.26.4-1 "
+  },
+  {
+    "apt": "caja-eiciel 1.20.1-3+b2 "
+  },
+  {
+    "apt": "caja-extensions-common 1.26.1-2 "
+  },
+  {
+    "apt": "caja-gtkhash 1.5-3 "
+  },
+  {
+    "apt": "caja-image-converter 1.26.1-2 "
+  },
+  {
+    "apt": "caja-mediainfo 1.0.4+repack1-1 "
+  },
+  {
+    "apt": "caja-nextcloud 3.16.7-1~deb13u1 "
+  },
+  {
+    "apt": "caja-open-terminal 1.26.1-2 "
+  },
+  {
+    "apt": "caja-owncloud 5.0.0-2 "
+  },
+  {
+    "apt": "caja-rename 25.1.1-1 "
+  },
+  {
+    "apt": "caja-seahorse 1.18.5-3 "
+  },
+  {
+    "apt": "caja-sendto 1.26.1-2 "
+  },
+  {
+    "apt": "caja-share 1.26.1-2 "
+  },
+  {
+    "apt": "caja-wpaper 1.26.1-2 "
+  },
+  {
+    "apt": "caja-xattr-tags 1.26.1-2 "
+  },
+  {
+    "apt": "caja 1.26.4-1 "
+  },
+  {
+    "apt": "calamares-settings-debian 13.0.13-1 "
+  },
+  {
+    "apt": "calamares 3.3.14-1 "
+  },
+  {
+    "apt": "calamaris 2.99.4.8-1 "
+  },
+  {
+    "apt": "calc-common 2.15.1.0-1 "
+  },
+  {
+    "apt": "calc-dev 2.15.1.0-1 "
+  },
+  {
+    "apt": "calc 2.15.1.0-1 "
+  },
+  {
+    "apt": "calceph 4.0.4-2 "
+  },
+  {
+    "apt": "calculix-ccx-test 2.22-1 "
+  },
+  {
+    "apt": "calcurse 4.8.1-1.3 "
+  },
+  {
+    "apt": "calendar 12.1.8 "
+  },
+  {
+    "apt": "calf-plugins 0.90.3-4+b1 "
+  },
+  {
+    "apt": "calibre-bin 8.5.0+ds-1+deb13u3 "
+  },
+  {
+    "apt": "calibre 8.5.0+ds-1+deb13u3 "
+  },
+  {
+    "apt": "calife 1:3.0.1-6 "
+  },
+  {
+    "apt": "calindori 25.04.0-1 "
+  },
+  {
+    "apt": "caudiod 0.1.10-1+b2 "
+  },
+  {
+    "apt": "cigra-data 1:25.04.2+dfsg-1 all"
+  },
+  {
+    "apt": "cigra-libs 1:25.04.2+dfsg-1 "
+  },
+  {
+    "apt": "cigra 1:25.04.2+dfsg-1 "
+  },
+  {
+    "apt": "cigraplan 1:3.3.0-3 "
+  },
+  {
+    "apt": "cigrasheets-data 1:25.04.2+dfsg-1 all"
+  },
+  {
+    "apt": "cigrasheets 1:25.04.2+dfsg-1 "
+  },
+  {
+    "apt": "cigrastage-data 1:25.04.2+dfsg-1 all"
+  },
+  {
+    "apt": "cigrastage 1:25.04.2+dfsg-1 "
+  },
+  {
+    "apt": "cigrawords-data 1:25.04.2+dfsg-1 all"
+  },
+  {
+    "apt": "cigrawords 1:25.04.2+dfsg-1 "
+  },
+  {
+    "apt": "cisto 1.1.0-3 "
+  },
+  {
+    "apt": "calypso 2.1-1 "
+  },
+  {
+    "apt": "cam2ip 1.6-4+b6 "
+  },
+  {
+    "apt": "cambalache 0.94.1-3 "
+  },
+  {
+    "apt": "camelot 0.11.0-6 "
+  },
+  {
+    "apt": "camera-calibration-parsers-tools 1.12.0-14+b5 "
+  },
+  {
+    "apt": "camera.app 0.8.0-15+b1 "
+  },
+  {
+    "apt": "camitk-actionstatemachine 5.2.0-5 "
+  },
+  {
+    "apt": "camitk-config 5.2.0-5 "
+  },
+  {
+    "apt": "camitk-imp 5.2.0-5 "
+  },
+  {
+    "apt": "caml2html 1.4.4-3+b4 "
+  },
+  {
+    "apt": "camlidl-doc 1.04-5 "
+  },
+  {
+    "apt": "camlidl 1.12-1+b3 "
+  },
+  {
+    "apt": "camlmix 1.3.1-6+b3 "
+  },
+  {
+    "apt": "camlp4 5.3+1-1+b1 "
+  },
+  {
+    "apt": "camlp5-buildscripts 0.06-1+b2 "
+  },
+  {
+    "apt": "camlp5 8.03.01-1+b7 "
+  },
+  {
+    "apt": "camv-rnd-core 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-doc 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-export-extra 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-export-gd 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-export-vector 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-import 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd-lib-gui 1.1.5-1 "
+  },
+  {
+    "apt": "camv-rnd 1.1.5-1 "
+  },
+  {
+    "apt": "can-utils 2023.03-1 "
+  },
+  {
+    "apt": "canadian-ham-exam 1.0.1-3 "
+  },
+  {
+    "apt": "caneda 0.4.0-1 "
+  },
+  {
+    "apt": "canid 0.0~git20180613.007c9af-2+b34 "
+  },
+  {
+    "apt": "canlock 3.3.1-1 "
+  },
+  {
+    "apt": "canmatrix-utils 1.2~github-1 "
+  },
+  {
+    "apt": "canna-shion 0.0.20010204-14 "
+  },
+  {
+    "apt": "canna-utils 3.7p3-25 "
+  },
+  {
+    "apt": "canna 3.7p3-25 "
+  },
+  {
+    "apt": "canopenterm-backports 2.04-1~bpo13+1 "
+  },
+  {
+    "apt": "cantata 2.5.0.ds1-4 "
+  },
+  {
+    "apt": "cantor-backend-kalgebra 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-lua 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-maxima 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-octave 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-python3 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-qalculate 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-r 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-sage 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor-backend-scilab 4:25.04.2-3 "
+  },
+  {
+    "apt": "cantor 4:25.04.2-3 "
+  },
+  {
+    "apt": "capirca-docs 2.0.9-0.1 "
+  },
+  {
+    "apt": "capistrano 3.19.2-1 "
+  },
+  {
+    "apt": "capnproto 1.1.0-2 "
+  },
+  {
+    "apt": "cappuccino 0.5.1-10.3 "
+  },
+  {
+    "apt": "caps 0.9.26-1 "
+  },
+  {
+    "apt": "capstats 0.31-1+b1 "
+  },
+  {
+    "apt": "capstone-tool 5.0.7-1~deb13u1 "
+  },
+  {
+    "apt": "capsule-nextflow 1.1.1+dfsg-1 "
+  },
+  {
+    "apt": "carbon-c-relay 3.7.3-2+b4 "
+  },
+  {
+    "apt": "carburetor 5.1.1-1 "
+  },
+  {
+    "apt": "cardpeek-data 0.8.4-3 "
+  },
+  {
+    "apt": "cardpeek 0.8.4-3 "
+  },
+  {
+    "apt": "care 2.2.1-1+b3 "
+  },
+  {
+    "apt": "cargo-auditable 0.6.6-1+b1 "
+  },
+  {
+    "apt": "cargo-binutils 0.3.6-2+b1 "
+  },
+  {
+    "apt": "cargo-c 0.10.11-1+b2 "
+  },
+  {
+    "apt": "cargo-debstatus 0.6.3-2+b1 "
+  },
+  {
+    "apt": "cargo-doc 1.85.1+dfsg1-1+deb13u1 "
+  },
+  {
+    "apt": "cargo-lichking 0.9.0-5+b1 "
+  },
+  {
+    "apt": "cargo-lock 9.0.0-1+b8 "
+  },
+  {
+    "apt": "cargo-mutants 25.0.0-1+b1 "
+  },
+  {
+    "apt": "cargo-outdated 0.17.0-1+b1 "
+  },
+  {
+    "apt": "cargo-web-doc 1.96.0+dfsg1-1~deb13u1 "
+  },
+  {
+    "apt": "cargo-web 1.96.0+dfsg1-1~deb13u1+b1 "
+  },
+  {
+    "apt": "cargo 1.85.1+dfsg1-1+deb13u1 "
+  },
+  {
+    "apt": "caribou-antler 0.4.21-10 "
+  },
+  {
+    "apt": "caribou 0.4.21-10 "
+  },
+  {
+    "apt": "carmetal 4.3-2 "
+  },
+  {
+    "apt": "carton 1.0.35-1 "
+  },
+  {
+    "apt": "casacore-data-igrf 12-2 "
+  },
+  {
+    "apt": "casacore-data-jpl-de200 2007.07.05+ds.1-1 "
+  },
+  {
+    "apt": "casacore-data-jpl-de405 2007.07.05+ds.1-1 "
+  },
+  {
+    "apt": "casacore-data-lines 0+git2016.11.26-3 "
+  },
+  {
+    "apt": "casacore-data-observatories 0+git2018.12.08-3 "
+  },
+  {
+    "apt": "casacore-data-sources 2-6 "
+  },
+  {
+    "apt": "casacore-data-tai-utc 1.3 "
+  },
+  {
+    "apt": "casacore-data 1.2 "
+  },
+  {
+    "apt": "casacore-dev 3.7.1-1 "
+  },
+  {
+    "apt": "casacore-doc 3.7.1-1 "
+  },
+  {
+    "apt": "casacore-tools 3.7.1-1 "
+  },
+  {
+    "apt": "cashbox 0.3.3 "
+  },
+  {
+    "apt": "caspar-doc 20240818-2 "
+  },
+  {
+    "apt": "caspar 20240818-2 "
+  },
+  {
+    "apt": "cassbeam 1.1-4+b1 "
+  },
+  {
+    "apt": "cassiopee 1.0.9-4+b1 "
+  },
+  {
+    "apt": "castle-game-engine-doc 7.0~alpha.3+dfsg2-4 "
+  },
+  {
+    "apt": "castle-game-engine-src 7.0~alpha.3+dfsg2-4 "
+  },
+  {
+    "apt": "castle-model-viewer 5.2.0-3 "
+  },
+  {
+    "apt": "castxml 0.6.11-1 "
+  },
+  {
+    "apt": "casync 2+20201210-2+b2 "
+  },
+  {
+    "apt": "cat-bat 5.3-2 "
+  },
+  {
+    "apt": "cataclysm-dda-curses 0.H-1 "
+  },
+  {
+    "apt": "cataclysm-dda-data 0.H-1 "
+  },
+  {
+    "apt": "cataclysm-dda-sdl 0.H-1 "
+  },
+  {
+    "apt": "catatonit 0.2.1-2+b14 "
+  },
+  {
+    "apt": "catch2 3.7.1-0.5 "
+  },
+  {
+    "apt": "catch 1.12.2-0.2 "
+  },
+  {
+    "apt": "catcodec 1.0.5-4+b1 "
+  },
+  {
+    "apt": "catdoc 1:0.95-6 "
+  },
+  {
+    "apt": "catdvi 0.14-16 "
+  },
+  {
+    "apt": "catfish 4.20.0-2 "
+  },
+  {
+    "apt": "catfishq 1.4.0+ds-1 "
+  },
+  {
+    "apt": "catgirl 2.2a-1 "
+  },
+  {
+    "apt": "catimg 2.7.0-4 "
+  },
+  {
+    "apt": "catkin-lint 1.6.25-1 "
+  },
+  {
+    "apt": "catkin-tools 0.9.5+ds-1 "
+  },
+  {
+    "apt": "catkin 0.8.10-17 "
+  },
+  {
+    "apt": "cava 0.10.4+dfsg-1 "
+  },
+  {
+    "apt": "caveconverter 0~20170114-6 "
+  },
+  {
+    "apt": "caveexpress-data 2.5.2-4 "
+  },
+  {
+    "apt": "caveexpress 2.5.2-4 "
+  },
+  {
+    "apt": "cavepacker-data 2.5.2-4 "
+  },
+  {
+    "apt": "cavepacker 2.5.2-4 "
+  },
+  {
+    "apt": "cavezofphear 0.5.1-1.1 "
+  },
+  {
+    "apt": "cb2bib 2.0.1-3 "
+  },
+  {
+    "apt": "cba 0.3.6-6+b4 "
+  },
+  {
+    "apt": "cbatticon 1.6.9-1+b3 "
+  },
+  {
+    "apt": "cbflib-bin 0.9.7+dfsg1-5+b1 "
+  },
+  {
+    "apt": "cbflib-doc 0.9.7+dfsg1-5 "
+  },
+  {
+    "apt": "cbindgen-web 0.29.4+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "cbindgen 0.27.0-1+b4 "
+  },
+  {
+    "apt": "cbios 0.29a-1.1 "
+  },
+  {
+    "apt": "cbm 0.4-1 "
+  },
+  {
+    "apt": "cbmc 6.6.0-4 "
+  },
+  {
+    "apt": "cbmconvert 2.1.6-1 "
+  },
+  {
+    "apt": "cbonsai 1.3.1-1 "
+  },
+  {
+    "apt": "cbootimage 1.8-1 "
+  },
+  {
+    "apt": "cbp2make 147+dfsg-4 "
+  },
+  {
+    "apt": "cc-tool 0.27-1+b5 "
+  },
+  {
+    "apt": "cc1541 4.2-1 "
+  },
+  {
+    "apt": "cc65-doc 2.19-2 "
+  },
+  {
+    "apt": "cc65 2.19-2 "
+  },
+  {
+    "apt": "ccache 4.11.2-2 "
+  },
+  {
+    "apt": "ccal 4.1-1 "
+  },
+  {
+    "apt": "ccbuild 2.0.9-1+b2 "
+  },
+  {
+    "apt": "cccc 1:3.2.0+dfsg1-2 "
+  },
+  {
+    "apt": "ccdiff 0.34-1 "
+  },
+  {
+    "apt": "cciss-vol-status 1.12a-3 "
+  },
+  {
+    "apt": "cclib 1.8-1 "
+  },
+  {
+    "apt": "ccls 0.20241108-1 "
+  },
+  {
+    "apt": "cconv 0.6.2-1.3 "
+  },
+  {
+    "apt": "ccrypt 1.11-5 "
+  },
+  {
+    "apt": "cct-examples 1:1.0.3-1 "
+  },
+  {
+    "apt": "cct 1:1.0.3-1 "
+  },
+  {
+    "apt": "ccze 0.2.1-8 "
+  },
+  {
+    "apt": "cd-circleprint 0.7.0-7 "
+  },
+  {
+    "apt": "cd-discid 1.4-2 "
+  },
+  {
+    "apt": "cd-hit 4.8.1-4 "
+  },
+  {
+    "apt": "cd-paranoia 10.2+2.0.2-1+b1 "
+  },
+  {
+    "apt": "cd5 0.1-4+b1 "
+  },
+  {
+    "apt": "cdargs 1.35-12 "
+  },
+  {
+    "apt": "cdbackup 0.7.1-4 "
+  },
+  {
+    "apt": "cdbfasta 1.00+git20230710.da8f5ba+dfsg-1 "
+  },
+  {
+    "apt": "cdbs 0.4.173 "
+  },
+  {
+    "apt": "cdcd 0.6.6-13.2 "
+  },
+  {
+    "apt": "cdck 0.7.0+dfsg-3 "
+  },
+  {
+    "apt": "cdcover 0.9.1-14 "
+  },
+  {
+    "apt": "cddl 0.9.5-1 "
+  },
+  {
+    "apt": "cde 0.1+git9-g551e54d-2 "
+  },
+  {
+    "apt": "cdebconf-gtk 0.280 "
+  },
+  {
+    "apt": "cdebconf 0.280 "
+  },
+  {
+    "apt": "cdebootstrap-static 0.7.9+b13 "
+  },
+  {
+    "apt": "cdebootstrap 0.7.9+b13 "
+  },
+  {
+    "apt": "cdecl 2.5-15+b1 "
+  },
+  {
+    "apt": "cdemu-client 3.2.5-2 "
+  },
+  {
+    "apt": "cdemu-daemon 3.2.7-2 "
+  },
+  {
+    "apt": "cdftools 4.0.0-3 "
+  },
+  {
+    "apt": "cdist-doc 7.0.0-5 "
+  },
+  {
+    "apt": "cdist 7.0.0-5 "
+  },
+  {
+    "apt": "cdlabelgen 4.3.0-4 "
+  },
+  {
+    "apt": "cdo 2.5.1-1 "
+  },
+  {
+    "apt": "cdogs-sdl-data 2.1.0+dfsg-2 "
+  },
+  {
+    "apt": "cdogs-sdl 2.1.0+dfsg-2+b2 "
+  },
+  {
+    "apt": "cdparanoia 3.10.2+debian-14+b1 "
+  },
+  {
+    "apt": "cdpr 2.4-3+b1 "
+  },
+  {
+    "apt": "cdr2odg 0.9.6-3 "
+  },
+  {
+    "apt": "cdrdao 1:1.2.5-2 "
+  },
+  {
+    "apt": "cdrkit-doc 9:1.1.11-4 "
+  },
+  {
+    "apt": "cdrskin 1.5.6-1.1+b1 "
+  },
+  {
+    "apt": "cdsetool 0.2.13-1 "
+  },
+  {
+    "apt": "cdtool 2.1.8-release-8 "
+  },
+  {
+    "apt": "cdw 0.8.1-3+b2 "
+  },
+  {
+    "apt": "cec-utils 7.0.0-1+b1 "
+  },
+  {
+    "apt": "cedar-backup3-doc 3.9.2-1 "
+  },
+  {
+    "apt": "cedar-backup3 3.9.2-1 "
+  },
+  {
+    "apt": "ceferino-data 0.97.8+svn37-4 "
+  },
+  {
+    "apt": "ceferino 0.97.8+svn37-4 "
+  },
+  {
+    "apt": "cegui-mk2-0.8.7 0.8.7+git20220615-6+b2 "
+  },
+  {
+    "apt": "ceilometer-agent-central 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-agent-compute 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-agent-ipmi 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-agent-notification 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-common 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-doc 1:24.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-instance-poller 1.0.0-2 "
+  },
+  {
+    "apt": "ceilometer-polling 1:24.0.0-2 "
+  },
+  {
+    "apt": "celery 5.5.2-2 "
+  },
+  {
+    "apt": "celluloid 0.28-2 "
+  },
+  {
+    "apt": "cen64-qt 20200219-alpha-1+b3 "
+  },
+  {
+    "apt": "ceni 2.33-4 "
+  },
+  {
+    "apt": "cenon.app-common 4.0.6+ds1-5 "
+  },
+  {
+    "apt": "cenon.app 4.0.6+ds1-5+b1 "
+  },
+  {
+    "apt": "centreon-plugins 0.0~20250303+dfsg-1 "
+  },
+  {
+    "apt": "centrifuge 1.0.4.2-1 "
+  },
+  {
+    "apt": "ceph-base-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-base,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-common-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-common,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-fuse-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-fuse,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-grafana-dashboards,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-immutable-object-cache-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-immutable-object-cache,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-iscsi 3.9-1 "
+  },
+  {
+    "apt": "ceph-mds-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mds,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-cephadm,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-dashboard,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-k8sevents,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-modules-core,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr-rook,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mgr,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mon-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-mon,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-osd-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-osd,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-prometheus-alerts,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-resource-agents,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-test-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-test,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph-tools 0.0.40 "
+  },
+  {
+    "apt": "ceph-volume,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceph,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "cephadm,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "cephfs-mirror-dbg,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "cephfs-mirror,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "cephfs-shell,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "cephfs-top,stable-security 18.2.7+ds-1+deb13u1 "
+  },
+  {
+    "apt": "ceres-solver-doc 2.2.0+dfsg-4.1 "
+  },
+  {
+    "apt": "certbot 4.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "certinfo 1.0.6+ds1-2+b18 "
+  },
+  {
+    "apt": "certmonger 0.79.20-2 "
+  },
+  {
+    "apt": "certspotter 0.18.0-1 "
+  },
+  {
+    "apt": "certstream-server-go 1.7.0-2+b7 "
+  },
+  {
+    "apt": "cervisia 4:25.04.0-1 "
+  },
+  {
+    "apt": "cewl 6.2.1-1 "
+  },
+  {
+    "apt": "cfengine3 3.24.1-2 "
+  },
+  {
+    "apt": "cfi-en 3.0-10.2 "
+  },
+  {
+    "apt": "cfi-sv 3.0-10.2 "
+  },
+  {
+    "apt": "cfingerd 1.4.3-8 "
+  },
+  {
+    "apt": "cflow-doc 1:1.7-5 "
+  },
+  {
+    "apt": "cflow-l10n 1:1.7-5 "
+  },
+  {
+    "apt": "cflow 1:1.7-5 "
+  },
+  {
+    "apt": "cfortran 20210827-1.1 "
+  },
+  {
+    "apt": "cfourcc 0.1.3.1+20161021+git82fbcfd-1 "
+  },
+  {
+    "apt": "cg3-dev 1.5.1-1 "
+  },
+  {
+    "apt": "cg3 1.5.1-1 "
+  },
+  {
+    "apt": "cgdb 0.8.0-3 "
+  },
+  {
+    "apt": "cgi-mapserver 8.4.0-4+deb13u2 "
+  },
+  {
+    "apt": "cgit 1.2.3+git20240802.70.09d24d7+git2.46.0-1 "
+  },
+  {
+    "apt": "cgns-convert 3.4.0-5+b2 "
+  },
+  {
+    "apt": "cgoban 1.9.14-20 "
+  },
+  {
+    "apt": "cgpt 0~R106-15054.B+dfsg-0.1 "
+  },
+  {
+    "apt": "cgreen1 1.6.4-1 "
+  },
+  {
+    "apt": "cgroup-tools 3.1.0-2+b2 "
+  },
+  {
+    "apt": "cgvg 1.6.3-1 "
+  },
+  {
+    "apt": "cgview 0.0.20100111-7 "
+  },
+  {
+    "apt": "ch5m3d 1.2.5+dfsg-3 "
+  },
+  {
+    "apt": "chado-utils 1.31-6 "
+  },
+  {
+    "apt": "chafa 1.14.5-1 "
+  },
+  {
+    "apt": "chai 4.3.7~ds1+~cs9.7.21-1 "
+  },
+  {
+    "apt": "chake 0.92-1 "
+  },
+  {
+    "apt": "chalow 1.0-6 "
+  },
+  {
+    "apt": "chameleon-cursor-theme 0.5-8 "
+  },
+  {
+    "apt": "changeme 1.2.3-7 "
+  },
+  {
+    "apt": "changeo 1.3.0-3 "
+  },
+  {
+    "apt": "changetrack 4.7-9 "
+  },
+  {
+    "apt": "chaos-marmosets 0.2.0-1 "
+  },
+  {
+    "apt": "chaosread 1.1-2+b1 "
+  },
+  {
+    "apt": "chaosreader 0.96-13 "
+  },
+  {
+    "apt": "charactermanaj 0.998+git20190331.e45260e3-3 "
+  },
+  {
+    "apt": "charliecloud-builders 0.38-3 "
+  },
+  {
+    "apt": "charliecloud-common 0.38-3 "
+  },
+  {
+    "apt": "charliecloud-doc 0.38-3 "
+  },
+  {
+    "apt": "charliecloud-runtime 0.38-3 "
+  },
+  {
+    "apt": "charliecloud-tests 0.38-3 "
+  },
+  {
+    "apt": "charliecloud 0.38-3 "
+  },
+  {
+    "apt": "charmap.app-common 0.3~rc1-6 "
+  },
+  {
+    "apt": "charmap.app 0.3~rc1-6+b1 "
+  },
+  {
+    "apt": "charon-cmd,stable-security 6.0.1-6+deb13u7 "
+  },
+  {
+    "apt": "charon-systemd,stable-security 6.0.1-6+deb13u7 "
+  },
+  {
+    "apt": "chase 0.5.2-8 "
+  },
+  {
+    "apt": "chasen-dictutils 2.4.5-46 "
+  },
+  {
+    "apt": "chasen 2.4.5-46 "
+  },
+  {
+    "apt": "chasquid 1.15.0-1+b4 "
+  },
+  {
+    "apt": "chatty 0.8.7-2 "
+  },
+  {
+    "apt": "chawan-backports 0.5.3-1~bpo13+1 "
+  },
+  {
+    "apt": "check-dfsg-status 1.34 "
+  },
+  {
+    "apt": "check-manifest 0.50-1 "
+  },
+  {
+    "apt": "check-patroni 2.2.0-2 "
+  },
+  {
+    "apt": "check-pgactivity 2.7-1 "
+  },
+  {
+    "apt": "check-pgbackrest 2.4-1 "
+  },
+  {
+    "apt": "check-postgres 2.26.0-2 "
+  },
+  {
+    "apt": "check 0.15.2-3 "
+  },
+  {
+    "apt": "checkinst 1.6.2+git20170426.d24a630-5.1 "
+  },
+  {
+    "apt": "checkit-tiff 1.6.0-1 "
+  },
+  {
+    "apt": "checkpointctl 1.3.0+ds1-2+b5 "
+  },
+  {
+    "apt": "checkpolicy 3.8.1-1 "
+  },
+  {
+    "apt": "checkpw 1.02-5 "
+  },
+  {
+    "apt": "checksec 2.6.0-2 "
+  },
+  {
+    "apt": "checksecurity 2.0.18 "
+  },
+  {
+    "apt": "checkstyle-doc 8.36.1-1 "
+  },
+  {
+    "apt": "checkstyle 8.36.1-1 "
+  },
+  {
+    "apt": "cheese-common 44.1-5 "
+  },
+  {
+    "apt": "cheese 44.1-5 "
+  },
+  {
+    "apt": "cheesecutter 2.9+git20211011-3+b1 "
+  },
+  {
+    "apt": "chemeq 3.6-1 "
+  },
+  {
+    "apt": "chemical-mime-data 0.1.94-7.2 "
+  },
+  {
+    "apt": "chemical-structures-data 2.2.dfsg.0-20 "
+  },
+  {
+    "apt": "chemical-structures 2.2.dfsg.0-20 "
+  },
+  {
+    "apt": "chemonomatopist 0.10.0-1 "
+  },
+  {
+    "apt": "chemtool 1.6.14-6+b1 "
+  },
+  {
+    "apt": "cherrytree 1.2.0+dfsg-1 "
+  },
+  {
+    "apt": "chess.app 2.8-6+b2 "
+  },
+  {
+    "apt": "chewing-editor 0.1.1-6 "
+  },
+  {
+    "apt": "chewing-tools 0.9.1-1 "
+  },
+  {
+    "apt": "chewmail 1.4.1-1 "
+  },
+  {
+    "apt": "chezdav 3.0-9+b2 "
+  },
+  {
+    "apt": "chezscheme-dev 10.0.0+dfsg-5 "
+  },
+  {
+    "apt": "chezscheme-doc 10.0.0+dfsg-5 "
+  },
+  {
+    "apt": "chezscheme 10.0.0+dfsg-5 "
+  },
+  {
+    "apt": "chiaki 2.2.0-1+b2 "
+  },
+  {
+    "apt": "chiark-backup 8.0.1 "
+  },
+  {
+    "apt": "chiark-rey 8.0.1 "
+  },
+  {
+    "apt": "chiark-rwbuffer 8.0.1 "
+  },
+  {
+    "apt": "chiark-scripts 8.0.1 "
+  },
+  {
+    "apt": "chiark-tcl-applet 1.0-2 "
+  },
+  {
+    "apt": "chiark-utils-bin 8.0.1 "
+  },
+  {
+    "apt": "chibicc 0+git20240328+ds-2 "
+  },
+  {
+    "apt": "chicken-bin 5.3.0-2 "
+  },
+  {
+    "apt": "chimeraslayer 20101212+dfsg1-6 "
+  },
+  {
+    "apt": "chip-seq-data 1.5.5-3 "
+  },
+  {
+    "apt": "chip-seq 1.5.5-3 "
+  },
+  {
+    "apt": "chirp 1:20250502-1 "
+  },
+  {
+    "apt": "chise-db 0.3.0-2.5 "
+  },
+  {
+    "apt": "chkboot 1.3-8.2 "
+  },
+  {
+    "apt": "chkrootkit 0.58b-5+b8 "
+  },
+  {
+    "apt": "chktex 1.7.9-1 "
+  },
+  {
+    "apt": "chntpw 140201-1.2 "
+  },
+  {
+    "apt": "chocolate-doom 3.1.0-1 "
+  },
+  {
+    "apt": "choosewm 0.1.6-3.1+b1 "
+  },
+  {
+    "apt": "chordii 6.070+ds-3 "
+  },
+  {
+    "apt": "chordpro 6.070+ds-3 "
+  },
+  {
+    "apt": "chr-tiny 0.1.80-1 "
+  },
+  {
+    "apt": "chr 0.1.80-1 "
+  },
+  {
+    "apt": "chroma-curses 1.19-2 "
+  },
+  {
+    "apt": "chroma-data 1.19-2 "
+  },
+  {
+    "apt": "chroma 1.19-2 "
+  },
+  {
+    "apt": "chromhmm-example 1.26+dfsg-3 "
+  },
+  {
+    "apt": "chromhmm 1.26+dfsg-3 "
+  },
+  {
+    "apt": "chromimpute 1.0.3+dfsg-5 "
+  },
+  {
+    "apt": "chromium-bsu-data 0.9.16.1-5 "
+  },
+  {
+    "apt": "chromium-bsu 0.9.16.1-5 "
+  },
+  {
+    "apt": "chromium-common-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-driver-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-headless-shell-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-l10n-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-lwn4chrome 1.0-3 "
+  },
+  {
+    "apt": "chromium-sandbox-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-shell-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromium-security 156.0.8078.114-1~deb13u1 "
+  },
+  {
+    "apt": "chromono 1.1.1-1.1+b1 "
+  },
+  {
+    "apt": "chrony 4.6.1-3+deb13u2 "
+  },
+  {
+    "apt": "chrootuid 1.3-6.2 "
+  },
+  {
+    "apt": "chrpath 0.18-1 "
+  },
+  {
+    "apt": "cht.sh 0.0~git20220418.571377f-2 "
+  },
+  {
+    "apt": "chuck-data 1.5.5.0-1 "
+  },
+  {
+    "apt": "chuck 1.5.5.0-1 "
+  },
+  {
+    "apt": "chuffed-flatzinc 0.13.1-1+b1 "
+  },
+  {
+    "apt": "ciborium 1.0.2-2 "
+  },
+  {
+    "apt": "ciderwebmail 1.05+20240702-1 "
+  },
+  {
+    "apt": "cidr 2.2.0-2+b9 "
+  },
+  {
+    "apt": "cif-linguist 0.4.2-6+b1 "
+  },
+  {
+    "apt": "cif-tools 1.0.12-4 "
+  },
+  {
+    "apt": "cif2hkl 1.4.6+ds1-1 "
+  },
+  {
+    "apt": "cifs-utils,stable-security 2:7.4-1+deb13u2 "
+  },
+  {
+    "apt": "cil 0.07.00-12.1 "
+  },
+  {
+    "apt": "cimg-dev 3.5.2+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "cimg-doc 3.5.2+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "cimg-examples 3.5.2+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "cinder-api 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinder-backup 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinder-common 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinder-doc 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinder-scheduler 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinder-tempest-plugin 1.17.0-2 "
+  },
+  {
+    "apt": "cinder-volume 2:26.0.0-2 "
+  },
+  {
+    "apt": "cinnamon-common 6.4.10-2+deb13u1 "
+  },
+  {
+    "apt": "cinnamon-control-center-data 6.4.1-1 "
+  },
+  {
+    "apt": "cinnamon-control-center 6.4.1-1 "
+  },
+  {
+    "apt": "cinnamon-core 6.4.1 "
+  },
+  {
+    "apt": "cinnamon-desktop-data 6.4.1-1 "
+  },
+  {
+    "apt": "cinnamon-desktop-environment 6.4.1 "
+  },
+  {
+    "apt": "cinnamon-doc 6.4.10-2+deb13u1 "
+  },
+  {
+    "apt": "cinnamon-l10n 6.4.2-1 "
+  },
+  {
+    "apt": "cinnamon-screensaver 6.4.0-1 "
+  },
+  {
+    "apt": "cinnamon-session-common 6.4.0-1 "
+  },
+  {
+    "apt": "cinnamon-session 6.4.0-1 "
+  },
+  {
+    "apt": "cinnamon-settings-daemon-dev 6.4.3-1 "
+  },
+  {
+    "apt": "cinnamon-settings-daemon 6.4.3-1 "
+  },
+  {
+    "apt": "cinnamon 6.4.10-2+deb13u1 "
+  },
+  {
+    "apt": "circle-backend 0.173320-3 "
+  },
+  {
+    "apt": "circle-term 0.240250-1 "
+  },
+  {
+    "apt": "circos-tools 0.23-1 "
+  },
+  {
+    "apt": "circos 0.69.9+dfsg-2 "
+  },
+  {
+    "apt": "circuit-macros 10.1.4-1 "
+  },
+  {
+    "apt": "circuslinux-data 1.0.3-35 "
+  },
+  {
+    "apt": "circuslinux 1.0.3-35 "
+  },
+  {
+    "apt": "cisco7crack 0.0~git20121221.f1c21dd-3 "
+  },
+  {
+    "apt": "ciso 1.0.2-2 "
+  },
+  {
+    "apt": "citadel-client 916-5 "
+  },
+  {
+    "apt": "citation-style-language-locales 0.0.18-1 "
+  },
+  {
+    "apt": "citation-style-language-styles 0.0.404-1 "
+  },
+  {
+    "apt": "civetweb 1.16+dfsg-2+deb13u1 "
+  },
+  {
+    "apt": "cjs-tests 128.0-1 "
+  },
+  {
+    "apt": "cjs 128.0-1 "
+  },
+  {
+    "apt": "ckati 10.0.0+r32+git20220314.09dfa26c4e59-7.1+b8 "
+  },
+  {
+    "apt": "ckb-next 0.6.2+dfsg-0.1+deb13u1 "
+  },
+  {
+    "apt": "ckbuilder 2.4.3+dfsg-2 "
+  },
+  {
+    "apt": "ckermit 416~beta12-1+deb13u1 "
+  },
+  {
+    "apt": "ckon 0.7.1-5+b4 "
+  },
+  {
+    "apt": "cksfv 1.3.15-2 "
+  },
+  {
+    "apt": "cl-abnf 20200229.gitba1fbb1-1 "
+  },
+  {
+    "apt": "cl-acl-compat 20190720.gitcac1d69+dfsg-7 "
+  },
+  {
+    "apt": "cl-actionlib-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-actionlib 1.14.0-8 "
+  },
+  {
+    "apt": "cl-agnostic-lizard 0~git20201010.1.fe3a737-2 "
+  },
+  {
+    "apt": "cl-alexandria 20240125.git8514d8e-1 "
+  },
+  {
+    "apt": "cl-anaphora 1:0.9.8-1 "
+  },
+  {
+    "apt": "cl-asdf-finalizers 20170403-1.1 "
+  },
+  {
+    "apt": "cl-asdf-flv 2.2-1 "
+  },
+  {
+    "apt": "cl-asdf-system-connections 20170124-1.1 "
+  },
+  {
+    "apt": "cl-asdf 2:3.3.7.3-2 "
+  },
+  {
+    "apt": "cl-aserve 20190720.gitcac1d69+dfsg-7 "
+  },
+  {
+    "apt": "cl-babel 20240605.git23c1440-2 "
+  },
+  {
+    "apt": "cl-base64 3.4.0-1 "
+  },
+  {
+    "apt": "cl-bond 1.8.6-11 "
+  },
+  {
+    "apt": "cl-bordeaux-threads 0.9.4-1 "
+  },
+  {
+    "apt": "cl-brlapi 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "cl-cffi 1:0.24.1-3 "
+  },
+  {
+    "apt": "cl-chipz 20230418.git6f80368-1 "
+  },
+  {
+    "apt": "cl-chunga 20240918.git5cd13fe-1 "
+  },
+  {
+    "apt": "cl-closer-mop 2:20250303.git53221de-2 "
+  },
+  {
+    "apt": "cl-closure-common 20101107-1.1 "
+  },
+  {
+    "apt": "cl-cluck 0.1.3.1-1 "
+  },
+  {
+    "apt": "cl-clx-sbcl 0.7.5-1 "
+  },
+  {
+    "apt": "cl-command-line-arguments 20151218-1.1 "
+  },
+  {
+    "apt": "cl-consfigurator 1.5.2-1 "
+  },
+  {
+    "apt": "cl-containers 20170403-1.1 "
+  },
+  {
+    "apt": "cl-contextl 1:20231021.git3d5fbff-1 "
+  },
+  {
+    "apt": "cl-csv 20240126.git2d64d41-2 "
+  },
+  {
+    "apt": "cl-curry-compose-reader-macros 20171227-1.1 "
+  },
+  {
+    "apt": "cl-cxml 20110619-2.1 "
+  },
+  {
+    "apt": "cl-daemon 20170403-1.1 "
+  },
+  {
+    "apt": "cl-db3 20200212-1 "
+  },
+  {
+    "apt": "cl-diagnostic-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-drakma 2.0.10-2 "
+  },
+  {
+    "apt": "cl-dynamic-classes 20130128-2.1 "
+  },
+  {
+    "apt": "cl-dynamic-reconfigure 1.7.3-2 "
+  },
+  {
+    "apt": "cl-esrap 20240514.gitd9d4100-1 "
+  },
+  {
+    "apt": "cl-fad 20220110.git3f4d32d-1 "
+  },
+  {
+    "apt": "cl-fftw3 1.0.2-1 "
+  },
+  {
+    "apt": "cl-fiasco 0.0~git20200514.bb47d2f-3 "
+  },
+  {
+    "apt": "cl-fiveam 1.4.3-1 "
+  },
+  {
+    "apt": "cl-flexi-streams 20240427.git4951d57-1 "
+  },
+  {
+    "apt": "cl-ftp 1.6.0-1.1 "
+  },
+  {
+    "apt": "cl-garbage-pools 20130720-1.1 "
+  },
+  {
+    "apt": "cl-geometry-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-getopt 1.2.0-3.3 "
+  },
+  {
+    "apt": "cl-github-v3 20130312-1.1 "
+  },
+  {
+    "apt": "cl-global-vars 0~20141013.gitc749f32-2 "
+  },
+  {
+    "apt": "cl-graph 20180131-1.1 "
+  },
+  {
+    "apt": "cl-heredoc 0.1.0~git20210329.a8c8a35+ds1-1 "
+  },
+  {
+    "apt": "cl-htmlgen 20190720.gitcac1d69+dfsg-7 "
+  },
+  {
+    "apt": "cl-hunchentoot 1.2.38-1.1 "
+  },
+  {
+    "apt": "cl-hyperobject 2.13-1 "
+  },
+  {
+    "apt": "cl-ieee-floats 20170830-1.1 "
+  },
+  {
+    "apt": "cl-interpol 20220725.gitd4f49d4-1 "
+  },
+  {
+    "apt": "cl-irc-logger 0.9.4-3.3 "
+  },
+  {
+    "apt": "cl-irc 1:0.9.2+dfsg1-2.1 "
+  },
+  {
+    "apt": "cl-ironclad 0.61-4 "
+  },
+  {
+    "apt": "cl-iterate 20231229.git26cf129-2 "
+  },
+  {
+    "apt": "cl-ixf 20180228-1.1 "
+  },
+  {
+    "apt": "cl-kmrcl 1.111-2 "
+  },
+  {
+    "apt": "cl-launch 4.1.4-1.1 "
+  },
+  {
+    "apt": "cl-lml2 1.6.6-4.2 "
+  },
+  {
+    "apt": "cl-lml 2.5.7-4.3 "
+  },
+  {
+    "apt": "cl-local-time 20180228-1.1 "
+  },
+  {
+    "apt": "cl-log 1.0.1-1.2 "
+  },
+  {
+    "apt": "cl-lparel 20160825-1.1 all"
+  },
+  {
+    "apt": "cl-lw-compat 20160228.gitaabfe28-1 "
+  },
+  {
+    "apt": "cl-map-msgs 1.14.1-4 "
+  },
+  {
+    "apt": "cl-markdown 20101006-2.1 "
+  },
+  {
+    "apt": "cl-md5 1:20210622.git906593f-1 "
+  },
+  {
+    "apt": "cl-metabang-bind 20230508.git0819642-1 "
+  },
+  {
+    "apt": "cl-metatilities-base 20170403-1.1 "
+  },
+  {
+    "apt": "cl-modlisp 0.6-7.2 "
+  },
+  {
+    "apt": "cl-move-base-msgs 1.14.1-4 "
+  },
+  {
+    "apt": "cl-mssql 20180228-1.1 "
+  },
+  {
+    "apt": "cl-mustache 0.12.1-9-g684f227-1.1 "
+  },
+  {
+    "apt": "cl-named-readtables 20230828.git455fbaa-3 "
+  },
+  {
+    "apt": "cl-nav-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-nibbles 20250305.gitc1ecd02-2 "
+  },
+  {
+    "apt": "cl-nodelet 1.11.1-1 "
+  },
+  {
+    "apt": "cl-opencv-apps 2.0.2-10 "
+  },
+  {
+    "apt": "cl-osicat 0.7.0+git20241215.37a3521-1 "
+  },
+  {
+    "apt": "cl-parse-number 1.7-1.1 "
+  },
+  {
+    "apt": "cl-pcl-msgs 0.3.0-4 "
+  },
+  {
+    "apt": "cl-pg 1:20061216-6.1 "
+  },
+  {
+    "apt": "cl-photo 0.14-4.2 "
+  },
+  {
+    "apt": "cl-pipes 1.2.1-5.2 "
+  },
+  {
+    "apt": "cl-plus-ssl 20220328.git8b91648-6 "
+  },
+  {
+    "apt": "cl-polled-camera 1.12.0-14 "
+  },
+  {
+    "apt": "cl-postgres 20211113.git9d4332f-5 "
+  },
+  {
+    "apt": "cl-postmodern 20211113.git9d4332f-5 "
+  },
+  {
+    "apt": "cl-ppcre-unicode 20240427.git80fb19d-1 "
+  },
+  {
+    "apt": "cl-ppcre 20240427.git80fb19d-1 "
+  },
+  {
+    "apt": "cl-ptester 20160829.gitfe69fde-1 "
+  },
+  {
+    "apt": "cl-pubmed 2.1.3-5.2 "
+  },
+  {
+    "apt": "cl-puri 1:1.5.7.2-1 "
+  },
+  {
+    "apt": "cl-py-configparser 20170830-1.1 "
+  },
+  {
+    "apt": "cl-qmynd 20180131-1.1 "
+  },
+  {
+    "apt": "cl-quicklisp 20150128-2 "
+  },
+  {
+    "apt": "cl-quri 20150804-1.1 "
+  },
+  {
+    "apt": "cl-regex 1-4.2 "
+  },
+  {
+    "apt": "cl-reversi 1.0.16-1 "
+  },
+  {
+    "apt": "cl-rfc2388 20130720+dfsg-1.1 "
+  },
+  {
+    "apt": "cl-roscpp-msg 1.17.0+ds-2 "
+  },
+  {
+    "apt": "cl-rosgraph-msgs 1.11.3-4 "
+  },
+  {
+    "apt": "cl-rss 0.9.1.1-1 "
+  },
+  {
+    "apt": "cl-rt 20090812.gita6a7503-1 "
+  },
+  {
+    "apt": "cl-s-sql 20211113.git9d4332f-5 "
+  },
+  {
+    "apt": "cl-salza2 2.0.9-1.1 "
+  },
+  {
+    "apt": "cl-sensor-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-shape-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-simple-date 20211113.git9d4332f-5 "
+  },
+  {
+    "apt": "cl-speech-dispatcher 0.12.0-5 "
+  },
+  {
+    "apt": "cl-split-sequence 1:2.0.1-1 "
+  },
+  {
+    "apt": "cl-sqlite 20130615-2.1 "
+  },
+  {
+    "apt": "cl-std-msgs 0.5.13-4 "
+  },
+  {
+    "apt": "cl-std-srvs 1.11.3-4 "
+  },
+  {
+    "apt": "cl-stereo-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-swank 2:2.30+dfsg-4 "
+  },
+  {
+    "apt": "cl-tf2-msgs 0.7.7-3 "
+  },
+  {
+    "apt": "cl-tf2-srvs 0.7.7-3 "
+  },
+  {
+    "apt": "cl-tf 1.13.2-11 "
+  },
+  {
+    "apt": "cl-theora-image-transport 1.15.0-5 "
+  },
+  {
+    "apt": "cl-topic-tools 1.17.0+ds-2 "
+  },
+  {
+    "apt": "cl-trajectory-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-trivial-backtrace 20230111.git7f90b4a-1 "
+  },
+  {
+    "apt": "cl-trivial-features 20250129.git18a5cfa-2 "
+  },
+  {
+    "apt": "cl-trivial-garbage 20231018.git3474f64-1 "
+  },
+  {
+    "apt": "cl-trivial-gray-streams 20240217.gita7ead68-1 "
+  },
+  {
+    "apt": "cl-trivial-macroexpand- 0~git20171020.933270a-2 all"
+  },
+  {
+    "apt": "cl-trivial-utf-8 20111001-1.1 "
+  },
+  {
+    "apt": "cl-uax-15 0~20240127.git2226aa3-1 "
+  },
+  {
+    "apt": "cl-uffi-tests 2.1.2-1.1 "
+  },
+  {
+    "apt": "cl-uffi 2.1.2-1.1 "
+  },
+  {
+    "apt": "cl-unicode 20231118.git07e7ff5-1 "
+  },
+  {
+    "apt": "cl-usocket 0.8.8-3 "
+  },
+  {
+    "apt": "cl-utilities 1.2.4-3.2 "
+  },
+  {
+    "apt": "cl-uuid 20130813-1.1 "
+  },
+  {
+    "apt": "cl-visualization-msgs 1.13.1-3 "
+  },
+  {
+    "apt": "cl-webactions 20190720.gitcac1d69+dfsg-7 "
+  },
+  {
+    "apt": "cl-who 20171130-1.1 "
+  },
+  {
+    "apt": "cl-xlunit 0.6.3-2.2 "
+  },
+  {
+    "apt": "cl-xmls 3.2.0-1 "
+  },
+  {
+    "apt": "cl-xptest 1.2.4-3.2 "
+  },
+  {
+    "apt": "cl-yason 0.7.6-1.1 "
+  },
+  {
+    "apt": "cl-zip 20150608-1.1 "
+  },
+  {
+    "apt": "cl-zpb-ttf 1.0.7-1 "
+  },
+  {
+    "apt": "cl-zs3 1.3.1-1.1 "
+  },
+  {
+    "apt": "clamassassin 1.2.4-2 "
+  },
+  {
+    "apt": "clamav-base 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-cvdupdate 1.1.1-1 "
+  },
+  {
+    "apt": "clamav-daemon 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-doc 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-docs 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-freshclam 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-milter 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav-testfiles 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamav 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamdscan 1.4.6+dfsg-1~deb13u1 "
+  },
+  {
+    "apt": "clamfs 1.3.0-1+b1 "
+  },
+  {
+    "apt": "clamsmtp 1.10-18 "
+  },
+  {
+    "apt": "clamtk-gnome 6.07-1.1 "
+  },
+  {
+    "apt": "clamtk 6.07-1.1 "
+  },
+  {
+    "apt": "clang-17-doc 1:17.0.6-22 "
+  },
+  {
+    "apt": "clang-17-examples 1:17.0.6-22 "
+  },
+  {
+    "apt": "clang-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "clang-18-doc 1:18.1.8-18 "
+  },
+  {
+    "apt": "clang-18-examples 1:18.1.8-18 "
+  },
+  {
+    "apt": "clang-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "clang-19-doc 1:19.1.7-3 "
+  },
+  {
+    "apt": "clang-19-examples 1:19.1.7-3 "
+  },
+  {
+    "apt": "clang-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "clang-21-doc-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-21-examples-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-22-doc 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-22-examples 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-format-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "clang-format-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "clang-format-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "clang-format-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-format-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-format 1:19.0-63 "
+  },
+  {
+    "apt": "clang-tidy-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "clang-tidy-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "clang-tidy-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "clang-tidy-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-tidy-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-tidy 1:19.0-63 "
+  },
+  {
+    "apt": "clang-tools-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "clang-tools-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "clang-tools-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "clang-tools-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clang-tools-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clang-tools 1:19.0-63 "
+  },
+  {
+    "apt": "clang 1:19.0-63 "
+  },
+  {
+    "apt": "clangd-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "clangd-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "clangd-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "clangd-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "clangd-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "clangd 1:19.0-63 "
+  },
+  {
+    "apt": "clanlib-doc 1.0~svn3827-11.2 "
+  },
+  {
+    "apt": "clapper 0.8.0-2+b1 "
+  },
+  {
+    "apt": "clasp 3.3.5-4.2 "
+  },
+  {
+    "apt": "clatd 2.1.0-2+deb13u1 "
+  },
+  {
+    "apt": "claws-mail-acpi-notifier 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-address-keeper 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-archiver-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-attach-remover 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-attach-warner 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-bogofilter 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-bsfilter-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-clamd-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-dillo-viewer 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-doc 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-extra-plugins 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-fancy-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-feeds-reader 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-fetchinfo-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-i18n 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-keyword-warner 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-libravatar 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-litehtml-viewer 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-mailmbox-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-managesieve 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-multi-notifier 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-newmail-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-pdf-viewer 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-perl-filter 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-pgpinline 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-pgpmime 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-plugins 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-python-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-smime-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-spam-report 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-spamassassin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-themes 20221017+dfsg.1-1 "
+  },
+  {
+    "apt": "claws-mail-tnef-parser 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-tools 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail-vcalendar-plugin 4.3.1-1 "
+  },
+  {
+    "apt": "claws-mail 4.3.1-1 "
+  },
+  {
+    "apt": "clawsker 1.4.1-1 "
+  },
+  {
+    "apt": "clazy-tests 1.14-1 "
+  },
+  {
+    "apt": "clazy 1.14-1 "
+  },
+  {
+    "apt": "clblast-tests 1.6.3-1+b1 "
+  },
+  {
+    "apt": "clblast-utils 1.6.3-1+b1 "
+  },
+  {
+    "apt": "clc-intercal 1:1.00-3 "
+  },
+  {
+    "apt": "cldump 0.11~dfsg-8 "
+  },
+  {
+    "apt": "cleancss 5.3.3+~5.6.3-1 "
+  },
+  {
+    "apt": "clearcut 1.0.9+git20211013.b799afe-1 "
+  },
+  {
+    "apt": "clearsilver-dev 0.10.5-6+b1 "
+  },
+  {
+    "apt": "clementine 1.4.1+git27-g658f34ec4+dfsg-3 "
+  },
+  {
+    "apt": "cleo 0.004-4 "
+  },
+  {
+    "apt": "clevis-dracut 20-1 "
+  },
+  {
+    "apt": "clevis-initramfs 20-1 "
+  },
+  {
+    "apt": "clevis-luks 20-1 "
+  },
+  {
+    "apt": "clevis-systemd 20-1 "
+  },
+  {
+    "apt": "clevis-tpm2 20-1 "
+  },
+  {
+    "apt": "clevis-udisks2 20-1 "
+  },
+  {
+    "apt": "clevis 20-1 "
+  },
+  {
+    "apt": "cleware-traffic-light 1.0.8~git20240522.f5e418d-2 "
+  },
+  {
+    "apt": "clex 4.6.patch8-1+b1 "
+  },
+  {
+    "apt": "clfft-client 2.12.2-5+b2 "
+  },
+  {
+    "apt": "clfswm 20111015.git51b0a02-3 "
+  },
+  {
+    "apt": "clhep-doc 2.1.4.1+dfsg-1.2 "
+  },
+  {
+    "apt": "cli-common-dev 0.10+nmu2 "
+  },
+  {
+    "apt": "cli-common 0.10+nmu2 "
+  },
+  {
+    "apt": "cli-spinner 0.0~git20150423.610063b-4.1+b4 "
+  },
+  {
+    "apt": "click-dev 0.5.2-8 "
+  },
+  {
+    "apt": "click-doc 0.5.2-8 "
+  },
+  {
+    "apt": "click-man 0.4.2-0.1 "
+  },
+  {
+    "apt": "click-service 0.5.2-8 "
+  },
+  {
+    "apt": "click 0.5.2-8 "
+  },
+  {
+    "apt": "clinfo 3.0.25.02.14-1 "
+  },
+  {
+    "apt": "clipf 0.6-1 "
+  },
+  {
+    "apt": "cliphist 0.5.0-1+b9 "
+  },
+  {
+    "apt": "clipit 1.4.5+git20241103-1 "
+  },
+  {
+    "apt": "clipman 1.2.0+git20200218.39fd4fe-2+b18 "
+  },
+  {
+    "apt": "cliquer 1.21-3+b2 "
+  },
+  {
+    "apt": "clirr 0.6-8 "
+  },
+  {
+    "apt": "clisp-doc 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-berkeley-db 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-clx 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-dbus 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-gdbm 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-libsvm 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-pari 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-postgresql 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp-module-zlib 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clisp 1:2.49.20241228.gitc3ec11b-2 "
+  },
+  {
+    "apt": "clitest 0.5.0-1 "
+  },
+  {
+    "apt": "cloc 2.04-1 "
+  },
+  {
+    "apt": "clog 1.3.0+dfsg-1 "
+  },
+  {
+    "apt": "clojure 1.12.0-1 "
+  },
+  {
+    "apt": "clonalframe 1.2-11+b3 "
+  },
+  {
+    "apt": "clonalframeml 1.13-1 "
+  },
+  {
+    "apt": "clonalorigin 1.0-8+b1 "
+  },
+  {
+    "apt": "clonezilla 5.9.9-1 "
+  },
+  {
+    "apt": "closure-compiler 20130227+rhino-2 "
+  },
+  {
+    "apt": "cloud-enum 0.7-3 "
+  },
+  {
+    "apt": "cloud-guest-utils 0.33-1 "
+  },
+  {
+    "apt": "cloud-image-utils 0.33-1 "
+  },
+  {
+    "apt": "cloud-init 25.1.4-1+deb13u1 "
+  },
+  {
+    "apt": "cloud-initramfs-dyn-netconf 0.18.debian14 "
+  },
+  {
+    "apt": "cloud-initramfs-growroot 0.18.debian14 "
+  },
+  {
+    "apt": "cloud-initramfs-rescuevol 0.18.debian14 "
+  },
+  {
+    "apt": "cloud-sptheme-common 1.10.1.post20200504175005-7 "
+  },
+  {
+    "apt": "cloud-utils 0.33-1 "
+  },
+  {
+    "apt": "cloudcompare 2.13.2+git20240821+ds-1 "
+  },
+  {
+    "apt": "cloudflare-ddns 2.1.0-3 "
+  },
+  {
+    "apt": "cloudkitty-api 22.0.0-2 "
+  },
+  {
+    "apt": "cloudkitty-common 22.0.0-2 "
+  },
+  {
+    "apt": "cloudkitty-doc 22.0.0-2 "
+  },
+  {
+    "apt": "cloudkitty-processor 22.0.0-2 "
+  },
+  {
+    "apt": "cloudkitty-tempest-plugin 3.2.0-2 "
+  },
+  {
+    "apt": "cloudsql-proxy 1.33.14-1+b11 "
+  },
+  {
+    "apt": "clpeak 1.1.3-1 "
+  },
+  {
+    "apt": "clsync 0.4.5-2.1+b2 "
+  },
+  {
+    "apt": "clustalo 1.2.4-8 "
+  },
+  {
+    "apt": "clustalw 2.1+lgpl-7 "
+  },
+  {
+    "apt": "clustalx 2.1+lgpl-9+b1 "
+  },
+  {
+    "apt": "cluster-glue-dev 1.0.12-24+b1 "
+  },
+  {
+    "apt": "cluster-glue 1.0.12-24+b1 "
+  },
+  {
+    "apt": "clustershell 1.9.3-1 "
+  },
+  {
+    "apt": "clusterssh 4.18-1 "
+  },
+  {
+    "apt": "clutter-1.0-tests 1.26.4+git2779b932+dfsg-7+b2 "
+  },
+  {
+    "apt": "clzip 1.15-3 "
+  },
+  {
+    "apt": "cm-super-minimal 0.3.4-17 "
+  },
+  {
+    "apt": "cm-super-x11 0.3.4-17 "
+  },
+  {
+    "apt": "cm-super 0.3.4-17 "
+  },
+  {
+    "apt": "cmake-curses-gui 3.31.6-2 "
+  },
+  {
+    "apt": "cmake-data 3.31.6-2 "
+  },
+  {
+    "apt": "cmake-doc 3.31.6-2 "
+  },
+  {
+    "apt": "cmake-extras 1.8-1 "
+  },
+  {
+    "apt": "cmake-fedora 2.9.3-0.1 "
+  },
+  {
+    "apt": "cmake-format 0.6.13-6 "
+  },
+  {
+    "apt": "cmake-qt-gui 3.31.6-2 "
+  },
+  {
+    "apt": "cmake 3.31.6-2 "
+  },
+  {
+    "apt": "cmark-gfm 0.29.0.gfm.13-4 "
+  },
+  {
+    "apt": "cmark 0.30.2-6+b2 "
+  },
+  {
+    "apt": "cmatrix-xfont 2.0-6 "
+  },
+  {
+    "apt": "cmatrix 2.0-6 "
+  },
+  {
+    "apt": "cmdreader 1.5-3 "
+  },
+  {
+    "apt": "cme 1.041-1 "
+  },
+  {
+    "apt": "cmigemo-common 1:1.2+gh0.20220623-1 "
+  },
+  {
+    "apt": "cmigemo 1:1.2+gh0.20220623-1+b2 "
+  },
+  {
+    "apt": "cminpack-doc 1.3.6-5 "
+  },
+  {
+    "apt": "cmis-client 0.6.2-2.1+b1 "
+  },
+  {
+    "apt": "cmock 2.5.3+git40-g379a9a8-2 "
+  },
+  {
+    "apt": "cmocka-doc 1.1.7-3 "
+  },
+  {
+    "apt": "cmor-tables 3.3-2 "
+  },
+  {
+    "apt": "cmospwd 5.0+dfsg-2.1 "
+  },
+  {
+    "apt": "cmsscanner 0.1.2-2 "
+  },
+  {
+    "apt": "cmst 2023.03.14-2 "
+  },
+  {
+    "apt": "cmt 1.18-1 "
+  },
+  {
+    "apt": "cmtk 3.3.1p2+dfsg-3 "
+  },
+  {
+    "apt": "cmus-plugin-ffmpeg 2.12.0-1 "
+  },
+  {
+    "apt": "cmus 2.12.0-1 "
+  },
+  {
+    "apt": "cmuscheme48-el 1.9.2-4 "
+  },
+  {
+    "apt": "cnee 3.19-9.2 "
+  },
+  {
+    "apt": "cntlm 0.92.3-1.3 "
+  },
+  {
+    "apt": "cntr 1.6.0-2+b2 "
+  },
+  {
+    "apt": "cnvkit 0.9.12-1 "
+  },
+  {
+    "apt": "cobertura 2.1.1-2 "
+  },
+  {
+    "apt": "cobra-cli 1.3.0-3+b17 "
+  },
+  {
+    "apt": "cobra 1.8.1-1 "
+  },
+  {
+    "apt": "coccinelle 1.3.0.deb-1+b2 "
+  },
+  {
+    "apt": "cockpit-389-ds 3.1.2+dfsg1-1+deb13u1 "
+  },
+  {
+    "apt": "cockpit-bridge,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-doc,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-files-backports 46-1~bpo13+1 "
+  },
+  {
+    "apt": "cockpit-machines 332-1 "
+  },
+  {
+    "apt": "cockpit-networkmanager,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-packagekit,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-podman 108-1 "
+  },
+  {
+    "apt": "cockpit-sosreport,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-storaged,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-system,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit-ws,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "cockpit,stable-security 337-1+deb13u2 "
+  },
+  {
+    "apt": "coco-cpp 20120102-4 "
+  },
+  {
+    "apt": "coco-doc 20060919.0-2 "
+  },
+  {
+    "apt": "coco-java 20110419-5 "
+  },
+  {
+    "apt": "cod-tools 3.11.0+dfsg-1 "
+  },
+  {
+    "apt": "coda 2.25.5-1 "
+  },
+  {
+    "apt": "code-minimap 0.6.8+dfsg-1 "
+  },
+  {
+    "apt": "code2html 0.9.1-6 "
+  },
+  {
+    "apt": "codeblocks-common 25.03+dfsg-2 "
+  },
+  {
+    "apt": "codeblocks-contrib 25.03+dfsg-2 "
+  },
+  {
+    "apt": "codeblocks-dev 25.03+dfsg-2 "
+  },
+  {
+    "apt": "codeblocks 25.03+dfsg-2 "
+  },
+  {
+    "apt": "codec2 1.2.0-3 "
+  },
+  {
+    "apt": "codecgraph 20120114-5 "
+  },
+  {
+    "apt": "codecrypt 1.8-1+b2 "
+  },
+  {
+    "apt": "codegroup 20080907+ds1-1 "
+  },
+  {
+    "apt": "codelite-plugins 17.0.0+dfsg-4 "
+  },
+  {
+    "apt": "codelite 17.0.0+dfsg-4 "
+  },
+  {
+    "apt": "codequery 1.0.0+dfsg-1 "
+  },
+  {
+    "apt": "coderay 1.1.3-8 "
+  },
+  {
+    "apt": "codesearch 1.2.0-1+b8 "
+  },
+  {
+    "apt": "codespell 2.4.1-1 "
+  },
+  {
+    "apt": "codfis 0.4.7-3 "
+  },
+  {
+    "apt": "codonw 1.4.4-8 "
+  },
+  {
+    "apt": "coffeescript-doc 2.7.0+dfsg1-2 "
+  },
+  {
+    "apt": "coffeescript 2.7.0+dfsg1-2 "
+  },
+  {
+    "apt": "cog 0.18.4-1 "
+  },
+  {
+    "apt": "cohomcalg-common 0.32+ds-6 "
+  },
+  {
+    "apt": "cohomcalg 0.32+ds-6+b1 "
+  },
+  {
+    "apt": "coinor-cbc 2.10.12+ds-1 "
+  },
+  {
+    "apt": "coinor-clp 1.17.10+ds-1 "
+  },
+  {
+    "apt": "coinor-csdp-doc 6.2.0-5 "
+  },
+  {
+    "apt": "coinor-csdp 6.2.0-5+b2 "
+  },
+  {
+    "apt": "coinor-ipopt 3.14.17-3 "
+  },
+  {
+    "apt": "coinor-libbonmin-dev 1.8.9-3 "
+  },
+  {
+    "apt": "coinor-libbonmin4t64 1.8.9-3 "
+  },
+  {
+    "apt": "coinor-libcbc-dev 2.10.12+ds-1 "
+  },
+  {
+    "apt": "coinor-libcbc-doc 2.10.12+ds-1 "
+  },
+  {
+    "apt": "coinor-libcbc3.1,now 2.10.12+ds-1  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libcgl-dev 0.60.9+ds-1 "
+  },
+  {
+    "apt": "coinor-libcgl-doc 0.60.9+ds-1 "
+  },
+  {
+    "apt": "coinor-libcgl1,now 0.60.9+ds-1  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libclp-dev 1.17.10+ds-1 "
+  },
+  {
+    "apt": "coinor-libclp-doc 1.17.10+ds-1 "
+  },
+  {
+    "apt": "coinor-libclp1,now 1.17.10+ds-1  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libcoinmp-dev 1.8.4+dfsg-2 "
+  },
+  {
+    "apt": "coinor-libcoinmp0,now 1.8.4+dfsg-2  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libcoinutils-dev 2.11.11+ds-5 "
+  },
+  {
+    "apt": "coinor-libcoinutils-doc 2.11.11+ds-5 "
+  },
+  {
+    "apt": "coinor-libcoinutils3v5,now 2.11.11+ds-5  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libdylp-dev 1.10.4-3+b2 "
+  },
+  {
+    "apt": "coinor-libdylp-doc 1.10.4-3 "
+  },
+  {
+    "apt": "coinor-libdylp1 1.10.4-3+b2 "
+  },
+  {
+    "apt": "coinor-libipopt-dev 3.14.17-3 "
+  },
+  {
+    "apt": "coinor-libipopt-doc 3.14.17-3 "
+  },
+  {
+    "apt": "coinor-libipopt3 3.14.17-3 "
+  },
+  {
+    "apt": "coinor-libosi-dev 0.108.10+ds-2 "
+  },
+  {
+    "apt": "coinor-libosi-doc 0.108.10+ds-2 "
+  },
+  {
+    "apt": "coinor-libosi1v5,now 0.108.10+ds-2  [insted,automatic]"
+  },
+  {
+    "apt": "coinor-libsymphony-dev 5.7.2+dfsg-1 "
+  },
+  {
+    "apt": "coinor-libsymphony-doc 5.7.2+dfsg-1 "
+  },
+  {
+    "apt": "coinor-libsymphony3 5.7.2+dfsg-1 "
+  },
+  {
+    "apt": "coinor-libvol-dev 1.5.4-4 "
+  },
+  {
+    "apt": "coinor-libvol-doc 1.5.4-4 "
+  },
+  {
+    "apt": "coinor-libvol1 1.5.4-4 "
+  },
+  {
+    "apt": "coinor-symphony 5.7.2+dfsg-1 "
+  },
+  {
+    "apt": "coinst 1.9.3-6+b4 "
+  },
+  {
+    "apt": "colcon 0.19.0-1 "
+  },
+  {
+    "apt": "collada-urdf-tools 1.12.13-11+b2 "
+  },
+  {
+    "apt": "collatinus 12.2-2+b1 "
+  },
+  {
+    "apt": "collectd-core 5.12.0-26 "
+  },
+  {
+    "apt": "collectd-dev 5.12.0-26 "
+  },
+  {
+    "apt": "collectd-utils 5.12.0-26 "
+  },
+  {
+    "apt": "collectd 5.12.0-26 "
+  },
+  {
+    "apt": "collectl 4.3.1-1 "
+  },
+  {
+    "apt": "colmap 3.10-2 "
+  },
+  {
+    "apt": "colobot-common-sounds 0.2.2-1 "
+  },
+  {
+    "apt": "colobot-common-textures 0.2.2-1 "
+  },
+  {
+    "apt": "colobot-common 0.2.2-1 "
+  },
+  {
+    "apt": "colobot-dev-doc 0.2.2-1 "
+  },
+  {
+    "apt": "colobot 0.2.2-1 "
+  },
+  {
+    "apt": "color-picker 1.0.3-3 "
+  },
+  {
+    "apt": "colorcode 0.8.7-1+b1 "
+  },
+  {
+    "apt": "colord-data,now 1.4.7-3  [installed,automatic]"
+  },
+  {
+    "apt": "colord-gtk-utils 0.3.1-1+b1 "
+  },
+  {
+    "apt": "colord-kde 25.04.0-1 "
+  },
+  {
+    "apt": "colord-sensor-argyll 1.4.7-3 "
+  },
+  {
+    "apt": "colord-tests 1.4.7-3 "
+  },
+  {
+    "apt": "colord,now 1.4.7-3  [insted,automatic]"
+  },
+  {
+    "apt": "colordiff 1.0.21-1 "
+  },
+  {
+    "apt": "colorhug-client 0.2.8-6 "
+  },
+  {
+    "apt": "colorize 0.66-1 "
+  },
+  {
+    "apt": "colorized-logs 2.7-1 "
+  },
+  {
+    "apt": "colormake 0.9.20140504-5 "
+  },
+  {
+    "apt": "colortail 0.3.4+git20191125.ad3bc53-1 "
+  },
+  {
+    "apt": "colortest-python 3.0.2-1 "
+  },
+  {
+    "apt": "colortest 20110624-10 "
+  },
+  {
+    "apt": "colossal-cave-adventure 1.6-1 "
+  },
+  {
+    "apt": "colplot 5.2.0-1.3 "
+  },
+  {
+    "apt": "comerr-dev 2.1-1.47.2-3+b12 "
+  },
+  {
+    "apt": "comet-ms 2019015+cleaned1-4.1 "
+  },
+  {
+    "apt": "comgt 0.32-6 "
+  },
+  {
+    "apt": "comitup 1.43-1 "
+  },
+  {
+    "apt": "comixcursors-lefthanded-opaque 0.9.1-3 "
+  },
+  {
+    "apt": "comixcursors-lefthanded 0.9.1-3 "
+  },
+  {
+    "apt": "comixcursors-righthanded-opaque 0.9.1-3 "
+  },
+  {
+    "apt": "comixcursors-righthanded 0.9.1-3 "
+  },
+  {
+    "apt": "command-not-found 23.04.0-2 "
+  },
+  {
+    "apt": "commit-patch 2.6.2-2 "
+  },
+  {
+    "apt": "compartment 1.1.0-5.2 "
+  },
+  {
+    "apt": "compass-blend-modes-plugin 0.0.3+20150331~dfsg-3 "
+  },
+  {
+    "apt": "compass-blueprint-plugin 1.0.0-5 "
+  },
+  {
+    "apt": "compass-breakpoint-plugin 3.0.0-1 "
+  },
+  {
+    "apt": "compass-color-schemer-plugin 0.2.8+20140309-4 "
+  },
+  {
+    "apt": "compass-fancy-buttons-plugin 1.1.1~20120313-7 "
+  },
+  {
+    "apt": "compass-h5bp-plugin 1.0.0-6 "
+  },
+  {
+    "apt": "compass-layoutgala-plugin 0.2.1-3 "
+  },
+  {
+    "apt": "compass-normalize-plugin 7.0.1-3 "
+  },
+  {
+    "apt": "compass-sassy-maps-plugin 0.4.0-6 "
+  },
+  {
+    "apt": "compass-toolkit-plugin 2.10.2-2 "
+  },
+  {
+    "apt": "compface 1:1.5.2-6.1 "
+  },
+  {
+    "apt": "compiz-bcop 2:0.8.18-3 "
+  },
+  {
+    "apt": "compiz-boxmenu 1.1.12-7+b1 "
+  },
+  {
+    "apt": "compiz-core 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz-dev 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz-gnome 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz-mate 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz-plugins-experimental 2:0.8.18-4 "
+  },
+  {
+    "apt": "compiz-plugins-extra 2:0.8.18-4 "
+  },
+  {
+    "apt": "compiz-plugins-main 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz-plugins 2:0.8.18-8 "
+  },
+  {
+    "apt": "compiz 2:0.8.18-8 "
+  },
+  {
+    "apt": "compizconfig-settings-manager 2:0.8.18-5 "
+  },
+  {
+    "apt": "complexity-doc 1.13-1 "
+  },
+  {
+    "apt": "complexity 1.13-1+b1 "
+  },
+  {
+    "apt": "compose-spec 2.4.8-1 "
+  },
+  {
+    "apt": "composer 2.8.8-1+deb13u4 "
+  },
+  {
+    "apt": "comprez 2.7.3-2 "
+  },
+  {
+    "apt": "comptext 1.0.1-6+b1 "
+  },
+  {
+    "apt": "compton 1-3+b1 "
+  },
+  {
+    "apt": "comptty 1.0.1-5+b1 "
+  },
+  {
+    "apt": "con-duct 0.11.0-2 "
+  },
+  {
+    "apt": "concalc 0.9.3-1 "
+  },
+  {
+    "apt": "concavity 0.1+dfsg.1-6 "
+  },
+  {
+    "apt": "concordance-common 1.5-3.1 "
+  },
+  {
+    "apt": "concordance 1.5-3.1+b1 "
+  },
+  {
+    "apt": "conda-package-handling 2.3.0-1 "
+  },
+  {
+    "apt": "condor-annex-ec2 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condor-dev 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condor-doc 23.9.6+dfsg-2.1 "
+  },
+  {
+    "apt": "condor-kbdd 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condor-test 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condor-upgrade-checks 23.9.6+dfsg-2.1 "
+  },
+  {
+    "apt": "condor-vm-gahp 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condor 23.9.6+dfsg-2.1+b10 "
+  },
+  {
+    "apt": "condure 1.10.0-8+b1 "
+  },
+  {
+    "apt": "confclerk 0.7.2-1 "
+  },
+  {
+    "apt": "confget 5.1.2-2 "
+  },
+  {
+    "apt": "config-package-dev 5.5.1 "
+  },
+  {
+    "apt": "configure-debian 1.0.3+nmu3 "
+  },
+  {
+    "apt": "confy 0.8.0-1 "
+  },
+  {
+    "apt": "congruity 21-1 "
+  },
+  {
+    "apt": "conjugar 0.8.5-2+b3 "
+  },
+  {
+    "apt": "conky- 1.22.1-1 "
+  },
+  {
+    "apt": "conky-cli 1.22.1-1 "
+  },
+  {
+    "apt": "conky-std 1.22.1-1 "
+  },
+  {
+    "apt": "conman 0.3.1-1 "
+  },
+  {
+    "apt": "conmon 2.1.12-4 "
+  },
+  {
+    "apt": "conmux 0.12.0-4 "
+  },
+  {
+    "apt": "connect-proxy 1.105-2 "
+  },
+  {
+    "apt": "connectagram-data 1.3.8-1 "
+  },
+  {
+    "apt": "connectagram 1.3.8-1 "
+  },
+  {
+    "apt": "connectome-workbench-dbg 2.0.1-1 "
+  },
+  {
+    "apt": "connectome-workbench 2.0.1-1 "
+  },
+  {
+    "apt": "connman-dev 1.44-3 "
+  },
+  {
+    "apt": "connman-doc 1.44-3 "
+  },
+  {
+    "apt": "connman-gtk 1.1.1+git20180626.b72c6ab-4 "
+  },
+  {
+    "apt": "connman-tests 1.44-3 "
+  },
+  {
+    "apt": "connman-ui 0~20150623-1+b3 "
+  },
+  {
+    "apt": "connman-vpn 1.44-3 "
+  },
+  {
+    "apt": "connman 1.44-3 "
+  },
+  {
+    "apt": "conntrack 1:1.4.8-2 "
+  },
+  {
+    "apt": "conntrackd 1:1.4.8-2 "
+  },
+  {
+    "apt": "conservation-code 20110309.0-8 "
+  },
+  {
+    "apt": "conserver-client 8.2.7-3 "
+  },
+  {
+    "apt": "conserver-server 8.2.7-3 "
+  },
+  {
+    "apt": "consolation 0.0.10-1+b1 "
+  },
+  {
+    "apt": "console-braille 1.11 "
+  },
+  {
+    "apt": "console-common 0.7.91 "
+  },
+  {
+    "apt": "console-cyrillic 0.9-18 "
+  },
+  {
+    "apt": "console-data 2:1.12-9 "
+  },
+  {
+    "apt": "console-log 1.2-2.1 "
+  },
+  {
+    "apt": "console-setup-linux 1.242~deb13u1 "
+  },
+  {
+    "apt": "console-setup-mini 1.242~deb13u1 "
+  },
+  {
+    "apt": "console-setup 1.242~deb13u1 "
+  },
+  {
+    "apt": "consolekit 1.2.6-4+b1 "
+  },
+  {
+    "apt": "conspy 1.16-1+b1 "
+  },
+  {
+    "apt": "contactsd 1.4.15-1 "
+  },
+  {
+    "apt": "containerd,stable-security 1.7.24~ds1-6+deb13u1 "
+  },
+  {
+    "apt": "containernetworking-plugins 1.1.1+ds1-3+b17 "
+  },
+  {
+    "apt": "containers-storage 1.57.2+ds1-1+b2 "
+  },
+  {
+    "apt": "context-modules 20240428-5 "
+  },
+  {
+    "apt": "context 2024.04.01.20240428+dfsg-2 "
+  },
+  {
+    "apt": "contextfree 3.4.2+dfsg-1+b2 "
+  },
+  {
+    "apt": "controku 1.1.0-3 "
+  },
+  {
+    "apt": "conv-tools 20160905-5 "
+  },
+  {
+    "apt": "converseen 0.14.0.0-1 "
+  },
+  {
+    "apt": "convert 0.8.0-3 all"
+  },
+  {
+    "apt": "convlit 1.8-7 "
+  },
+  {
+    "apt": "convmv 2.06+repack-1 "
+  },
+  {
+    "apt": "cookiecutter 2.6.0-2 "
+  },
+  {
+    "apt": "cookietool 2.5-7 "
+  },
+  {
+    "apt": "cool-retro-term 1.2.0+ds2-4 "
+  },
+  {
+    "apt": "coolkey 1.1.0-16.1 "
+  },
+  {
+    "apt": "coolmail 1.3-13+b1 "
+  },
+  {
+    "apt": "coop-computing-tools-dev 1:7.14.5-1+b2 "
+  },
+  {
+    "apt": "coop-computing-tools-doc 1:7.14.5-1 "
+  },
+  {
+    "apt": "coop-computing-tools 1:7.14.5-1+b2 "
+  },
+  {
+    "apt": "coot-data 1.1.15+dfsg-1 "
+  },
+  {
+    "apt": "coot-doc 1.1.15+dfsg-1 "
+  },
+  {
+    "apt": "coot 1.1.15+dfsg-1+b1 "
+  },
+  {
+    "apt": "copyq-doc 10.0.0-1 "
+  },
+  {
+    "apt": "copyq-plugins 10.0.0-1 "
+  },
+  {
+    "apt": "copyq 10.0.0-1 "
+  },
+  {
+    "apt": "copyright-update 2016.1018-6 "
+  },
+  {
+    "apt": "coq-dpdgraph-tools 1.0+8.20-1+b4 "
+  },
+  {
+    "apt": "coq-serapi 8.20.0+0.20.0-1+b4 "
+  },
+  {
+    "apt": "coq 8.20.1+dfsg-1+b1 "
+  },
+  {
+    "apt": "coqide 8.20.1+dfsg-1+b1 "
+  },
+  {
+    "apt": "coqprime-tools 8.20.1-1+b4 "
+  },
+  {
+    "apt": "coreboot-utils-doc 24.12+dfsg-2 "
+  },
+  {
+    "apt": "coreboot-utils 24.12+dfsg-2 "
+  },
+  {
+    "apt": "corectrl 1.4.3+ds-2 "
+  },
+  {
+    "apt": "coredhcp-client 0.0.0+git.20220602.a2552c5-2+b1 "
+  },
+  {
+    "apt": "coredhcp-server 0.0.0+git.20220602.a2552c5-2+b1 "
+  },
+  {
+    "apt": "corekeeper 1.7 "
+  },
+  {
+    "apt": "coreutils,now 9.7-3  [insted]"
+  },
+  {
+    "apt": "corkscrew 2.0-15 "
+  },
+  {
+    "apt": "corosync-doc,stable-security 3.1.9-2+deb13u1 "
+  },
+  {
+    "apt": "corosync-notifyd,stable-security 3.1.9-2+deb13u1 "
+  },
+  {
+    "apt": "corosync-qdevice 3.0.3-2 "
+  },
+  {
+    "apt": "corosync-qnetd 3.0.3-2 "
+  },
+  {
+    "apt": "corosync-vqsim,stable-security 3.1.9-2+deb13u1 "
+  },
+  {
+    "apt": "corosync,stable-security 3.1.9-2+deb13u1 "
+  },
+  {
+    "apt": "corrosion 0.5.0-1 "
+  },
+  {
+    "apt": "cortado 0.6.0-5 "
+  },
+  {
+    "apt": "cosign 2.5.0-2+b5 "
+  },
+  {
+    "apt": "cotp 1.9.2-1+b3 "
+  },
+  {
+    "apt": "coturn 4.6.1-2 "
+  },
+  {
+    "apt": "courier-authdaemon 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-dev 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-ldap 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-mysql 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-pipe 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-postgresql 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-sqlite 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib-userdb 0.72.4-1 "
+  },
+  {
+    "apt": "courier-authlib 0.72.4-1 "
+  },
+  {
+    "apt": "courier-base 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-doc 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-faxmail 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-filter-perl 0.200+ds-6 "
+  },
+  {
+    "apt": "courier-imap 5.2.11+1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-ldap 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-mlm 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-mta 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-pcp 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-pop 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "courier-webadmin 1.4.1-3+deb13u2 "
+  },
+  {
+    "apt": "couriergraph 0.25-7 "
+  },
+  {
+    "apt": "covered-doc 0.7.10-5 "
+  },
+  {
+    "apt": "covered 0.7.10-5 "
+  },
+  {
+    "apt": "covtobed-examples 1.3.5+dfsg-2 "
+  },
+  {
+    "apt": "covtobed 1.3.5+dfsg-2 "
+  },
+  {
+    "apt": "cowbuilder 0.90 "
+  },
+  {
+    "apt": "cowdancer 0.90 "
+  },
+  {
+    "apt": "cowpatty 4.8-3+b2 "
+  },
+  {
+    "apt": "cowsay-off 3.03+dfsg2-8 "
+  },
+  {
+    "apt": "cowsay 3.03+dfsg2-8 "
+  },
+  {
+    "apt": "cozy 1.3.0-3 "
+  },
+  {
+    "apt": "cp2k-data 2025.1-1.1 "
+  },
+  {
+    "apt": "cp2k 2025.1-1.1 "
+  },
+  {
+    "apt": "cpan-listchanges 0.08-2 "
+  },
+  {
+    "apt": "cpanminus 1.7048-1 "
+  },
+  {
+    "apt": "cpanoutdated 0.32-2 "
+  },
+  {
+    "apt": "cpants-lint 0.05-6 "
+  },
+  {
+    "apt": "cpdb-backend-cups 2.0b5-1 "
+  },
+  {
+    "apt": "cpdb-libs-tools 2.0~b5-1.2+b3 "
+  },
+  {
+    "apt": "cpio,now 2.15+dfsg-2  [insted]"
+  },
+  {
+    "apt": "cpipe 3.0.1-2.1 "
+  },
+  {
+    "apt": "cplay-ng 5.4.0-1 "
+  },
+  {
+    "apt": "cpluff-loader 0.2.0+ds1-2+b3 "
+  },
+  {
+    "apt": "cpm 0.32-1.6 "
+  },
+  {
+    "apt": "cpmtools 2.23-7 "
+  },
+  {
+    "apt": "cpp-12-aarch64-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-alpha-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-arc-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-arm-linux-gnueabi 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-arm-linux-gnueabihf 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-hppa-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-i686-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-m68k-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-powerpc-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-powerpc64-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-powerpc64le-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-riscv64-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-s390x-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-sh4-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-sparc64-linux-gnu 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12-x86-64-linux-gnux32 12.4.0-5cross1 "
+  },
+  {
+    "apt": "cpp-12 12.4.0-5 "
+  },
+  {
+    "apt": "cpp-13-aarch64-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-alpha-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-arc-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-arm-linux-gnueabi 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-arm-linux-gnueabihf 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-for-build 13.3.0-16 "
+  },
+  {
+    "apt": "cpp-13-for-host 13.3.0-16 "
+  },
+  {
+    "apt": "cpp-13-hppa-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-i686-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-loongarch64-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-m68k-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-mips-linux-gnu 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mips64-linux-gnuabi64 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mips64el-linux-gnuabi64 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mipsel-linux-gnu 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mipsisa32r6-linux-gnu 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mipsisa32r6el-linux-gnu 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mipsisa64r6-linux-gnuabi64 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-mipsisa64r6el-linux-gnuabi64 13.3.0-12cross1 "
+  },
+  {
+    "apt": "cpp-13-powerpc-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-powerpc64-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-powerpc64le-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-riscv64-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-s390x-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-sh4-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-sparc64-linux-gnu 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13-x86-64-linux-gnu 13.3.0-16 "
+  },
+  {
+    "apt": "cpp-13-x86-64-linux-gnux32 13.3.0-16cross1 "
+  },
+  {
+    "apt": "cpp-13 13.3.0-16 "
+  },
+  {
+    "apt": "cpp-14-aarch64-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-alpha-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-arc-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-arm-linux-gnueabi 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-arm-linux-gnueabihf 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-for-build 14.2.0-19 "
+  },
+  {
+    "apt": "cpp-14-for-host 14.2.0-19 "
+  },
+  {
+    "apt": "cpp-14-hppa-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-i686-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-loongarch64-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-m68k-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-mips-linux-gnu 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mips64-linux-gnuabi64 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mips64el-linux-gnuabi64 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mipsel-linux-gnu 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mipsisa32r6-linux-gnu 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mipsisa32r6el-linux-gnu 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mipsisa64r6-linux-gnuabi64 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-mipsisa64r6el-linux-gnuabi64 14.2.0-13cross1 "
+  },
+  {
+    "apt": "cpp-14-powerpc-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-powerpc64-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-powerpc64le-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-riscv64-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-s390x-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-sh4-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-sparc64-linux-gnu 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14-x86-64-linux-gnu,now 14.2.0-19  [insted,automatic]"
+  },
+  {
+    "apt": "cpp-14-x86-64-linux-gnux32 14.2.0-19cross1 "
+  },
+  {
+    "apt": "cpp-14,now 14.2.0-19  [insted,automatic]"
+  },
+  {
+    "apt": "cpp-aarch64-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-alpha-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-arc-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-arm-linux-gnueabi 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-arm-linux-gnueabihf 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-for-build 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-for-host 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-hppa-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-i686-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-loongarch64-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-m68k-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mips-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mips64-linux-gnuabi64 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mips64el-linux-gnuabi64 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mipsel-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mipsisa32r6-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mipsisa32r6el-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mipsisa64r6-linux-gnuabi64 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-mipsisa64r6el-linux-gnuabi64 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-powerpc-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-powerpc64-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-powerpc64le-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-riscv64-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-s390x-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-sh4-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-sparc64-linux-gnu 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp-x86-64-linux-gnu,now 4:14.2.0-1  [insted,automatic]"
+  },
+  {
+    "apt": "cpp-x86-64-linux-gnux32 4:14.2.0-1 "
+  },
+  {
+    "apt": "cpp,now 4:14.2.0-1  [insted,automatic]"
+  },
+  {
+    "apt": "cppcheck-gui 2.17.1-2 "
+  },
+  {
+    "apt": "cppcheck 2.17.1-2 "
+  },
+  {
+    "apt": "cppgir-backports 2.0+git20260518.0bdd2b6-2~bpo13+1 "
+  },
+  {
+    "apt": "cpphs 1.20.9.1-4+b1 "
+  },
+  {
+    "apt": "cppi 1.18-3 "
+  },
+  {
+    "apt": "cpplint 1.6.1-3 "
+  },
+  {
+    "apt": "cppman 0.5.7+dfsg-2 "
+  },
+  {
+    "apt": "cppo 1.8.0-1+b2 "
+  },
+  {
+    "apt": "cppreference-doc-en-html 20170409-2 "
+  },
+  {
+    "apt": "cppreference-doc-en-qch 20170409-2 "
+  },
+  {
+    "apt": "cpptraj 5.1.0+dfsg-4+b1 "
+  },
+  {
+    "apt": "cpputest 4.0-3 "
+  },
+  {
+    "apt": "cppzmq-dev 4.10.0-1+b2 "
+  },
+  {
+    "apt": "cproto 4.7x-1 "
+  },
+  {
+    "apt": "cpu-checker 0.7-1.4 "
+  },
+  {
+    "apt": "cpu-x 5.2.0-0.4 "
+  },
+  {
+    "apt": "cpu 1.4.3-15+b1 "
+  },
+  {
+    "apt": "cpucycles 0~20240318-2 "
+  },
+  {
+    "apt": "cpufetch 1.06-2 "
+  },
+  {
+    "apt": "cpuid 20250316-1 "
+  },
+  {
+    "apt": "cpuidtool 0.7.1+repack1-0.2 "
+  },
+  {
+    "apt": "cpuinfo 0.0~git20250327.39ea79a-1 "
+  },
+  {
+    "apt": "cpulimit 3.1-1 "
+  },
+  {
+    "apt": "cpupower-gui 1.0.0-5 "
+  },
+  {
+    "apt": "cpuset 1.6.2-2 "
+  },
+  {
+    "apt": "cpustat 0.03.00-1 "
+  },
+  {
+    "apt": "cputool 0.0.8-2+b2 "
+  },
+  {
+    "apt": "cqrlog-data 2.5.2-5 "
+  },
+  {
+    "apt": "cqrlog 2.5.2-5 "
+  },
+  {
+    "apt": "crac 2.5.2+dfsg-6 "
+  },
+  {
+    "apt": "crack-attack 1.1.14-11 "
+  },
+  {
+    "apt": "crack-common 5.0a-17 "
+  },
+  {
+    "apt": "crack-md5 5.0a-17 "
+  },
+  {
+    "apt": "crack 5.0a-17 "
+  },
+  {
+    "apt": "cracklib-runtime,now 2.9.6-5.2+b1  [insted,automatic]"
+  },
+  {
+    "apt": "cramfsswap 1.4.4 "
+  },
+  {
+    "apt": "crash 8.0.6-1 "
+  },
+  {
+    "apt": "crashmail 1.7-4 "
+  },
+  {
+    "apt": "crashme 2.8.5-2 "
+  },
+  {
+    "apt": "crasm 1.8-3 "
+  },
+  {
+    "apt": "crawl-common 2:0.28.0-1.1 "
+  },
+  {
+    "apt": "crawl-tiles-data 2:0.28.0-1.1 "
+  },
+  {
+    "apt": "crawl-tiles 2:0.28.0-1.1 "
+  },
+  {
+    "apt": "crawl 2:0.28.0-1.1 "
+  },
+  {
+    "apt": "crazywa 0.0.0~git2019.06.13-3 "
+  },
+  {
+    "apt": "cream 0.43-4 "
+  },
+  {
+    "apt": "create-resources 0.1.3-6 "
+  },
+  {
+    "apt": "createfp 3.4.7-1+b1 "
+  },
+  {
+    "apt": "createrepo-c 1.2.0-2+b1 "
+  },
+  {
+    "apt": "creddump7 0.1+git20190429-1.1 "
+  },
+  {
+    "apt": "credential-sheets 0.0.3-4 "
+  },
+  {
+    "apt": "creduce 2.11.0~20240909-2 "
+  },
+  {
+    "apt": "cricket 1.0.5-23 "
+  },
+  {
+    "apt": "crimson 0.5.3-1 "
+  },
+  {
+    "apt": "crip 3.9-4 "
+  },
+  {
+    "apt": "crispy-doom 7.0-1 "
+  },
+  {
+    "apt": "critcl 3.3.1+dfsg-1 "
+  },
+  {
+    "apt": "criticalmass-data 1:1.0.2-4 "
+  },
+  {
+    "apt": "criticalmass 1:1.0.2-4+b1 "
+  },
+  {
+    "apt": "critterding 1.0-beta12.1+dfsg-1 "
+  },
+  {
+    "apt": "criu 4.1.1-1 "
+  },
+  {
+    "apt": "crm114 20100106-11 "
+  },
+  {
+    "apt": "crmsh-doc 5.0.0~rc1-1 "
+  },
+  {
+    "apt": "crmsh 5.0.0~rc1-1 "
+  },
+  {
+    "apt": "cron-apt 0.13.0.1 "
+  },
+  {
+    "apt": "cron-daemon-common,now 3.0pl1-197  [installed]"
+  },
+  {
+    "apt": "cron,now 3.0pl1-197  [insted]"
+  },
+  {
+    "apt": "cronic 3-2.1 "
+  },
+  {
+    "apt": "cronie 1.7.2-4 "
+  },
+  {
+    "apt": "cronolog 1.6.2+rpk-5 "
+  },
+  {
+    "apt": "cronometer 0.9.9+dfsg1-2 "
+  },
+  {
+    "apt": "cronutils 1.10-2 "
+  },
+  {
+    "apt": "cross-config 2.6.20 "
+  },
+  {
+    "apt": "cross-exe-wrapper 0.2.6 "
+  },
+  {
+    "apt": "crossbuild-essential- 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-arm64 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-armel 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-armhf 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-i386 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-mips64 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mips64el 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mips64r6 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mips64r6el 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mips 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mipsel 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mipsr6 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-mipsr6el 12.9 "
+  },
+  {
+    "apt": "crossbuild-essential-powerpc 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-ppc64el 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-riscv64 12.12 "
+  },
+  {
+    "apt": "crossbuild-essential-s390x 12.12 "
+  },
+  {
+    "apt": "crossfire-client-images 1.70.0-2 "
+  },
+  {
+    "apt": "crossfire-client 1.75.3-1 "
+  },
+  {
+    "apt": "crossfire-common 1.75.0-8.1 "
+  },
+  {
+    "apt": "crossfire-doc 1.75.0-8.1 "
+  },
+  {
+    "apt": "crossfire-maps 1.75.0+dfsg1-1 "
+  },
+  {
+    "apt": "crossfire-server 1.75.0-8.1 "
+  },
+  {
+    "apt": "crossgrader 0.0.3+nmu4 "
+  },
+  {
+    "apt": "crosshurd 1.7.64 "
+  },
+  {
+    "apt": "crow-translate 2.11.1+git20240108+ds-2 "
+  },
+  {
+    "apt": "crowdsec-custom-bouncer 0.0.15-4+b10 "
+  },
+  {
+    "apt": "crowdsec-firew-bouncer 0.0.25-5+b11 "
+  },
+  {
+    "apt": "crowdsec 1.4.6-10+b5 "
+  },
+  {
+    "apt": "crrcsim-data 0.9.13-3.2 "
+  },
+  {
+    "apt": "crrcsim-doc 0.9.13-3.2 "
+  },
+  {
+    "apt": "crrcsim 0.9.13-3.2+b1 "
+  },
+  {
+    "apt": "crudini 0.9.6-1 "
+  },
+  {
+    "apt": "cruft-ng 0.9.71 "
+  },
+  {
+    "apt": "cruft 0.9.71 "
+  },
+  {
+    "apt": "crun 1.21-1 "
+  },
+  {
+    "apt": "crunch 3.6-3 "
+  },
+  {
+    "apt": "crust-firmware 0.6-1 "
+  },
+  {
+    "apt": "cryfs 0.11.4-3 "
+  },
+  {
+    "apt": "cryptmount 6.3.0-1 "
+  },
+  {
+    "apt": "cryptominisat 5.11.21+dfsg1-2 "
+  },
+  {
+    "apt": "cryptopant 1.3.1-3 "
+  },
+  {
+    "apt": "cryptsetup-bin 2:2.7.5-2 "
+  },
+  {
+    "apt": "cryptsetup-initramfs 2:2.7.5-2 "
+  },
+  {
+    "apt": "cryptsetup-nuke-password 8 "
+  },
+  {
+    "apt": "cryptsetup-ssh 2:2.7.5-2 "
+  },
+  {
+    "apt": "cryptsetup-suspend 2:2.7.5-2 "
+  },
+  {
+    "apt": "cryptsetup 2:2.7.5-2 "
+  },
+  {
+    "apt": "crystal-doc 1.14.0+dfsg-1 "
+  },
+  {
+    "apt": "crystal-facet-uml 1.63.3-1 "
+  },
+  {
+    "apt": "crystal-samples 1.14.0+dfsg-1 "
+  },
+  {
+    "apt": "crystal 1.14.0+dfsg-1 "
+  },
+  {
+    "apt": "crystalcursors 1.1.1-14.1 "
+  },
+  {
+    "apt": "cs 3.2.0-1 "
+  },
+  {
+    "apt": "csb 1.2.5+dfsg-10 "
+  },
+  {
+    "apt": "cscope 15.9-2 "
+  },
+  {
+    "apt": "csh 20240808-2 "
+  },
+  {
+    "apt": "csladspa 1:6.11.1-1+b1 "
+  },
+  {
+    "apt": "csmith 2.3.0-8 "
+  },
+  {
+    "apt": "csound-data 1:6.18.1+dfsg-4 "
+  },
+  {
+    "apt": "csound-doc 1:7.00.0+dfsg-1 "
+  },
+  {
+    "apt": "csound-plugins 1.0.2~dfsg1-5 "
+  },
+  {
+    "apt": "csound-soundfont 1:6.18.1+dfsg-4 "
+  },
+  {
+    "apt": "csound-utils 1:6.18.1+dfsg-4 "
+  },
+  {
+    "apt": "csound 1:6.18.1+dfsg-4 "
+  },
+  {
+    "apt": "csoundqt-examples 1.1.3+dfsg-1 "
+  },
+  {
+    "apt": "csoundqt 1.1.3+dfsg-1 "
+  },
+  {
+    "apt": "css2xslfo 1.6.2-3 "
+  },
+  {
+    "apt": "cssc 1.4.1-1 "
+  },
+  {
+    "apt": "cssmin 0.2.0-11 "
+  },
+  {
+    "apt": "csstidy 1.4-8 "
+  },
+  {
+    "apt": "cstocs 1:3.44-1.1 "
+  },
+  {
+    "apt": "cstream 4.0.0-1 "
+  },
+  {
+    "apt": "csv2latex 0.23.1-1 "
+  },
+  {
+    "apt": "csv2svg 0.2.2-2+b5 "
+  },
+  {
+    "apt": "csvkit-doc 2.0.1-3 "
+  },
+  {
+    "apt": "csvkit 2.0.1-3 "
+  },
+  {
+    "apt": "csvtool 2.4-3+b4 "
+  },
+  {
+    "apt": "csync2 2.0-42-g83b3644-3 "
+  },
+  {
+    "apt": "ctapi-dev 1.1+nmu1 "
+  },
+  {
+    "apt": "ctdb 2:4.22.11+dfsg-0+deb13u1 "
+  },
+  {
+    "apt": "ctdconverter 2.1-8 "
+  },
+  {
+    "apt": "ctffind 4.1.14-3 "
+  },
+  {
+    "apt": "cthreadpool-dev 0.0+git20231218.4eb5a69-2 "
+  },
+  {
+    "apt": "cthumb 4.2-5 "
+  },
+  {
+    "apt": "ctn-dev 3.2.0~dfsg-8 "
+  },
+  {
+    "apt": "ctn 3.2.0~dfsg-8 "
+  },
+  {
+    "apt": "ctorrent 1.3.4.dnh3.3.2-6 "
+  },
+  {
+    "apt": "ctpl 0.3.5+dfsg-2 "
+  },
+  {
+    "apt": "ctsim-doc 6.0.2-6 "
+  },
+  {
+    "apt": "ctsim-help 6.0.2-6 "
+  },
+  {
+    "apt": "ctsim 6.0.2-6+b5 "
+  },
+  {
+    "apt": "ctwm 4.1.0-1+b1 "
+  },
+  {
+    "apt": "cu 1.07-30 "
+  },
+  {
+    "apt": "cube2-data 1.3-1 "
+  },
+  {
+    "apt": "cube2-server 0.0.20201227+dfsg-2 "
+  },
+  {
+    "apt": "cube2 0.0.20201227+dfsg-2 "
+  },
+  {
+    "apt": "cube2font 1.5.1-1 "
+  },
+  {
+    "apt": "cubemap 1.5.2-3 "
+  },
+  {
+    "apt": "cubicsdr 0.2.7+dfsg-4 "
+  },
+  {
+    "apt": "cucumber 2.4.0-5 "
+  },
+  {
+    "apt": "cudf-tools 0.10-6+b1 "
+  },
+  {
+    "apt": "cue2toc 0.4-5.1 "
+  },
+  {
+    "apt": "cuetools 1.4.1-0.2 "
+  },
+  {
+    "apt": "culmus-fancy 0.0.20240129.1 "
+  },
+  {
+    "apt": "culmus 0.140-3 "
+  },
+  {
+    "apt": "cultivation 9+dfsg1-3 "
+  },
+  {
+    "apt": "cumin 5.1.1-1 "
+  },
+  {
+    "apt": "cup 0.11b-20160615-3 "
+  },
+  {
+    "apt": "cupp3 0.0+20190501.git986658-6 "
+  },
+  {
+    "apt": "cupp 0.0+20190501.git986658-6 "
+  },
+  {
+    "apt": "cups-backend-bjnp 2.0.3-5 "
+  },
+  {
+    "apt": "cups-browsed 1.28.17-6+deb13u1  [upgradable from: 1.28.17-6]"
+  },
+  {
+    "apt": "cups-bsd 2.4.10-3+deb13u2 "
+  },
+  {
+    "apt": "cups-client,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cups-common,now 2.4.10-3+deb13u2  [installed,automatic]"
+  },
+  {
+    "apt": "cups-core-drivers,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cups-daemon,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cups-filters-core-drivers 1.28.17-6+deb13u1  [upgradable from: 1.28.17-6]"
+  },
+  {
+    "apt": "cups-filters 1.28.17-6+deb13u1  [upgradable from: 1.28.17-6]"
+  },
+  {
+    "apt": "cups-ipp-utils,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cups-pk-helper,now 0.2.6-2.1  [insted,automatic]"
+  },
+  {
+    "apt": "cups-ppdc,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cups-server-common,now 2.4.10-3+deb13u2  [installed,automatic]"
+  },
+  {
+    "apt": "cups-tea4cups 3.14~alpha0+svn3576-2.1 "
+  },
+  {
+    "apt": "cups-x2go 3.0.1.4-2 "
+  },
+  {
+    "apt": "cups,now 2.4.10-3+deb13u2  [insted,automatic]"
+  },
+  {
+    "apt": "cupt-dbg 2.10.4+nmu2+b1 "
+  },
+  {
+    "apt": "cupt 2.10.4+nmu2+b1 "
+  },
+  {
+    "apt": "cura-engine 1:5.0.0-5 "
+  },
+  {
+    "apt": "cura 5.0.0-6 "
+  },
+  {
+    "apt": "curl,stable-security 8.14.1-2+deb13u7 "
+  },
+  {
+    "apt": "curlftpfs 0.9.2-10 "
+  },
+  {
+    "apt": "curseofwar-common 1.3.0-2 "
+  },
+  {
+    "apt": "curseofwar-sdl 1.3.0-2 "
+  },
+  {
+    "apt": "curseofwar 1.3.0-2 "
+  },
+  {
+    "apt": "curtain 0.3-2 "
+  },
+  {
+    "apt": "curvedns 0.87-6+b3 "
+  },
+  {
+    "apt": "custodia 0.6.0-5.2 "
+  },
+  {
+    "apt": "cutadapt 4.7-2 "
+  },
+  {
+    "apt": "cutecom 0.51.0-1+b2 "
+  },
+  {
+    "apt": "cutemaze 1.3.5-1 "
+  },
+  {
+    "apt": "cutesdr 1.20-4+b1 "
+  },
+  {
+    "apt": "cutesv 2.1.1-1 "
+  },
+  {
+    "apt": "cutils 1.6-7 "
+  },
+  {
+    "apt": "cutycapt 0.0+20200623-1 "
+  },
+  {
+    "apt": "cuyo-data 2.1.0-1 "
+  },
+  {
+    "apt": "cuyo 2.1.0-1 "
+  },
+  {
+    "apt": "cvc4 1.8-3+b4 "
+  },
+  {
+    "apt": "cvc5 1.1.2-2+b3 "
+  },
+  {
+    "apt": "cvise 2.11.0-1 "
+  },
+  {
+    "apt": "cvs-fast-export 1.59-1+b1 "
+  },
+  {
+    "apt": "cvs-mailcommit 1.19-7 "
+  },
+  {
+    "apt": "cvs 2:1.12.13+real-30 "
+  },
+  {
+    "apt": "cvsd 1.0.25 "
+  },
+  {
+    "apt": "cvsdelta 1.7.0-9 "
+  },
+  {
+    "apt": "cvsgraph 1.7.0-6 "
+  },
+  {
+    "apt": "cvsps 2.1-9 "
+  },
+  {
+    "apt": "cvsservice 4:25.04.0-1 "
+  },
+  {
+    "apt": "cvsutils 0.2.6-1 "
+  },
+  {
+    "apt": "cvsweb 3:3.0.6-9 "
+  },
+  {
+    "apt": "cw 3.6.1-2+b1 "
+  },
+  {
+    "apt": "cwcp 3.6.1-2+b1 "
+  },
+  {
+    "apt": "cwdaemon 0.10.2-3+b4 "
+  },
+  {
+    "apt": "cwebx 3.52-4 "
+  },
+  {
+    "apt": "cwl-upgrader 1.2.12-1 "
+  },
+  {
+    "apt": "cwl-utils 0.37-1 "
+  },
+  {
+    "apt": "cwlformat 2022.02.18-3 "
+  },
+  {
+    "apt": "cwltest 2.5.20241122133319-1 "
+  },
+  {
+    "apt": "cwltool-doc 3.1.20250110105449-3 "
+  },
+  {
+    "apt": "cwltool 3.1.20250110105449-3 "
+  },
+  {
+    "apt": "cwm 7.1-1 "
+  },
+  {
+    "apt": "cxl 81-1 "
+  },
+  {
+    "apt": "cxref-doc 1.6e-9 "
+  },
+  {
+    "apt": "cxref-emacs 1.6e-9 "
+  },
+  {
+    "apt": "cxref 1.6e-9 "
+  },
+  {
+    "apt": "cxxbridge-cmd 1.0.141-1+b1 "
+  },
+  {
+    "apt": "cxxtest 4.4+git171022-2 "
+  },
+  {
+    "apt": "cyanrip 0.9.3.1-1+b1 "
+  },
+  {
+    "apt": "cyborg-agent,stable-security 14.0.0-3+deb13u1 "
+  },
+  {
+    "apt": "cyborg-api,stable-security 14.0.0-3+deb13u1 "
+  },
+  {
+    "apt": "cyborg-common,stable-security 14.0.0-3+deb13u1 "
+  },
+  {
+    "apt": "cyborg-conductor,stable-security 14.0.0-3+deb13u1 "
+  },
+  {
+    "apt": "cyborg-doc,stable-security 14.0.0-3+deb13u1 "
+  },
+  {
+    "apt": "cycfx2prog 0.47-1.3 "
+  },
+  {
+    "apt": "cyclades-serial-client 0.95 "
+  },
+  {
+    "apt": "cycle 0.3.3-2 "
+  },
+  {
+    "apt": "cyclograph-gtk3 1.9.1-1.3 "
+  },
+  {
+    "apt": "cyclograph-qt5 1.9.1-1.3 "
+  },
+  {
+    "apt": "cyclograph 1.9.1-1.3 "
+  },
+  {
+    "apt": "cyclonedds-dev 0.10.5-1+b2 "
+  },
+  {
+    "apt": "cyclonedds-doc 0.10.5-1 "
+  },
+  {
+    "apt": "cyclonedds-tools 0.10.5-1+b2 "
+  },
+  {
+    "apt": "cylc-flow 8.2.3-1 "
+  },
+  {
+    "apt": "cyme 2.2.0+dfsg-2+b1 "
+  },
+  {
+    "apt": "cynthiune.app 1.0.0-4 "
+  },
+  {
+    "apt": "cyrus-admin 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-caldav 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-clients 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-common 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-dev 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-doc 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-imapd 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-murder 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-nntpd 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-pop3d 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-replication 3.10.2-1+deb13u2 "
+  },
+  {
+    "apt": "cyrus-sasl2-doc 2.1.28+dfsg1-9 "
+  },
+  {
+    "apt": "cysignals-tools 1.12.3+ds-1 "
+  },
+  {
+    "apt": "cython-doc 3.0.11+dfsg-2 "
+  },
+  {
+    "apt": "cython3 3.0.11+dfsg-2+b1 "
+  },
+  {
+    "apt": "czkawka-cli 8.0.0-2 "
+  },
+  {
+    "apt": "czkawka-gui 8.0.0-2 "
+  }
+]

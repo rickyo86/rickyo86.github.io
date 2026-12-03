@@ -1,0 +1,2546 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "b3270 4.3ga10-5 "
+  },
+  {
+    "apt": "b3sum 1.8.1-2 "
+  },
+  {
+    "apt": "b4 0.14.2-2 "
+  },
+  {
+    "apt": "babel-minify 0.5.2+dfsg+~cs5.2.9-9 "
+  },
+  {
+    "apt": "babeld 1.13.1+ds-1 "
+  },
+  {
+    "apt": "babeltrace2 2.1.1-1 "
+  },
+  {
+    "apt": "babeltrace 1.5.11-4+b2 "
+  },
+  {
+    "apt": "backblaze-b2 3.19.1-4 "
+  },
+  {
+    "apt": "backdown 1.1.2-4 "
+  },
+  {
+    "apt": "backintime-common 1.5.5-1 "
+  },
+  {
+    "apt": "backintime-qt 1.5.5-1 "
+  },
+  {
+    "apt": "backup-manager-doc 0.7.14-3 "
+  },
+  {
+    "apt": "backup-manager 0.7.14-3 "
+  },
+  {
+    "apt": "backup2l 1.7-1 "
+  },
+  {
+    "apt": "backupchecker 1.9-2 "
+  },
+  {
+    "apt": "backupninja 1.2.2-1 "
+  },
+  {
+    "apt": "backuppc-rsync 3.1.3.0-4 "
+  },
+  {
+    "apt": "backuppc 4.4.0-11 "
+  },
+  {
+    "apt": "bacon 3.12.0-3 "
+  },
+  {
+    "apt": "bacula-bscan 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-client 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-common-mysql 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-common-pgsql 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-common-sqlite3 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-common 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-console-qt 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-console 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-director-mysql 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-director-pgsql 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-director-sqlite3 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-director 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-doc 15.0.3+debian1-1 "
+  },
+  {
+    "apt": "bacula-fd 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-sd 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-server 15.0.3-3 "
+  },
+  {
+    "apt": "bacula-tray-monitor 15.0.3-3 "
+  },
+  {
+    "apt": "bacula 15.0.3-3 "
+  },
+  {
+    "apt": "badger 2.2007.2-4+b7 "
+  },
+  {
+    "apt": "bagel 1.2.2-8 "
+  },
+  {
+    "apt": "baitfisher 1.2.7+git20211020.de26d5c+dfsg-2 "
+  },
+  {
+    "apt": "balboa-backend-common 2.0.0+ds-7+b1 "
+  },
+  {
+    "apt": "balboa-backend-rocksdb 2.0.0+ds-7+b1 "
+  },
+  {
+    "apt": "balboa 2.0.0+ds-7+b1 "
+  },
+  {
+    "apt": "bali-phy 4.0-1 "
+  },
+  {
+    "apt": "berburg 1.2.2-4 "
+  },
+  {
+    "apt": "boon 1.1.1-2+b16 "
+  },
+  {
+    "apt": "bz-data 1.0.4-2 all"
+  },
+  {
+    "apt": "bz 1.0.4-2 "
+  },
+  {
+    "apt": "baloo-kf5-dev 5.116.0-1 "
+  },
+  {
+    "apt": "baloo-kf5 5.116.0-1 "
+  },
+  {
+    "apt": "baloo6 6.13.0-1 "
+  },
+  {
+    "apt": "balsa-data 2.6.4-4 "
+  },
+  {
+    "apt": "balsa 2.6.4-4 "
+  },
+  {
+    "apt": "bam 0.5.1-3+b1 "
+  },
+  {
+    "apt": "bambam 1.4.1+dfsg-1 "
+  },
+  {
+    "apt": "bambootracker 0.6.5-1 "
+  },
+  {
+    "apt": "bamclipper 1.0.0-3 "
+  },
+  {
+    "apt": "bamfdaemon 0.5.6+repack-1.1+b2 "
+  },
+  {
+    "apt": "bamkit 0.0.1+git20170413.ccd079d-3 "
+  },
+  {
+    "apt": "bamtools 2.5.2+dfsg-6+b1 "
+  },
+  {
+    "apt": "bandage-examples 0.9.0-2 "
+  },
+  {
+    "apt": "bandage 0.9.0-2+b1 "
+  },
+  {
+    "apt": "bandit 1.7.10-2 "
+  },
+  {
+    "apt": "bandwidthd-pgsql 2.0.1+cvs20090917-18 "
+  },
+  {
+    "apt": "bandwidthd 2.0.1+cvs20090917-18 "
+  },
+  {
+    "apt": "bankstown-lv2 1.1.0-3+b4 "
+  },
+  {
+    "apt": "baobab,now 48.0-2+b1  [insted,automatic]"
+  },
+  {
+    "apt": "bar 1.11.1-4 "
+  },
+  {
+    "apt": "barbican-api 1:20.0.0-3 "
+  },
+  {
+    "apt": "barbican-common 1:20.0.0-3 "
+  },
+  {
+    "apt": "barbican-doc 1:20.0.0-3 "
+  },
+  {
+    "apt": "barbican-keystone-listener 1:20.0.0-3 "
+  },
+  {
+    "apt": "barbican-tempest-plugin 4.3.0-2 "
+  },
+  {
+    "apt": "barbican-worker 1:20.0.0-3 "
+  },
+  {
+    "apt": "barcode 0.99-9 "
+  },
+  {
+    "apt": "baresip-core 1.1.0-3 "
+  },
+  {
+    "apt": "baresip-ffmpeg 1.1.0-3 "
+  },
+  {
+    "apt": "baresip-gstreamer 1.1.0-3 "
+  },
+  {
+    "apt": "baresip-gtk 1.1.0-3 "
+  },
+  {
+    "apt": "baresip-x11 1.1.0-3 "
+  },
+  {
+    "apt": "baresip 1.1.0-3 "
+  },
+  {
+    "apt": "barman-cli-cloud 3.13.3-1 "
+  },
+  {
+    "apt": "barman-cli 3.13.3-1 "
+  },
+  {
+    "apt": "barman 3.13.3-1 "
+  },
+  {
+    "apt": "barnowl 1.10-2+b9 "
+  },
+  {
+    "apt": "barrage 1.0.7-1 "
+  },
+  {
+    "apt": "barrnap 0.9+dfsg-4 "
+  },
+  {
+    "apt": "bart-view 0.3.00-1+b1 "
+  },
+  {
+    "apt": "bart 0.9.00-3 "
+  },
+  {
+    "apt": "base-files 13.8+deb13u8  [upgradable from: 13.8+deb13u2]"
+  },
+  {
+    "apt": "base-passwd,now 3.6.7  [insted]"
+  },
+  {
+    "apt": "base16384 2.3.1-1 "
+  },
+  {
+    "apt": "base58 1.0.3-2 "
+  },
+  {
+    "apt": "basex 10.5-1 "
+  },
+  {
+    "apt": "basez 1.6.2-3 "
+  },
+  {
+    "apt": "bash-argsparse 1.8.22.ga05fe6d-4 "
+  },
+  {
+    "apt": "bash-builtins 5.2.37-2+b10 "
+  },
+  {
+    "apt": "bash-completion 1:2.16.0-7 "
+  },
+  {
+    "apt": "bash-doc 5.2.37-2 "
+  },
+  {
+    "apt": "bash-static 5.2.37-2+b10 "
+  },
+  {
+    "apt": "bash-unit 2.3.2-1 "
+  },
+  {
+    "apt": "bash 5.2.37-2+b10  [upgradable from: 5.2.37-2+b5]"
+  },
+  {
+    "apt": "bashacks-doc 1.5+git20241128.a8d16fc-1 "
+  },
+  {
+    "apt": "bashacks 1.5+git20241128.a8d16fc-1 "
+  },
+  {
+    "apt": "bashbro 1.13-1 "
+  },
+  {
+    "apt": "bashtop 0.9.25-1 "
+  },
+  {
+    "apt": "basic256 2.0.99.10-2 "
+  },
+  {
+    "apt": "basix-doc 0.9.0-2 "
+  },
+  {
+    "apt": "basket-data 2.49-1 "
+  },
+  {
+    "apt": "basket 2.49-1+b2 "
+  },
+  {
+    "apt": "bastet 0.43.2-2 "
+  },
+  {
+    "apt": "bat 0.25.0-2+b2 "
+  },
+  {
+    "apt": "batalert 0.4.0-1 "
+  },
+  {
+    "apt": "batctl 2025.0-2 "
+  },
+  {
+    "apt": "batmand 0.3.2+74+g2f62b17-2 "
+  },
+  {
+    "apt": "batmon.app 0.9-4+b2 "
+  },
+  {
+    "apt": "bats-assert 2.1.0-3 "
+  },
+  {
+    "apt": "bats-file 0.4.0-1 "
+  },
+  {
+    "apt": "bats-support 0.3.0-4 "
+  },
+  {
+    "apt": "bats 1.11.1-1 "
+  },
+  {
+    "apt": "battery-stats 0.5.6-2.1 "
+  },
+  {
+    "apt": "baycomepp 0.10-18 "
+  },
+  {
+    "apt": "baycomusb 0.10-15 "
+  },
+  {
+    "apt": "bazel-bootstrap-data 4.2.3+ds-11 "
+  },
+  {
+    "apt": "bazel-bootstrap-source 4.2.3+ds-11 "
+  },
+  {
+    "apt": "bazel-bootstrap 4.2.3+ds-11 "
+  },
+  {
+    "apt": "bazel-platforms 0.0.2-2 "
+  },
+  {
+    "apt": "bazel-rules-cc 0.0.4-2 "
+  },
+  {
+    "apt": "bazel-rules-java 4.0.0-2 "
+  },
+  {
+    "apt": "bazel-rules-proto 4.0.0-3.20.0-3 "
+  },
+  {
+    "apt": "bazel-skylib 1.0.3-2 "
+  },
+  {
+    "apt": "bb 1.3rc1-13+b1 "
+  },
+  {
+    "apt": "bbdb3 3.2.2d-3 "
+  },
+  {
+    "apt": "bbdb 3.0.3 "
+  },
+  {
+    "apt": "bbe 0.2.2-6 "
+  },
+  {
+    "apt": "bbmail 0.9.3-5 "
+  },
+  {
+    "apt": "bbmap-jni 39.20+dfsg-2 "
+  },
+  {
+    "apt": "bbmap 39.20+dfsg-2 "
+  },
+  {
+    "apt": "bbpager 0.4.7-10 "
+  },
+  {
+    "apt": "bbswitch-dkms 0.8-17 "
+  },
+  {
+    "apt": "bbswitch-source 0.8-17 "
+  },
+  {
+    "apt": "bbtime 0.1.5-16 "
+  },
+  {
+    "apt": "bc,now 1.07.1-4  [insted,automatic]"
+  },
+  {
+    "apt": "bcache-tools 1.0.8-5 "
+  },
+  {
+    "apt": "bcal 2.4-2+b1 "
+  },
+  {
+    "apt": "bcalm 2.2.3-5+b3 "
+  },
+  {
+    "apt": "bcc 0.16.21-2 "
+  },
+  {
+    "apt": "bcftools 1.21-1 "
+  },
+  {
+    "apt": "bchunk 1.2.2+git20220715+ds-3.1 "
+  },
+  {
+    "apt": "bcnc 0.9.14.318+ds-5 "
+  },
+  {
+    "apt": "bcpp 0.0.20210108-1+b1 "
+  },
+  {
+    "apt": "bcrelay 1.5.0-1+b2 "
+  },
+  {
+    "apt": "bcron 0.11-23 "
+  },
+  {
+    "apt": "bd 1.03-5 "
+  },
+  {
+    "apt": "bdbvu 0.1-3.1+b1 "
+  },
+  {
+    "apt": "bdf2psf 1.242~deb13u1 "
+  },
+  {
+    "apt": "bdf2sfd 1.1.9-1 "
+  },
+  {
+    "apt": "bdflib 2.1.0-1 "
+  },
+  {
+    "apt": "bdfresize 1.5-12 "
+  },
+  {
+    "apt": "bdii 6.0.3-1 "
+  },
+  {
+    "apt": "beads 1.1.22-1+b5 "
+  },
+  {
+    "apt": "beagle-doc 241217-3 "
+  },
+  {
+    "apt": "beagle 241217-3 "
+  },
+  {
+    "apt": "beancount 3.1.0-3 "
+  },
+  {
+    "apt": "beanstalkd 1.13-1 "
+  },
+  {
+    "apt": "bear-factory 0.6.0-8+b7 "
+  },
+  {
+    "apt": "bear 3.1.6-1 "
+  },
+  {
+    "apt": "beast-mcmc-examples 1.10.4+dfsg-7 "
+  },
+  {
+    "apt": "beast-mcmc 1.10.4+dfsg-7 "
+  },
+  {
+    "apt": "beast2-mcmc-examples 2.7.6+dfsg-1 "
+  },
+  {
+    "apt": "beast2-mcmc 2.7.6+dfsg-1 "
+  },
+  {
+    "apt": "bedops-doc 2.4.41+dfsg-3 "
+  },
+  {
+    "apt": "bedops 2.4.41+dfsg-3 "
+  },
+  {
+    "apt": "bedtools-test 2.31.1+dfsg-2 "
+  },
+  {
+    "apt": "bedtools 2.31.1+dfsg-2 "
+  },
+  {
+    "apt": "beef 1.2.0-2+b1 "
+  },
+  {
+    "apt": "beep 1.4.9-1.1 "
+  },
+  {
+    "apt": "beets-doc 2.2.0-3+deb13u1 "
+  },
+  {
+    "apt": "beets 2.2.0-3+deb13u1 "
+  },
+  {
+    "apt": "belcard-data 5.3.105-3 "
+  },
+  {
+    "apt": "belenios-tool 3.0+dfsg-2 "
+  },
+  {
+    "apt": "bellesip-data 5.3.105+dfsg-4 "
+  },
+  {
+    "apt": "belvu 4.44.1+dfsg-7.1+b3 "
+  },
+  {
+    "apt": "bemenu 0.6.15+dfsg-1+b4 "
+  },
+  {
+    "apt": "ben 1.9+b3 "
+  },
+  {
+    "apt": "beneath-a-steel-sky 0.0372-9 "
+  },
+  {
+    "apt": "bepasty 1.2.1-1+deb13u1 "
+  },
+  {
+    "apt": "bergman 1.001+dfsg-2 "
+  },
+  {
+    "apt": "berkeley-express-doc 1.5.3+dfsg-3 "
+  },
+  {
+    "apt": "berkeley-express 1.5.3+dfsg-3+b3 "
+  },
+  {
+    "apt": "berrynet-dashboard 3.10.2-2 "
+  },
+  {
+    "apt": "berrynet 3.10.2-2 "
+  },
+  {
+    "apt": "berusky-data 1.7-6 "
+  },
+  {
+    "apt": "berusky2-data 0.12-2 "
+  },
+  {
+    "apt": "berusky2 0.12-5 "
+  },
+  {
+    "apt": "berusky 1.7.2-4 "
+  },
+  {
+    "apt": "bespokesynth-data 1.3.0+dfsg-2 "
+  },
+  {
+    "apt": "bespokesynth 1.3.0+dfsg-2+b1 "
+  },
+  {
+    "apt": "bettercap-caplets 0+git20240106-2 "
+  },
+  {
+    "apt": "bettercap-ui 1.3.0+git20240829.6e126c4-2 "
+  },
+  {
+    "apt": "bettercap 2.33.0-1+deb13u2 "
+  },
+  {
+    "apt": "bf-utf-source 0.08+nmu2 "
+  },
+  {
+    "apt": "bfbtester 2.0.1-7.4 "
+  },
+  {
+    "apt": "bfs 4.0.6-1 "
+  },
+  {
+    "apt": "bgcode 0.0~git20250220.5041c09-1 "
+  },
+  {
+    "apt": "bgoffice-computer-terms 0.0.201010040104-2 "
+  },
+  {
+    "apt": "bgpdump 1.6.2-3 "
+  },
+  {
+    "apt": "bgpq3 0.1.36.1-1 "
+  },
+  {
+    "apt": "bgpq4 1.12-1 "
+  },
+  {
+    "apt": "biabam 0.9.7-8 "
+  },
+  {
+    "apt": "bibata-cursor-theme 2.0.6-1 "
+  },
+  {
+    "apt": "bibclean 3.07-2 "
+  },
+  {
+    "apt": "bibcursed 2.0.1-0.2 "
+  },
+  {
+    "apt": "biber 2.20-2 "
+  },
+  {
+    "apt": "bible-kjv-text 4.39 "
+  },
+  {
+    "apt": "bible-kjv 4.39 "
+  },
+  {
+    "apt": "bibledit-cloud-data 5.1.023-1 "
+  },
+  {
+    "apt": "bibledit-cloud 5.1.023-1+b2 "
+  },
+  {
+    "apt": "bibledit-data 5.1.023-1 "
+  },
+  {
+    "apt": "bibledit 5.1.023-1+b1 "
+  },
+  {
+    "apt": "bibletime-data 3.1.1-1 "
+  },
+  {
+    "apt": "bibletime 3.1.1-1 "
+  },
+  {
+    "apt": "biboumi 9.0+20241124-1 "
+  },
+  {
+    "apt": "bibtex2html 1.99-4+b4 "
+  },
+  {
+    "apt": "bibtexconv 2.0.2-1 "
+  },
+  {
+    "apt": "bibtool 2.68+ds-3 "
+  },
+  {
+    "apt": "bibutils 7.2-3+b1 "
+  },
+  {
+    "apt": "bidiv 1.5-6 "
+  },
+  {
+    "apt": "bifcl 1.6.2-1 "
+  },
+  {
+    "apt": "biff 1:0.17.pre20000412-5.1 "
+  },
+  {
+    "apt": "bifrost 1.3.1-1 "
+  },
+  {
+    "apt": "big-cursor 3.16 "
+  },
+  {
+    "apt": "biglybt 3.8.0.2-1 "
+  },
+  {
+    "apt": "biglybtd 3.8.0.2-1 "
+  },
+  {
+    "apt": "bijiben 40.1-8 "
+  },
+  {
+    "apt": "bilibop-common 0.6.5 "
+  },
+  {
+    "apt": "bilibop-lockfs 0.6.5 "
+  },
+  {
+    "apt": "bilibop-rules 0.6.5 "
+  },
+  {
+    "apt": "bilibop-udev 0.6.5 "
+  },
+  {
+    "apt": "bilibop 0.6.5 "
+  },
+  {
+    "apt": "billard-gl-data 1.75-17 "
+  },
+  {
+    "apt": "billard-gl 1.75-17+b1 "
+  },
+  {
+    "apt": "biloba-data 0.9.3-11 "
+  },
+  {
+    "apt": "biloba 0.9.3-11 "
+  },
+  {
+    "apt": "bin86 0.16.21-2 "
+  },
+  {
+    "apt": "binaryen 120-4 "
+  },
+  {
+    "apt": "binclock 1.5-11 "
+  },
+  {
+    "apt": "bind9-dev,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9-dnsutils,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9-doc,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9-host,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9-libs,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9-utils,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bind9,stable-security 1:9.20.30-1~deb13u1 "
+  },
+  {
+    "apt": "bindechexascii 0.0+20140524.git7dcd86-4+b1 "
+  },
+  {
+    "apt": "bindfs 1.14.7-1.1+b1 "
+  },
+  {
+    "apt": "bindgen 0.71.1-6 "
+  },
+  {
+    "apt": "binfmt-support 2.2.2-7 "
+  },
+  {
+    "apt": "binfmtc 0.17-4 "
+  },
+  {
+    "apt": "biniax2-data 1.30-7 "
+  },
+  {
+    "apt": "biniax2 1.30-7 "
+  },
+  {
+    "apt": "binkd 1.1a-115-3 "
+  },
+  {
+    "apt": "bino 2.5-1 "
+  },
+  {
+    "apt": "binoculars-doc 0.0.19-1 "
+  },
+  {
+    "apt": "binoculars 0.0.19-1 "
+  },
+  {
+    "apt": "binpac 0.59.0-1 "
+  },
+  {
+    "apt": "binstats 1.08-10 "
+  },
+  {
+    "apt": "binutils-aarch64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-aarch64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-alpha-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-alpha-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-arc-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-arc-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-arm-linux-gnueabi-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-arm-linux-gnueabi 2.44-3 "
+  },
+  {
+    "apt": "binutils-arm-linux-gnueabihf-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-arm-linux-gnueabihf 2.44-3 "
+  },
+  {
+    "apt": "binutils-arm-none-eabi 2.44-3+23+b1 "
+  },
+  {
+    "apt": "binutils-avr 2.43.50.20250108-1 "
+  },
+  {
+    "apt": "binutils-bpf 2.44-3+3 "
+  },
+  {
+    "apt": "binutils-common,now 2.44-3  [insted,automatic]"
+  },
+  {
+    "apt": "binutils-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-dev 2.44-3 "
+  },
+  {
+    "apt": "binutils-doc 2.44-3 "
+  },
+  {
+    "apt": "binutils-for-build 2.44-3 "
+  },
+  {
+    "apt": "binutils-for-host 2.44-3 "
+  },
+  {
+    "apt": "binutils-gold-aarch64-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-aarch64-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-arm-linux-gnueabi-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-arm-linux-gnueabi 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-arm-linux-gnueabihf-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-arm-linux-gnueabihf 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-i686-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-i686-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-i686-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-i686-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc64-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc64-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc64le-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-powerpc64le-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-s390x-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-s390x-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-sparc-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-sparc-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-sparc64-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-sparc64-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-linux-gnu-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-linux-gnu 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-linux-gnux32-dbg 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold-x86-64-linux-gnux32 2.44-2 "
+  },
+  {
+    "apt": "binutils-gold 2.44-2 "
+  },
+  {
+    "apt": "binutils-h8300-hms 2.16.1-13 "
+  },
+  {
+    "apt": "binutils-hppa-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-hppa-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-hppa64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-hppa64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-i686-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-i686-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-i686-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-i686-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-loongarch64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-loongarch64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-m68hc1x 1:2.44+3.5.3+b1 "
+  },
+  {
+    "apt": "binutils-m68k-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-m68k-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-mingw-w64-i686 2.44-3+12+b1 "
+  },
+  {
+    "apt": "binutils-mingw-w64-ucrt64 2.44-3+12+b1 "
+  },
+  {
+    "apt": "binutils-mingw-w64-x86-64 2.44-3+12+b1 "
+  },
+  {
+    "apt": "binutils-mingw-w64 2.43.1-5+12 "
+  },
+  {
+    "apt": "binutils-mips-linux-gnu-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips-linux-gnu 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64-linux-gnuabi64-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64-linux-gnuabi64 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64-linux-gnuabin32-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64-linux-gnuabin32 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64el-linux-gnuabi64-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64el-linux-gnuabi64 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64el-linux-gnuabin32-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mips64el-linux-gnuabin32 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsel-linux-gnu-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsel-linux-gnu 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa32r6-linux-gnu-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa32r6-linux-gnu 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa32r6el-linux-gnu-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa32r6el-linux-gnu 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6-linux-gnuabi64-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6-linux-gnuabi64 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6-linux-gnuabin32-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6-linux-gnuabin32 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6el-linux-gnuabi64-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6el-linux-gnuabi64 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6el-linux-gnuabin32-dbg 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-mipsisa64r6el-linux-gnuabin32 2.44-3cross1+nmu1+b1 "
+  },
+  {
+    "apt": "binutils-multiarch-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-multiarch-dev 2.44-3 "
+  },
+  {
+    "apt": "binutils-multiarch 2.44-3 "
+  },
+  {
+    "apt": "binutils-or1k-elf 2.44-3+1.0.13+b1 "
+  },
+  {
+    "apt": "binutils-powerpc-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-powerpc-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-powerpc64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-powerpc64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-powerpc64le-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-powerpc64le-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-riscv64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-riscv64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-riscv64-unknown-elf 2.44-3+7+b1 "
+  },
+  {
+    "apt": "binutils-s390x-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-s390x-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-sh-elf 2.44+3+b1 "
+  },
+  {
+    "apt": "binutils-sh4-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-sh4-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-source 2.44-3 "
+  },
+  {
+    "apt": "binutils-sparc-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-sparc-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-sparc64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-sparc64-linux-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-x86-64-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-x86-64-gnu 2.44-3 "
+  },
+  {
+    "apt": "binutils-x86-64-linux-gnu-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-x86-64-linux-gnu,now 2.44-3  [insted,automatic]"
+  },
+  {
+    "apt": "binutils-x86-64-linux-gnux32-dbg 2.44-3 "
+  },
+  {
+    "apt": "binutils-x86-64-linux-gnux32 2.44-3 "
+  },
+  {
+    "apt": "binutils-xtensa-lx106 2.44-3+6+b2 "
+  },
+  {
+    "apt": "binutils-z80 2.44-3+5+b1 "
+  },
+  {
+    "apt": "binutils,now 2.44-3  [insted,automatic]"
+  },
+  {
+    "apt": "binwalk 2.4.3+dfsg1-2+deb13u1 "
+  },
+  {
+    "apt": "bio-eagle-examples 2.4.1-3 "
+  },
+  {
+    "apt": "bio-eagle 2.4.1-3+b3 "
+  },
+  {
+    "apt": "bio-rainbow 2.0.4+dfsg-2 "
+  },
+  {
+    "apt": "bio-tradis 1.4.5+dfsg2-2 "
+  },
+  {
+    "apt": "bio-vcf 0.9.5-3 "
+  },
+  {
+    "apt": "bioawk 1.0-5 "
+  },
+  {
+    "apt": "biobambam2 2.0.185+ds-2 "
+  },
+  {
+    "apt": "biogenesis 0.8-3.2 "
+  },
+  {
+    "apt": "biometric-auth 0.9.72-1 "
+  },
+  {
+    "apt": "biometric-driver-community-multidevice 0.9.72-1 "
+  },
+  {
+    "apt": "biometric-utils 0.9.72-1 "
+  },
+  {
+    "apt": "biometryd-bin 0.3.1-6 "
+  },
+  {
+    "apt": "bioperl-run 1.7.3-13 "
+  },
+  {
+    "apt": "bioperl 1.7.8-1 "
+  },
+  {
+    "apt": "biosig-tools 3.9.0-1 "
+  },
+  {
+    "apt": "biosquid 1.9g+cvs20050121-15.1+b2 "
+  },
+  {
+    "apt": "biosyntax-common 1.0.0b-6 "
+  },
+  {
+    "apt": "biosyntax-example 1.0.0b-6 "
+  },
+  {
+    "apt": "biosyntax-gedit 1.0.0b-6 "
+  },
+  {
+    "apt": "biosyntax-less 1.0.0b-6 "
+  },
+  {
+    "apt": "biosyntax-vim 1.0.0b-6 "
+  },
+  {
+    "apt": "biosyntax 1.0.0b-6 "
+  },
+  {
+    "apt": "bip 0.9.3-1.1 "
+  },
+  {
+    "apt": "bird2-doc 2.17.6-0+deb13u1 "
+  },
+  {
+    "apt": "bird2 2.17.6-0+deb13u1 "
+  },
+  {
+    "apt": "bird3-doc 3.1.8-0+deb13u1 "
+  },
+  {
+    "apt": "bird3 3.1.8-0+deb13u1 "
+  },
+  {
+    "apt": "birdfont-common 2.33.6-1 "
+  },
+  {
+    "apt": "birdfont 2.33.6-1 "
+  },
+  {
+    "apt": "birdtray 1.9.0+ds-2+b2 "
+  },
+  {
+    "apt": "birthday 1.6.2-6 "
+  },
+  {
+    "apt": "bison++ 1.21.11-5+b1 "
+  },
+  {
+    "apt": "bison 2:3.8.2+dfsg-1+b2 "
+  },
+  {
+    "apt": "bisonc++-doc 6.09.01-1 "
+  },
+  {
+    "apt": "bisonc++ 6.09.01-1 "
+  },
+  {
+    "apt": "bitcoin-knots-gui-backports 29.5.knots20260508.1-1~bpo13+1 "
+  },
+  {
+    "apt": "bitcoin-knots-backports 29.5.knots20260508.1-1~bpo13+1 "
+  },
+  {
+    "apt": "bitlbee-common 3.6-1.5 "
+  },
+  {
+    "apt": "bitlbee-dev 3.6-1.5 "
+  },
+  {
+    "apt": "bitlbee-libpurple 3.6-1.5 "
+  },
+  {
+    "apt": "bitlbee-plugin-facebook 1.2.2-3 "
+  },
+  {
+    "apt": "bitlbee-plugin-mastodon 1.4.5-1+b1 "
+  },
+  {
+    "apt": "bitlbee-plugin-otr 3.6-1.5 "
+  },
+  {
+    "apt": "bitlbee 3.6-1.5 "
+  },
+  {
+    "apt": "bitmath 1.3.3.1-4 "
+  },
+  {
+    "apt": "bitseq 0.7.5+dfsg-6 "
+  },
+  {
+    "apt": "bitshuffle 0.5.2-1+b3 "
+  },
+  {
+    "apt": "bitsnpicas 2.0+ds-3 "
+  },
+  {
+    "apt": "bittwist 4.7+ds-2 "
+  },
+  {
+    "apt": "bitwise 0.50-1+b1 "
+  },
+  {
+    "apt": "bkchem 0.14.0~pre4+git20211228-5 "
+  },
+  {
+    "apt": "bkt 0.6.1-2+b8 "
+  },
+  {
+    "apt": "black-box 1.4.8-4+b1 "
+  },
+  {
+    "apt": "black 25.1.0-3+deb13u1 "
+  },
+  {
+    "apt": "blackbird-gtk-theme 0.4+20171213-4 "
+  },
+  {
+    "apt": "blackbox-terminal 0.14.0-5 "
+  },
+  {
+    "apt": "blackbox-themes 0.7 "
+  },
+  {
+    "apt": "blackbox 0.70.1-39+b3 "
+  },
+  {
+    "apt": "bladerf 0.2024.05-1 "
+  },
+  {
+    "apt": "blaeu 2.2-1 "
+  },
+  {
+    "apt": "blag-doc 2.3.3 "
+  },
+  {
+    "apt": "blag 2.3.3 "
+  },
+  {
+    "apt": "blahtexml 0.9-1.2 "
+  },
+  {
+    "apt": "blanket 0.7.0-4 "
+  },
+  {
+    "apt": "blasr 5.3.5+dfsg-7+b1 "
+  },
+  {
+    "apt": "blastem 0.6.3.4-3 "
+  },
+  {
+    "apt": "blazar-api 15.0.0-3 "
+  },
+  {
+    "apt": "blazar-common 15.0.0-3 "
+  },
+  {
+    "apt": "blazar-doc 15.0.0-3 "
+  },
+  {
+    "apt": "blazar-manager 15.0.0-3 "
+  },
+  {
+    "apt": "blazeblogger 1.2.0-4 "
+  },
+  {
+    "apt": "bleachbit 4.6.2-2 "
+  },
+  {
+    "apt": "blender-data 4.3.2+dfsg-2 "
+  },
+  {
+    "apt": "blender-doc 4.3-1 "
+  },
+  {
+    "apt": "blender 4.3.2+dfsg-2 "
+  },
+  {
+    "apt": "blends-common 0.7.10 "
+  },
+  {
+    "apt": "blends-dev 0.7.10 "
+  },
+  {
+    "apt": "blends-doc 0.7.10 "
+  },
+  {
+    "apt": "blends-tasks 0.7.10 "
+  },
+  {
+    "apt": "blendsel-data 0.10 "
+  },
+  {
+    "apt": "blendsel 0.10 "
+  },
+  {
+    "apt": "blepvco 0.1.0-4 "
+  },
+  {
+    "apt": "blhc 0.14+git20240421.5d2c338-2 "
+  },
+  {
+    "apt": "blight 0.7.1-2+b3 "
+  },
+  {
+    "apt": "blinken 4:25.04.0-1 "
+  },
+  {
+    "apt": "bliss-doc 0.77-3 "
+  },
+  {
+    "apt": "bliss 0.77-3+b3 "
+  },
+  {
+    "apt": "blixem 4.44.1+dfsg-7.1+b3 "
+  },
+  {
+    "apt": "blkreplay-examples 1.0-3.1 "
+  },
+  {
+    "apt": "blkreplay 1.0-3.1 "
+  },
+  {
+    "apt": "blktool 4-8 "
+  },
+  {
+    "apt": "blktrace 1.3.0-0.2 "
+  },
+  {
+    "apt": "blobandconquer-data 1.11-dfsg+20-5 "
+  },
+  {
+    "apt": "blobandconquer 1.11-dfsg+20-5 "
+  },
+  {
+    "apt": "blobby-data 1.1.1+ds-1 "
+  },
+  {
+    "apt": "blobby-server 1.1.1+ds-1+b1 "
+  },
+  {
+    "apt": "blobby 1.1.1+ds-1+b1 "
+  },
+  {
+    "apt": "bloboats 1.0.2+dfsg-5 "
+  },
+  {
+    "apt": "blobwars-data 2.00-6 "
+  },
+  {
+    "apt": "blobwars 2.00-6 "
+  },
+  {
+    "apt": "blockattack 2.9.0-1+b1 "
+  },
+  {
+    "apt": "blockdomains 0.1-1+b1 "
+  },
+  {
+    "apt": "blockout2 2.5+dfsg1-2 "
+  },
+  {
+    "apt": "blocks-of-the-undead-data 1.0-7 "
+  },
+  {
+    "apt": "blocks-of-the-undead 1.0-7 "
+  },
+  {
+    "apt": "blop-lv2 1.0.4-1+b1 "
+  },
+  {
+    "apt": "blop 0.2.8-10 "
+  },
+  {
+    "apt": "blosxom 2.1.2-2.2 "
+  },
+  {
+    "apt": "blt-demo 2.5.3+dfsg-8 "
+  },
+  {
+    "apt": "blt-dev 2.5.3+dfsg-8 "
+  },
+  {
+    "apt": "blt 2.5.3+dfsg-8 "
+  },
+  {
+    "apt": "bluebird-gtk-theme 1.3-4 "
+  },
+  {
+    "apt": "bluebrain-hpc-coding-conventions 1.0.0+git20221201-2 "
+  },
+  {
+    "apt": "bluedevil 4:6.3.4-2 "
+  },
+  {
+    "apt": "bluefish-data 2.2.17-1 "
+  },
+  {
+    "apt": "bluefish-plugins 2.2.17-1 "
+  },
+  {
+    "apt": "bluefish 2.2.17-1 "
+  },
+  {
+    "apt": "blueman 2.4.4-1 "
+  },
+  {
+    "apt": "bluemon 1.4-10 "
+  },
+  {
+    "apt": "blueprint-compiler 0.16.0-3 "
+  },
+  {
+    "apt": "blueprint-tools 0.0~git20201007.25128be-2+b19 "
+  },
+  {
+    "apt": "bluetooth 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-alsa-utils 4.3.1-3 "
+  },
+  {
+    "apt": "bluez-cups 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-hcidump 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-meshd 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-obexd,now 5.82-1.1  [insted,automatic]"
+  },
+  {
+    "apt": "bluez-source 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-test-scripts 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-test-tools 5.82-1.1 "
+  },
+  {
+    "apt": "bluez-tools 2.0~20170911.0.7cb788c-4+b1 "
+  },
+  {
+    "apt": "bluez,now 5.82-1.1  [insted,automatic]"
+  },
+  {
+    "apt": "blupimania-common 1.6.3-2 "
+  },
+  {
+    "apt": "blupimania 1.6.3-2 "
+  },
+  {
+    "apt": "blur-effect 1.1.3-2+b2 "
+  },
+  {
+    "apt": "bluraybackup 2.0-1 "
+  },
+  {
+    "apt": "bmagic 6.3.0-1 "
+  },
+  {
+    "apt": "bmake 20200710-17 "
+  },
+  {
+    "apt": "bmap-tools 3.9.0-3 "
+  },
+  {
+    "apt": "bmaptool 3.9.0-3 "
+  },
+  {
+    "apt": "bme280-doc 0.2.4-2 "
+  },
+  {
+    "apt": "bmf 0.9.4-14 "
+  },
+  {
+    "apt": "bmon 1:4.0-10 "
+  },
+  {
+    "apt": "bmt 0.6-1.1 "
+  },
+  {
+    "apt": "bmusb-v4l2proxy 0.7.8-2 "
+  },
+  {
+    "apt": "bnd 5.0.1-5 "
+  },
+  {
+    "apt": "bnfc 2.9.5-1 "
+  },
+  {
+    "apt": "boats 202008-1+b1 "
+  },
+  {
+    "apt": "bobdude 1.5.0+svn75-1+b1 "
+  },
+  {
+    "apt": "bochs-doc 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochs-sdl 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochs-term 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochs-wx 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochs-x 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochs 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bochsbios 3.0+dfsg-1 "
+  },
+  {
+    "apt": "bodr 10-3 "
+  },
+  {
+    "apt": "bogl-bterm 0.1.18-22+b1 "
+  },
+  {
+    "apt": "bogl-utils 0.1.18-22+b1 "
+  },
+  {
+    "apt": "bogofilter-bdb,now 1.2.5-1+b4  [insted,automatic]"
+  },
+  {
+    "apt": "bogofilter-common,now 1.2.5-1+b4  [insted,automatic]"
+  },
+  {
+    "apt": "bogofilter-sqlite 1.2.5-1+b4 "
+  },
+  {
+    "apt": "bogofilter-tokyocabinet 1.2.5-1+b4 "
+  },
+  {
+    "apt": "bogofilter,now 1.2.5-1+b4  [insted,automatic]"
+  },
+  {
+    "apt": "boinc-client 8.0.4+dfsg-1 "
+  },
+  {
+    "apt": "boinc-dev 8.0.4+dfsg-1 "
+  },
+  {
+    "apt": "boinc-manager 8.0.4+dfsg-1 "
+  },
+  {
+    "apt": "boinc-screensaver 8.0.4+dfsg-1 "
+  },
+  {
+    "apt": "boinc 8.0.4+dfsg-1 "
+  },
+  {
+    "apt": "boinctui 2.7.1-1+b1 "
+  },
+  {
+    "apt": "bolt-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "bolt-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "bolt-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "bolt-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "bolt-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "bolt-lmm-example 2.4.1+dfsg-2 "
+  },
+  {
+    "apt": "bolt-lmm 2.4.1+dfsg-2 "
+  },
+  {
+    "apt": "bolt-tests 0.9.8-1 "
+  },
+  {
+    "apt": "bolt,now 0.9.8-1  [insted,automatic]"
+  },
+  {
+    "apt": "bombadillo 2.4.0-1+b13 "
+  },
+  {
+    "apt": "bombardier 0.8.3+nmu4 "
+  },
+  {
+    "apt": "bomber 4:25.04.0-1 "
+  },
+  {
+    "apt": "bomberclone-data 0.11.9-7.1 "
+  },
+  {
+    "apt": "bomberclone 0.11.9-7.1+b1 "
+  },
+  {
+    "apt": "bomstrip 9-17 "
+  },
+  {
+    "apt": "bonnie++ 2.00a+nmu3 "
+  },
+  {
+    "apt": "boohu 0.13.0-1 "
+  },
+  {
+    "apt": "bookletimposer 0.3.1-5 "
+  },
+  {
+    "apt": "bookworm 1.1.2+git20210715-4+b1 "
+  },
+  {
+    "apt": "boolector 1.5.118.6b56be4.121013-1.3 "
+  },
+  {
+    "apt": "boolstuff-dev 0.1.16-2.1 "
+  },
+  {
+    "apt": "boolstuff 0.1.16-2.1 "
+  },
+  {
+    "apt": "boomaga 3.0.0+git13-g7f7ad47-1+b3 "
+  },
+  {
+    "apt": "boot-info-script 0.78-4 "
+  },
+  {
+    "apt": "bootcd 6.8.2 "
+  },
+  {
+    "apt": "booth-pacemaker 1.2-3 "
+  },
+  {
+    "apt": "booth 1.2-3 "
+  },
+  {
+    "apt": "bootlogd 3.14-4 "
+  },
+  {
+    "apt": "bootp 2.4.3-21.1 "
+  },
+  {
+    "apt": "bootparamd 0.17-14 "
+  },
+  {
+    "apt": "bootpc 0.64-10 "
+  },
+  {
+    "apt": "bootstrap-icons 1.12.1+dfsg-1 "
+  },
+  {
+    "apt": "bootterm 0.5-1+b1 "
+  },
+  {
+    "apt": "borgbackup-doc 1.4.0-5 "
+  },
+  {
+    "apt": "borgbackup-is-borgbackup2 2.0.0b19-1 "
+  },
+  {
+    "apt": "borgbackup2-doc 2.0.0b19-1 "
+  },
+  {
+    "apt": "borgbackup2 2.0.0b19-1 "
+  },
+  {
+    "apt": "borgbackup 1.4.0-5 "
+  },
+  {
+    "apt": "borgmatic 1.9.14-0.1 "
+  },
+  {
+    "apt": "bornagain-doc 22~git20250325170646.93042f5+ds3-3 "
+  },
+  {
+    "apt": "bornagain 22~git20250325170646.93042f5+ds3-3 "
+  },
+  {
+    "apt": "bosh 0.6-12 "
+  },
+  {
+    "apt": "bosixnet-daemon 2.0-2.2 "
+  },
+  {
+    "apt": "bosixnet-webui 2.0-2.2 "
+  },
+  {
+    "apt": "bossa-cli 1.9.1-3+b6 "
+  },
+  {
+    "apt": "bossa 1.9.1-3+b6 "
+  },
+  {
+    "apt": "boswars-data 2.8-2 "
+  },
+  {
+    "apt": "boswars 2.8-2+b2 "
+  },
+  {
+    "apt": "botan-security 3.12.0+dfsg-2~deb13u1 "
+  },
+  {
+    "apt": "botch-doc 0.24-6 "
+  },
+  {
+    "apt": "botch 0.24-6+b1 "
+  },
+  {
+    "apt": "bottlerocket 0.05b3-22 "
+  },
+  {
+    "apt": "boulder-game 1.02+ds-1 "
+  },
+  {
+    "apt": "bouncy 0.6.20071104-10 "
+  },
+  {
+    "apt": "bovo 4:25.04.0-1 "
+  },
+  {
+    "apt": "bowtie-examples 1.3.1-3 "
+  },
+  {
+    "apt": "bowtie2-examples 2.5.4-1 "
+  },
+  {
+    "apt": "bowtie2 2.5.4-1+b2 "
+  },
+  {
+    "apt": "bowtie 1.3.1-3 "
+  },
+  {
+    "apt": "boxbackup-client 0.13~~git20231028.g3dd5194+ds-4 "
+  },
+  {
+    "apt": "boxbackup-server 0.13~~git20231028.g3dd5194+ds-4 "
+  },
+  {
+    "apt": "boxer-data 10.10.1 "
+  },
+  {
+    "apt": "boxer 1.4.3-1 "
+  },
+  {
+    "apt": "boxes 2.3.1-1 "
+  },
+  {
+    "apt": "boxshade 3.3.1-14 "
+  },
+  {
+    "apt": "bpfcc-introspection 0.31.0+ds-7 "
+  },
+  {
+    "apt": "bpfcc-lua 0.31.0+ds-7 "
+  },
+  {
+    "apt": "bpfcc-tools 0.31.0+ds-7 "
+  },
+  {
+    "apt": "bpfmon 2.53-1 "
+  },
+  {
+    "apt": "bpftool-security 7.5.0+6.12.118-1 "
+  },
+  {
+    "apt": "bpftop 0.5.2.20.gc23a822-2+b2 "
+  },
+  {
+    "apt": "bpftrace 0.23.2-1 "
+  },
+  {
+    "apt": "bpftune 0.0~git20250314.8fd59cc-1 "
+  },
+  {
+    "apt": "bplay 0.991-11 "
+  },
+  {
+    "apt": "bpm-tools 0.3-5 "
+  },
+  {
+    "apt": "bppphyview 0.6.1-5 "
+  },
+  {
+    "apt": "bppsuite-examples 2.4.1-7 "
+  },
+  {
+    "apt": "bppsuite 2.4.1-7 "
+  },
+  {
+    "apt": "bpython 0.25-2 "
+  },
+  {
+    "apt": "bpytop 1.0.68-2 "
+  },
+  {
+    "apt": "br2684ctl 1:2.5.1-7 "
+  },
+  {
+    "apt": "braa 0.82-7 "
+  },
+  {
+    "apt": "brag 1.4.1-2.3 "
+  },
+  {
+    "apt": "braillefont 1.0-8 "
+  },
+  {
+    "apt": "braillegraph 0.3-2 "
+  },
+  {
+    "apt": "brailleutils 1.2.3-8 "
+  },
+  {
+    "apt": "brain2mesh-demos 0.7.9-3 "
+  },
+  {
+    "apt": "brainparty-data 0.61+dfsg-7 "
+  },
+  {
+    "apt": "brainparty 0.61+dfsg-7 "
+  },
+  {
+    "apt": "brandy 1.23.5-1 "
+  },
+  {
+    "apt": "brasero-cdrkit 3.12.3-4 "
+  },
+  {
+    "apt": "brasero-common 3.12.3-4 "
+  },
+  {
+    "apt": "brasero 3.12.3-4 "
+  },
+  {
+    "apt": "brazilian-conjugate 3.0~beta4-25 "
+  },
+  {
+    "apt": "breathe-doc 4.35.0-3 "
+  },
+  {
+    "apt": "brebis 0.10-4 "
+  },
+  {
+    "apt": "breeze-cursor-theme 4:6.3.5-1 "
+  },
+  {
+    "apt": "breeze-dev 4:6.3.5-1 "
+  },
+  {
+    "apt": "breeze-gtk-theme 6.3.4-1 "
+  },
+  {
+    "apt": "breeze-icon-theme-rcc 4:5.116.0-1 "
+  },
+  {
+    "apt": "breeze-icon-theme 4:5.116.0-1 "
+  },
+  {
+    "apt": "breeze-wpaper 4:6.3.5-1 all"
+  },
+  {
+    "apt": "breeze 4:6.3.5-1 "
+  },
+  {
+    "apt": "brewtarget 4.0.17-1 "
+  },
+  {
+    "apt": "brickos-doc 0.9.0.dfsg-15 "
+  },
+  {
+    "apt": "brickos 0.9.0.dfsg-15 "
+  },
+  {
+    "apt": "bridge-utils 1.7.1-4+b1 "
+  },
+  {
+    "apt": "brig 0.95+dfsg-3 "
+  },
+  {
+    "apt": "brightd 0.4.1-4 "
+  },
+  {
+    "apt": "brightness-udev 0.5.1-3.1 "
+  },
+  {
+    "apt": "brightnessctl 0.5.1-3.1 "
+  },
+  {
+    "apt": "brightnesspicker 1.2-1 "
+  },
+  {
+    "apt": "briquolo-data 0.5.7-11 "
+  },
+  {
+    "apt": "briquolo 0.5.7-11+b1 "
+  },
+  {
+    "apt": "bristol-data 0.60.11-5 "
+  },
+  {
+    "apt": "bristol 0.60.11-5 "
+  },
+  {
+    "apt": "brltty-espeak 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "brltty-flite 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "brltty-speechd 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "brltty-x11 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "brltty 6.7-3.1+deb13u5 "
+  },
+  {
+    "apt": "bro-aux 0.42-1+b1 "
+  },
+  {
+    "apt": "broot 1.46.3-2 "
+  },
+  {
+    "apt": "brother-ql 0.9.4-2 "
+  },
+  {
+    "apt": "brotli-rs 6.0.0-1+b6 "
+  },
+  {
+    "apt": "brotli,stable-security 1.1.0-2+deb13u1 "
+  },
+  {
+    "apt": "brp-pacu 2.1.2+git20210421-1+b1 "
+  },
+  {
+    "apt": "brutalchess 0.5.2+dfsg-8+b1 "
+  },
+  {
+    "apt": "brutefir 1.0o-2+b1 "
+  },
+  {
+    "apt": "bruteforce-luks 1.4.0-4 "
+  },
+  {
+    "apt": "bruteforce-salted-openssl 1.4.2-4+b1 "
+  },
+  {
+    "apt": "bruteforce-wet 1.5.4-1 "
+  },
+  {
+    "apt": "brutespray 1.8.1-2 "
+  },
+  {
+    "apt": "brz-debian 2.8.80 "
+  },
+  {
+    "apt": "brz-doc 3.3.11-1 "
+  },
+  {
+    "apt": "brz 3.3.11-1 "
+  },
+  {
+    "apt": "bs1770gain 0.9.5-1 "
+  },
+  {
+    "apt": "bs2b-ladspa 0.9.1-4 "
+  },
+  {
+    "apt": "bsd-mailx 8.1.2-0.20220412cvs-1.1 "
+  },
+  {
+    "apt": "bsdextrautils,stable-security 2.41.5-0+deb13u1  [upgradable from: 2.41-5]"
+  },
+  {
+    "apt": "bsdgames 2.17-35 "
+  },
+  {
+    "apt": "bsdiff 4.3-23 "
+  },
+  {
+    "apt": "bsdmainutils 12.1.8 "
+  },
+  {
+    "apt": "bsdowl 2.2.2-1.3 "
+  },
+  {
+    "apt": "bsdutils,stable-security 1:2.41.5-0+deb13u1  [upgradable from: 1:2.41-5]"
+  },
+  {
+    "apt": "bsfilter 1:1.0.20~rc6-1 "
+  },
+  {
+    "apt": "bsh-doc 2.0b4-20 "
+  },
+  {
+    "apt": "bsh-src 2.0b4-20 "
+  },
+  {
+    "apt": "bsh 2.0b4-20 "
+  },
+  {
+    "apt": "bspwm 0.9.10-3 "
+  },
+  {
+    "apt": "btag 1.4.1-0.2 "
+  },
+  {
+    "apt": "btanks-data 0.9.8083-9 "
+  },
+  {
+    "apt": "btanks 0.9.8083-9+b1 "
+  },
+  {
+    "apt": "btcheck 2.1-5+b1 "
+  },
+  {
+    "apt": "btest 0.72-1.1 "
+  },
+  {
+    "apt": "btfs 2.24-1+b3 "
+  },
+  {
+    "apt": "bti 034-6+b3 "
+  },
+  {
+    "apt": "btllib-tools 1.7.5+dfsg-2 "
+  },
+  {
+    "apt": "btm 0.10.2+20250107-5+b1 "
+  },
+  {
+    "apt": "btop 1.3.2-0.1 "
+  },
+  {
+    "apt": "btrbk 0.32.6-2 "
+  },
+  {
+    "apt": "btrfs-assistant 2.1.1-1+deb13u1 "
+  },
+  {
+    "apt": "btrfs-compsize 1.5-1.1 "
+  },
+  {
+    "apt": "btrfs-heatmap 9-1 "
+  },
+  {
+    "apt": "btrfs-progs 6.14-1 "
+  },
+  {
+    "apt": "btrfsd 0.2.2-1 "
+  },
+  {
+    "apt": "btrfsmaintenance 0.5.2-1 "
+  },
+  {
+    "apt": "btscanner 2.1-9 "
+  },
+  {
+    "apt": "btyacc 3.0+dfsg-2 "
+  },
+  {
+    "apt": "bubblefishymon 0.6.4-7 "
+  },
+  {
+    "apt": "bubblewrap,stable-security 0.12.0-1~deb13u1  [upgradable from: 0.11.0-2]"
+  },
+  {
+    "apt": "bubbros-backports 2.4+dfsg-2~bpo13+1 "
+  },
+  {
+    "apt": "bucardo 5.6.0-4 "
+  },
+  {
+    "apt": "bucklespring-data 1.4.0-3 "
+  },
+  {
+    "apt": "bucklespring 1.4.0-3 "
+  },
+  {
+    "apt": "budgie-app-launcher-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-applications-menu-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-appmenu-applet 25.04+dfsg-1 "
+  },
+  {
+    "apt": "budgie-backgrounds 3.0-1 "
+  },
+  {
+    "apt": "budgie-brightness-controller-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-clockworks-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-control-center-data 1.4.0-5.1 "
+  },
+  {
+    "apt": "budgie-control-center 1.4.0-5.1 "
+  },
+  {
+    "apt": "budgie-core-dev 10.9.2-8 "
+  },
+  {
+    "apt": "budgie-core 10.9.2-8 "
+  },
+  {
+    "apt": "budgie-countdown-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-desktop-doc 10.9.2-8 "
+  },
+  {
+    "apt": "budgie-desktop-environment 0.1.1-3 "
+  },
+  {
+    "apt": "budgie-desktop-view 1.3-2 "
+  },
+  {
+    "apt": "budgie-desktop 10.9.2-8 "
+  },
+  {
+    "apt": "budgie-dropby-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-extras-common 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-extras-daemon 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-fuzzyclock-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-hotcorners-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-indicator-applet 0.7.2-6 "
+  },
+  {
+    "apt": "budgie-kangaroo-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-keyboard-autoswitch-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-network-manager-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-previews 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-quickchar 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-quicknote-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-recentlyused-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-rotation-lock-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-session 0.9.1-3 "
+  },
+  {
+    "apt": "budgie-showtime-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-takeabreak-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-trash-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-visualspace-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-wstreet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-weathershow-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-window-shuffler 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-workspace-stopwatch-applet 1.9.0-1 "
+  },
+  {
+    "apt": "budgie-workspace-wpaper-applet 1.9.0-1 "
+  },
+  {
+    "apt": "buffer 1.19-12.1 "
+  },
+  {
+    "apt": "bugsquish 0.0.6-11 "
+  },
+  {
+    "apt": "bugwarrior 1.8.0-12 "
+  },
+  {
+    "apt": "bugz 0.14-1 "
+  },
+  {
+    "apt": "bugzilla-cli 3.3.0-1 "
+  },
+  {
+    "apt": "buici-clock 0.4.9.4+nmu2 "
+  },
+  {
+    "apt": "build-essential,now 12.12  [insted,automatic]"
+  },
+  {
+    "apt": "buildah 1.39.3+ds1-1+b7 "
+  },
+  {
+    "apt": "buildapp 1.5.6-3+b1 "
+  },
+  {
+    "apt": "buildbot-doc 4.2.1-1 "
+  },
+  {
+    "apt": "buildbot-worker 4.2.1-1 "
+  },
+  {
+    "apt": "buildbot 4.2.1-1 "
+  },
+  {
+    "apt": "buildd 0.89.3+deb13u4 "
+  },
+  {
+    "apt": "buildlog-consultant 0.1.1-2+b4 "
+  },
+  {
+    "apt": "buildstream,stable-security 1.6.9-2+deb13u1 "
+  },
+  {
+    "apt": "buildtorrent 0.9.1-1 "
+  },
+  {
+    "apt": "buku 4.9+ds-1 "
+  },
+  {
+    "apt": "bully 1.4.00-2+b1 "
+  },
+  {
+    "apt": "bumblebee-status-doc 2.2.0-1 "
+  },
+  {
+    "apt": "bumblebee-status 2.2.0-1 "
+  },
+  {
+    "apt": "bumblebee 3.2.1-32 "
+  },
+  {
+    "apt": "bumprace-data 1.5.8-2 "
+  },
+  {
+    "apt": "bumprace 1.5.8-2 "
+  },
+  {
+    "apt": "bumps-private-libs 1.0.0b2-2 "
+  },
+  {
+    "apt": "bumpversion 1.0.1-1.2 "
+  },
+  {
+    "apt": "bundler 2.6.7-2 "
+  },
+  {
+    "apt": "bundlewrap 4.22.0-1 "
+  },
+  {
+    "apt": "bup-doc 0.33.7-1 "
+  },
+  {
+    "apt": "bup 0.33.7-1 "
+  },
+  {
+    "apt": "burgerspace 1.10.0-1 "
+  },
+  {
+    "apt": "burner-cdrkit 3.0.11-2 "
+  },
+  {
+    "apt": "burner-common 3.0.11-2 "
+  },
+  {
+    "apt": "burp 3.1.4-4 "
+  },
+  {
+    "apt": "burrow 1.2.1-4+b7 "
+  },
+  {
+    "apt": "busco 5.5.0-3 "
+  },
+  {
+    "apt": "buskill 0.7.0-2 "
+  },
+  {
+    "apt": "bustle 0.11.0-2 "
+  },
+  {
+    "apt": "bustools 0.43.2+dfsg-1 "
+  },
+  {
+    "apt": "busybox-static 1:1.37.0-6+b9 "
+  },
+  {
+    "apt": "busybox-syslogd 1:1.37.0-6 "
+  },
+  {
+    "apt": "busybox 1:1.37.0-6+b9  [upgradable from: 1:1.37.0-6+b3]"
+  },
+  {
+    "apt": "buteo-syncfw-plugin-caldav 0.3.14-2+b1 "
+  },
+  {
+    "apt": "buteo-syncfw-plugin-carddav 0.1.12-1 "
+  },
+  {
+    "apt": "buteo-syncfw-plugin-google 0.4.28-1 "
+  },
+  {
+    "apt": "buteo-syncfw-plugins-doc 0.8.36-1 "
+  },
+  {
+    "apt": "buteo-syncfw-plugins 0.8.36-1 "
+  },
+  {
+    "apt": "buteo-syncfw 0.11.10-1 "
+  },
+  {
+    "apt": "buthead 1.1-7 "
+  },
+  {
+    "apt": "butt 1.45.0-1 "
+  },
+  {
+    "apt": "butteraugli 0~20170116-3+b1 "
+  },
+  {
+    "apt": "buzztrax 0.10.2-9+b1 "
+  },
+  {
+    "apt": "bvi 1.4.2-3 "
+  },
+  {
+    "apt": "bwa 0.7.18-1 "
+  },
+  {
+    "apt": "bwbar 1.2.3-7+b2 "
+  },
+  {
+    "apt": "bwbasic 2.20pl2-14 "
+  },
+  {
+    "apt": "bwidget 1.10.1-3 "
+  },
+  {
+    "apt": "bwm-ng 0.6.3-2+b1 "
+  },
+  {
+    "apt": "bximage 3.0+dfsg-1 "
+  },
+  {
+    "apt": "byacc-j 1.15-1.4 "
+  },
+  {
+    "apt": "byacc 1:2.0.20241231-1 "
+  },
+  {
+    "apt": "byobu 5.133-1.1 "
+  },
+  {
+    "apt": "bypass4netns 0.4.1-1.1+b7 "
+  },
+  {
+    "apt": "bytes-circle 3.1-1 "
+  },
+  {
+    "apt": "byzanz 0.3.0+git20160312-5+b2 "
+  },
+  {
+    "apt": "bzflag-client 2.4.30-1 "
+  },
+  {
+    "apt": "bzflag-data 2.4.30-1 "
+  },
+  {
+    "apt": "bzflag-server 2.4.30-1 "
+  },
+  {
+    "apt": "bzflag 2.4.30-1 "
+  },
+  {
+    "apt": "bzip2-doc 1.0.8-6 "
+  },
+  {
+    "apt": "bzip2,now 1.0.8-6  [insted,automatic]"
+  },
+  {
+    "apt": "bzip3 1.5.1-1+b1 "
+  },
+  {
+    "apt": "bzr-doc 2.7.0+bzr6622+brz "
+  },
+  {
+    "apt": "bzr 2.7.0+bzr6622+brz "
+  }
+]
