@@ -1,0 +1,3167 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "e-mem 1.0.1-5 "
+  },
+  {
+    "apt": "e-wrapper 0.2-1 "
+  },
+  {
+    "apt": "e00compr 1.0.1-8 "
+  },
+  {
+    "apt": "e2fsck-static 1.47.2-3+b12 "
+  },
+  {
+    "apt": "e2fsprogs-l10n 1.47.2-3 "
+  },
+  {
+    "apt": "e2fsprogs 1.47.2-3+b12  [upgradable from: 1.47.2-3+b3]"
+  },
+  {
+    "apt": "e2guardian 5.5.8-1 "
+  },
+  {
+    "apt": "e2ps 4.34-6+b1 "
+  },
+  {
+    "apt": "e2tools 0.1.2-1 "
+  },
+  {
+    "apt": "e2wm 1.4-4 "
+  },
+  {
+    "apt": "e3 1:2.82+dfsg-2 "
+  },
+  {
+    "apt": "ea-utils 1.1.2+dfsg-9+b3 "
+  },
+  {
+    "apt": "eag-healpix-java-doc 2017.09.06-2 "
+  },
+  {
+    "apt": "eag-healpix-java 2017.09.06-2 "
+  },
+  {
+    "apt": "eancheck 1.0-3 "
+  },
+  {
+    "apt": "eapoltest 2:2.10-24 "
+  },
+  {
+    "apt": "earlyoom 1.8.2-1 "
+  },
+  {
+    "apt": "eartag 0.6.5-2 "
+  },
+  {
+    "apt": "easy-rsa 3.2.2-1 "
+  },
+  {
+    "apt": "easychem 0.6-9+b1 "
+  },
+  {
+    "apt": "easyeffects 7.2.3-1 "
+  },
+  {
+    "apt": "easygen 5.3.0-1+b8 "
+  },
+  {
+    "apt": "easygit 1.7.5.2+debian1-4 "
+  },
+  {
+    "apt": "easyh10 1.5-7 "
+  },
+  {
+    "apt": "easyssh 1.7.9-5 "
+  },
+  {
+    "apt": "easytag 2.4.3-9+b1 "
+  },
+  {
+    "apt": "eatmydata 131-2 "
+  },
+  {
+    "apt": "eb-doc 4.4.3-14.3 "
+  },
+  {
+    "apt": "eb-utils 4.4.3-14.3 "
+  },
+  {
+    "apt": "eblook 1:1.6.1-16+b1 "
+  },
+  {
+    "apt": "ebnflint 0.0~git20231006.7918f67-2 "
+  },
+  {
+    "apt": "ebook-speaker 6.2.0-6 "
+  },
+  {
+    "apt": "ebook2cw 0.8.5-1 "
+  },
+  {
+    "apt": "ebook2cwgui 0.1.2-7+b4 "
+  },
+  {
+    "apt": "ebook2epub 0.9.6-3 "
+  },
+  {
+    "apt": "ebook2odt 0.9.6-3 "
+  },
+  {
+    "apt": "ebtables 2.0.11-6 "
+  },
+  {
+    "apt": "ebumeter-doc 0.5.1-1 "
+  },
+  {
+    "apt": "ebumeter 0.5.1-1+b1 "
+  },
+  {
+    "apt": "ecaccess 4.0.1-1.1 "
+  },
+  {
+    "apt": "ecasound-doc 2.9.3-4 "
+  },
+  {
+    "apt": "ecasound-el 2.9.3-4 "
+  },
+  {
+    "apt": "ecasound 2.9.3-4+b5 "
+  },
+  {
+    "apt": "ecatools 2.9.3-4+b5 "
+  },
+  {
+    "apt": "ecbuild 3.10.0-1 "
+  },
+  {
+    "apt": "ecdsautils 0.4.2-2 "
+  },
+  {
+    "apt": "ecflow-client 5.13.8-1 "
+  },
+  {
+    "apt": "ecflow-server 5.13.8-1 "
+  },
+  {
+    "apt": "ecj 3.35.0+eclipse4.29-2 "
+  },
+  {
+    "apt": "ecl 24.5.10+ds-1+b1 "
+  },
+  {
+    "apt": "eclib-tools 20250122-2 "
+  },
+  {
+    "apt": "eclipse-debian-helper 1.10 "
+  },
+  {
+    "apt": "ecopcr 1.0.1+dfsg-5 "
+  },
+  {
+    "apt": "ecryptfs-utils 111-8 "
+  },
+  {
+    "apt": "ectrans-utils 1.6.1+rey1.5.1-1 "
+  },
+  {
+    "apt": "ed25519 0~20241004-2 "
+  },
+  {
+    "apt": "ed2k-hash 0.4.0+ds-6 "
+  },
+  {
+    "apt": "ed 1.21.1-1 "
+  },
+  {
+    "apt": "edac-utils 0.18+git16-g8fdc1d4-2 "
+  },
+  {
+    "apt": "edb-debugger-plugins 1.3.0-2.1+b2 "
+  },
+  {
+    "apt": "edb-debugger 1.3.0-2.1+b2 "
+  },
+  {
+    "apt": "edbrowse 3.8.12-1 "
+  },
+  {
+    "apt": "edenmath.app 1.1.1a-9+b2 "
+  },
+  {
+    "apt": "edfbrowser 2.12+dfsg-1 "
+  },
+  {
+    "apt": "edgar-data 1.37-1 "
+  },
+  {
+    "apt": "edgar 1.37-1+b1 "
+  },
+  {
+    "apt": "edict-el 1.06-12 "
+  },
+  {
+    "apt": "edict 2024.08.08-1 "
+  },
+  {
+    "apt": "edid-decode 0.1~git20220315.cb74358c2896-1.1 "
+  },
+  {
+    "apt": "editorconfig-doc 0.12.9+~0.17.1-1 "
+  },
+  {
+    "apt": "editorconfig 0.12.9+~0.17.1-1 "
+  },
+  {
+    "apt": "edlib-aligner 1.2.7-6+b3 "
+  },
+  {
+    "apt": "edlin 2.24-2 "
+  },
+  {
+    "apt": "edtsurf 0.2009-10 "
+  },
+  {
+    "apt": "edu-sync 0.3.0-1+b1 "
+  },
+  {
+    "apt": "education-astronomy 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-chemistry 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-common 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-cinnamon 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-gnome 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-kde 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-lomiri 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-lxde 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-lxqt 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-mate 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-other 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-desktop-xfce 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-development 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-electronics 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-geography 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-graphics 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-highschool 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-language 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-laptop 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-logic-games 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-ltsp-server 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-main-server 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-mathematics 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-menus 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-misc 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-music 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-networked-common 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-networked 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-physics 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-preschool 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-primaryschool 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-roaming-workstation 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-secondaryschool 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-standalone 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-tasks 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-thin-client 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-video 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "education-workstation 2.13.3+deb13u1 "
+  },
+  {
+    "apt": "eegdev-plugins-free 0.2-10 "
+  },
+  {
+    "apt": "eekboek-db-postgresql 2.04-1 "
+  },
+  {
+    "apt": "eekboek-gui 2.04-1 "
+  },
+  {
+    "apt": "eekboek 2.04-1 "
+  },
+  {
+    "apt": "efax 1:0.9a-23 "
+  },
+  {
+    "apt": "efi-shell-aa64 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efi-shell-arm 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efi-shell-ia32 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efi-shell-loongarch64 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efi-shell-riscv64 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efi-shell-x64 2025.02-8+deb13u1 "
+  },
+  {
+    "apt": "efibootguard 0.19-1+b1 "
+  },
+  {
+    "apt": "efibootmgr 18-2 "
+  },
+  {
+    "apt": "efingerd 1.6.7-1+b2 "
+  },
+  {
+    "apt": "efitools 1.9.2-3.5 "
+  },
+  {
+    "apt": "efivar 38-3.1+deb13u1 "
+  },
+  {
+    "apt": "efl-doc 1.28.1-1 "
+  },
+  {
+    "apt": "eflite 0.4.1-13+b1 "
+  },
+  {
+    "apt": "efm-langserver 0.0.54-1+b4 "
+  },
+  {
+    "apt": "efp 1.6-3 "
+  },
+  {
+    "apt": "efte 1.1-4 "
+  },
+  {
+    "apt": "eg25-manager 0.5.2-1 "
+  },
+  {
+    "apt": "egctl 1:0.1-1.1 "
+  },
+  {
+    "apt": "eggdrop-data 1.8.4+repack1-0.1 "
+  },
+  {
+    "apt": "eggdrop 1.8.4+repack1-0.1+b1 "
+  },
+  {
+    "apt": "eglexternalplatform-dev 1.2-1 "
+  },
+  {
+    "apt": "eiciel 0.10.1-1 "
+  },
+  {
+    "apt": "eigensoft 8.0.0+dfsg-2+b1 "
+  },
+  {
+    "apt": "einstein 2.0.dfsg.2-11 "
+  },
+  {
+    "apt": "eiskaltdcpp-cli 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-common 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-daemon 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-emoticons 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-gtk-data 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-gtk 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-qt-data 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-qt 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-scripts 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-sounds 2.4.2-1.3 "
+  },
+  {
+    "apt": "eiskaltdcpp-web 1.0.1-2 "
+  },
+  {
+    "apt": "eiskaltdcpp 2.4.2-1.3 "
+  },
+  {
+    "apt": "ejabberd-contrib 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-autoreload-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-cron 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-default-contacts 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-default-rooms 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-deny-omemo 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-filter 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-grafite 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-http-redirect-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-irc 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-isolation 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-log-chat 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-logsession 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-logxml 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-message-log 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-muc-log-http 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-muc-webchat-url-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-post-log 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-pottymouth 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-rest 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-s2s-log 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-s3-upload-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-shcommands 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-spam-filter 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-statsdx 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd-mod-tombstones-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-unified-push-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-webadmin-config-backports 0.2026.09.14~dfsg0-2~bpo13+1 "
+  },
+  {
+    "apt": "ejabberd-mod-webpresence 0.2025.01.11~dfsg0-2+deb13u2 "
+  },
+  {
+    "apt": "ejabberd 24.12-3+deb13u2 "
+  },
+  {
+    "apt": "eject,stable-security 2.41.5-0+deb13u1  [upgradable from: 2.41-5]"
+  },
+  {
+    "apt": "ekeyd-egd-linux 1.1.5-8 "
+  },
+  {
+    "apt": "ekeyd 1.1.5-8 "
+  },
+  {
+    "apt": "el-ixir 3.0-3 "
+  },
+  {
+    "apt": "elan 3.1.1-6 "
+  },
+  {
+    "apt": "elasticsearch-curator 8.0.21-1 "
+  },
+  {
+    "apt": "elastix-doc 5.2.0-2 "
+  },
+  {
+    "apt": "elastix 5.2.0-2 "
+  },
+  {
+    "apt": "elbe-archive-keyring 20230613 "
+  },
+  {
+    "apt": "eldav 0.8.1-11 "
+  },
+  {
+    "apt": "electric-fence 2.2.7 "
+  },
+  {
+    "apt": "electric 9.07+dfsg-7 "
+  },
+  {
+    "apt": "electronics- 0.3 all"
+  },
+  {
+    "apt": "electronics-analog 0.3 "
+  },
+  {
+    "apt": "electronics-asic-dev 0.3 "
+  },
+  {
+    "apt": "electronics-cad-gui 0.3 "
+  },
+  {
+    "apt": "electronics-digital 0.3 "
+  },
+  {
+    "apt": "electronics-doc 0.3 "
+  },
+  {
+    "apt": "electronics-dsp-dev 0.3 "
+  },
+  {
+    "apt": "electronics-fpga-dev 0.3 "
+  },
+  {
+    "apt": "electronics-gadgets 0.3 "
+  },
+  {
+    "apt": "electronics-measurements 0.3 "
+  },
+  {
+    "apt": "electronics-microcontrollers 0.3 "
+  },
+  {
+    "apt": "electronics-pcb 0.3 "
+  },
+  {
+    "apt": "electronics-radio-dev 0.3 "
+  },
+  {
+    "apt": "electronics-simulation 0.3 "
+  },
+  {
+    "apt": "electronics-tasks 0.3 "
+  },
+  {
+    "apt": "electrum 4.5.8+ds-6 "
+  },
+  {
+    "apt": "elektroid 3.2.3-1 "
+  },
+  {
+    "apt": "elementary-icon-theme,now 8.1.0-1  [installed,automatic]"
+  },
+  {
+    "apt": "elementary-xfce-icon-theme 0.21-1 "
+  },
+  {
+    "apt": "elfkickers 0+git20240221+ds-5 "
+  },
+  {
+    "apt": "elfrc 0.7-5 "
+  },
+  {
+    "apt": "elfutils 0.192-4 "
+  },
+  {
+    "apt": "elfx86exts 0.6.2-3+b1 "
+  },
+  {
+    "apt": "elinks-data 0.18.0-1 "
+  },
+  {
+    "apt": "elinks-doc 0.18.0-1 "
+  },
+  {
+    "apt": "elinks 0.18.0-1+b1 "
+  },
+  {
+    "apt": "eliom 11.1.1-2+b7 "
+  },
+  {
+    "apt": "elisa 25.04.2-1 "
+  },
+  {
+    "apt": "elixir-earmark-parser 1.4.44-1 "
+  },
+  {
+    "apt": "elixir-ex-doc 0.35.1+dfsg-4 "
+  },
+  {
+    "apt": "elixir-makeup-c 0.1.1-4 "
+  },
+  {
+    "apt": "elixir-makeup-elixir 1.0.1-1 "
+  },
+  {
+    "apt": "elixir-makeup-erlang 1.0.2-1 "
+  },
+  {
+    "apt": "elixir-makeup 1.2.1-2 "
+  },
+  {
+    "apt": "elixir-nimble-parsec 1.4.2-1 "
+  },
+  {
+    "apt": "elixir 1.18.3.dfsg-1 "
+  },
+  {
+    "apt": "elk-lapw 10.4.9-1 "
+  },
+  {
+    "apt": "elk 3.99.8-9 "
+  },
+  {
+    "apt": "elkdoc 3.99.8-9 "
+  },
+  {
+    "apt": "elki-dev 0.7.1-10.1 "
+  },
+  {
+    "apt": "elki 0.7.1-10.1 "
+  },
+  {
+    "apt": "elks-libc 0.16.21-2 "
+  },
+  {
+    "apt": "elm-compiler 0.19.1-4 "
+  },
+  {
+    "apt": "elogind 255.17-1debian2 "
+  },
+  {
+    "apt": "elpa-a 1.0.0-4 "
+  },
+  {
+    "apt": "elpa-ac-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-ace-link 0.5.0-5 "
+  },
+  {
+    "apt": "elpa-ace-popup-menu 0.2.1-5 "
+  },
+  {
+    "apt": "elpa-ace-window 0.10.0-3 "
+  },
+  {
+    "apt": "elpa-acl2 8.6+dfsg-2 "
+  },
+  {
+    "apt": "elpa-activities 0.7.2-1 "
+  },
+  {
+    "apt": "elpa-adaptive-wrap 0.8-5 "
+  },
+  {
+    "apt": "elpa-ag 0.48-2 "
+  },
+  {
+    "apt": "elpa-agda2-mode 2.6.4.3-1 "
+  },
+  {
+    "apt": "elpa-aggressive-indent 1.10.0+git20230112.1.a437a45-1 "
+  },
+  {
+    "apt": "elpa-anzu 0.67-1 "
+  },
+  {
+    "apt": "elpa-apache-mode 2.2.0-7 "
+  },
+  {
+    "apt": "elpa-apiwrap 0.5-6 "
+  },
+  {
+    "apt": "elpa-assess 0.6+git20231120.2399936-3 "
+  },
+  {
+    "apt": "elpa-async 1.9.9-2 "
+  },
+  {
+    "apt": "elpa-atomic-chrome 2.0.0-6 "
+  },
+  {
+    "apt": "elpa-ats2-mode 0.4.2-3 "
+  },
+  {
+    "apt": "elpa-auth-source-xoauth2-plugin-backports 0.5-1~bpo13+1 "
+  },
+  {
+    "apt": "elpa-auto-complete 1.5.1-0.3 "
+  },
+  {
+    "apt": "elpa-auto-dictionary 1.1+14.gb364e08-5 "
+  },
+  {
+    "apt": "elpa-autothemer 0.2.17-4 "
+  },
+  {
+    "apt": "elpa-avy-menu 0.1.1-5 "
+  },
+  {
+    "apt": "elpa-avy 0.5.0-4 "
+  },
+  {
+    "apt": "elpa-bar-cursor 2.0-2 "
+  },
+  {
+    "apt": "elpa-bash-completion 3.1.0-4 "
+  },
+  {
+    "apt": "elpa-bazel-mode 0.0~git20230919.769b30d-6 "
+  },
+  {
+    "apt": "elpa-beacon 1.3.4-3 "
+  },
+  {
+    "apt": "elpa-beginend 2.4.0-3 "
+  },
+  {
+    "apt": "elpa-bind-map 1.1.1-7 "
+  },
+  {
+    "apt": "elpa-bison-mode 0.3-4 "
+  },
+  {
+    "apt": "elpa-bm 202506-1 "
+  },
+  {
+    "apt": "elpa-bongo 1.1-6 "
+  },
+  {
+    "apt": "elpa-boxquote 2.3-3 "
+  },
+  {
+    "apt": "elpa-bpftrace-mode 0.1.0+git20190608.587b39ea-4 "
+  },
+  {
+    "apt": "elpa-browse-kill-ring 2.0.0-5 "
+  },
+  {
+    "apt": "elpa-bug-hunter 1.3.1+repack-10 "
+  },
+  {
+    "apt": "elpa-bui 1.2.1-4 "
+  },
+  {
+    "apt": "elpa-buttercup 1.37-1 "
+  },
+  {
+    "apt": "elpa-c-sig 3.8-26 "
+  },
+  {
+    "apt": "elpa-caml 4.9-4 "
+  },
+  {
+    "apt": "elpa-cfrs 1.6.0-4 "
+  },
+  {
+    "apt": "elpa-char-menu 0.1.1-5 "
+  },
+  {
+    "apt": "elpa-circe 2.13-3 "
+  },
+  {
+    "apt": "elpa-citar 1.4+dfsg-3 "
+  },
+  {
+    "apt": "elpa-clojure-mode-extra-font-locking 5.20.0-1 "
+  },
+  {
+    "apt": "elpa-clojure-mode 5.20.0-1 "
+  },
+  {
+    "apt": "elpa-closql 2.2.1-1 "
+  },
+  {
+    "apt": "elpa-cmake-mode 4.0.1+ds-1 "
+  },
+  {
+    "apt": "elpa-color-theme-modern 0.0.3-5 "
+  },
+  {
+    "apt": "elpa-company-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-company 1.0.2-1 "
+  },
+  {
+    "apt": "elpa-compat 30.1.0.0+dfsg-1 "
+  },
+  {
+    "apt": "elpa-concurrent 0.5.1-6 "
+  },
+  {
+    "apt": "elpa-consult 2.3-1 "
+  },
+  {
+    "apt": "elpa-corfu-terminal 0.7-4 "
+  },
+  {
+    "apt": "elpa-corfu 2.1-1 "
+  },
+  {
+    "apt": "elpa-counsel 0.15.1-3 "
+  },
+  {
+    "apt": "elpa-crdt 0.3.5-4 "
+  },
+  {
+    "apt": "elpa-csv-mode 1.27-1 "
+  },
+  {
+    "apt": "elpa-ctable 0.1.2-7 "
+  },
+  {
+    "apt": "elpa-dap-mode 0.8-2 "
+  },
+  {
+    "apt": "elpa-dape 0.24.1-1 "
+  },
+  {
+    "apt": "elpa-darcsum 1.10+20120116-6 "
+  },
+  {
+    "apt": "elpa-darkroom 0.3-4 "
+  },
+  {
+    "apt": "elpa-dart-mode 1.0.7+git20250423.f82ff05-1 "
+  },
+  {
+    "apt": "elpa-dash 2.20.0+dfsg-1 "
+  },
+  {
+    "apt": "elpa-db 0.0.6+git20140421.b3a423f-4 "
+  },
+  {
+    "apt": "elpa-debase 0.7+git.20231216.b7b007acca+dfsg-1 "
+  },
+  {
+    "apt": "elpa-debian-el 37.19.1 "
+  },
+  {
+    "apt": "elpa-debpaste 0.1.5-7 "
+  },
+  {
+    "apt": "elpa-deferred 0.5.1-6 "
+  },
+  {
+    "apt": "elpa-deft 0.8-5 "
+  },
+  {
+    "apt": "elpa-delight 1.7-4 "
+  },
+  {
+    "apt": "elpa-devscripts 40.7 "
+  },
+  {
+    "apt": "elpa-diff-hl 1.10.0-1 "
+  },
+  {
+    "apt": "elpa-diffview 1.0-5 "
+  },
+  {
+    "apt": "elpa-diminish 0.45-6 "
+  },
+  {
+    "apt": "elpa-dimmer 0.4.2+repack20220817.a5b6975-3 "
+  },
+  {
+    "apt": "elpa-dired-du 0.5.2-5 "
+  },
+  {
+    "apt": "elpa-dired-quick-sort 0.3-1 "
+  },
+  {
+    "apt": "elpa-dired-rsync 0.7-3 "
+  },
+  {
+    "apt": "elpa-discomfort 0.0+git5258564-3 "
+  },
+  {
+    "apt": "elpa-discover-my-major 1.0+git20180606.c592e5e6-1 "
+  },
+  {
+    "apt": "elpa-dockerfile-mode 1.9-3 "
+  },
+  {
+    "apt": "elpa-doom-themes 2.3.0-3 "
+  },
+  {
+    "apt": "elpa-dpkg-dev-el 37.19 "
+  },
+  {
+    "apt": "elpa-dumb-jump 0.5.4-5 "
+  },
+  {
+    "apt": "elpa-eat 0.9.4-2 "
+  },
+  {
+    "apt": "elpa-ebib 2.49.1-1 "
+  },
+  {
+    "apt": "elpa-ediprolog 2.3-1 "
+  },
+  {
+    "apt": "elpa-editorconfig 0.11.0-2 "
+  },
+  {
+    "apt": "elpa-ednc 0.2-1 "
+  },
+  {
+    "apt": "elpa-el-mock 1.25.1+git20220625.6cfbc9d-7 "
+  },
+  {
+    "apt": "elpa-el-x 0.3.1-6 "
+  },
+  {
+    "apt": "elpa-elenv 0.1.0+git20231211.94cf71e-3 "
+  },
+  {
+    "apt": "elpa-elfeed 3.4.2-5 "
+  },
+  {
+    "apt": "elpa-elisp-refs 1.5-3 "
+  },
+  {
+    "apt": "elpa-elm-mode 0.20.3-6 "
+  },
+  {
+    "apt": "elpa-elpher 3.6.3~git20240930.c00f2a8-1 "
+  },
+  {
+    "apt": "elpa-elscreen 1.4.6-11 "
+  },
+  {
+    "apt": "elpa-emacs-dashboard 1.8.0-1 "
+  },
+  {
+    "apt": "elpa-emacsql-mysql 4.3.0-1 "
+  },
+  {
+    "apt": "elpa-emacsql-psql 4.3.0-1 "
+  },
+  {
+    "apt": "elpa-emacsql-sqlite 4.3.0-1 "
+  },
+  {
+    "apt": "elpa-emacsql 4.3.0-1 "
+  },
+  {
+    "apt": "elpa-embark 1.1-2 "
+  },
+  {
+    "apt": "elpa-ement 0.16-1 "
+  },
+  {
+    "apt": "elpa-engine-mode 2.2.4-2 "
+  },
+  {
+    "apt": "elpa-epc 0.1.1-7 "
+  },
+  {
+    "apt": "elpa-epl 0.9-8 "
+  },
+  {
+    "apt": "elpa-eproject 1.5+git20180312.068218d-5 "
+  },
+  {
+    "apt": "elpa-erc 5.5+dfsg-3 "
+  },
+  {
+    "apt": "elpa-ert-async 0.1.2-6 "
+  },
+  {
+    "apt": "elpa-ert-expectations 0.2-5 "
+  },
+  {
+    "apt": "elpa-esh-help 1.0.1-3 "
+  },
+  {
+    "apt": "elpa-eshell-bookmark 2.0.0-3 "
+  },
+  {
+    "apt": "elpa-eshell-git-prompt 0.1.3-2 "
+  },
+  {
+    "apt": "elpa-eshell-prompt-extras 1.1-2 "
+  },
+  {
+    "apt": "elpa-eshell-up 0.0.4-2 "
+  },
+  {
+    "apt": "elpa-eshell-z 0.4-4 "
+  },
+  {
+    "apt": "elpa-ess 24.01.1-5 "
+  },
+  {
+    "apt": "elpa-esup 0.7.1+git20220203.4b49c8d-2 "
+  },
+  {
+    "apt": "elpa-esxml 0.3.7-2 "
+  },
+  {
+    "apt": "elpa-evil-paredit 0.0.2-7 "
+  },
+  {
+    "apt": "elpa-evil 1.14.2-4 "
+  },
+  {
+    "apt": "elpa-exec-path-from-shell 2.2-3 "
+  },
+  {
+    "apt": "elpa-expand-region 1.0.0-2 "
+  },
+  {
+    "apt": "elpa-exwm-mff 1.2.1-3 "
+  },
+  {
+    "apt": "elpa-exwm 0.33-1 "
+  },
+  {
+    "apt": "elpa-eyebrowse 0.7.8-3 "
+  },
+  {
+    "apt": "elpa-f 0.21.0-1 "
+  },
+  {
+    "apt": "elpa-fill-column-indicator 1.90-3 "
+  },
+  {
+    "apt": "elpa-find-file-in-project 6.2.3-1 "
+  },
+  {
+    "apt": "elpa-flx-ido 0.6.1-7 "
+  },
+  {
+    "apt": "elpa-flx 0.6.1-7 "
+  },
+  {
+    "apt": "elpa-flycheck-package 0.14-2 "
+  },
+  {
+    "apt": "elpa-flycheck-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-flycheck 35.0-1 "
+  },
+  {
+    "apt": "elpa-folding 0.0~git20240308.b27c4a1-2 "
+  },
+  {
+    "apt": "elpa-format- 0.6.0-2 all"
+  },
+  {
+    "apt": "elpa-fountain-mode 3.7.1-3 "
+  },
+  {
+    "apt": "elpa-fricas 1.3.11-3 "
+  },
+  {
+    "apt": "elpa-fsm 0.2.1-5 "
+  },
+  {
+    "apt": "elpa-gcl27 2.7.1-4 "
+  },
+  {
+    "apt": "elpa-geiser-guile-backports 0.28.3-2~bpo13+1 "
+  },
+  {
+    "apt": "elpa-geiser 0.31.1-1 "
+  },
+  {
+    "apt": "elpa-ggtags 0.9.0~git20220511.40635a1-2 "
+  },
+  {
+    "apt": "elpa-ghub+ 0.3-7 "
+  },
+  {
+    "apt": "elpa-ghub 4.2.0-1 "
+  },
+  {
+    "apt": "elpa-git-annex 1.1-5 "
+  },
+  {
+    "apt": "elpa-git-auto-commit-mode 4.7.0-3 "
+  },
+  {
+    "apt": "elpa-git-commit 4.3.5-1+deb13u1 "
+  },
+  {
+    "apt": "elpa-git-messenger 0.18-6 "
+  },
+  {
+    "apt": "elpa-git-modes 1.4.4-1 "
+  },
+  {
+    "apt": "elpa-git-timemachine 4.13-2 "
+  },
+  {
+    "apt": "elpa-gitattributes-mode 1.4.4-1 "
+  },
+  {
+    "apt": "elpa-gitconfig-mode 1.4.4-1 "
+  },
+  {
+    "apt": "elpa-gitignore-mode 1.4.4-1 "
+  },
+  {
+    "apt": "elpa-gitlab-ci-mode 20191022.12.4+git20191023.c861dc5f-1 "
+  },
+  {
+    "apt": "elpa-gnuplot-mode 1:0.8.1+git20230727.1.4c6b18f-2 "
+  },
+  {
+    "apt": "elpa-go-mode 3:1.6.0+git20250311.0ed3c52-1 "
+  },
+  {
+    "apt": "elpa-golden-ratio 1.0-7 "
+  },
+  {
+    "apt": "elpa-goo 0.155+ds-6 "
+  },
+  {
+    "apt": "elpa-goto-chg 1.7.5-3 "
+  },
+  {
+    "apt": "elpa-graphql 0.1.1-6 "
+  },
+  {
+    "apt": "elpa-graphviz-dot-mode 0.4.2+git20230325.8ff793b-2 "
+  },
+  {
+    "apt": "elpa-haskell-mode 17.5-2 "
+  },
+  {
+    "apt": "elpa-haskell-tab-indent 0.3-4 "
+  },
+  {
+    "apt": "elpa-helm-core 4.0.3-1 "
+  },
+  {
+    "apt": "elpa-helm-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-helm-virtualenvwrapper 0.2.0-3 "
+  },
+  {
+    "apt": "elpa-helm 4.0.3-1 "
+  },
+  {
+    "apt": "elpa-helpful 0.21-5 "
+  },
+  {
+    "apt": "elpa-highlight-indentation 0.7.0-6 "
+  },
+  {
+    "apt": "elpa-highlight-numbers 0.2.3-7 "
+  },
+  {
+    "apt": "elpa-hl-todo 3.8.3-1 "
+  },
+  {
+    "apt": "elpa-ht 2.3-3 "
+  },
+  {
+    "apt": "elpa-htmlize 1.58-1 "
+  },
+  {
+    "apt": "elpa-hungry-delete 1.1.7+git20210409.1.d919e55-2 "
+  },
+  {
+    "apt": "elpa-hydra 0.15.0-4 "
+  },
+  {
+    "apt": "elpa-ibuffer-projectile 0.4-3 "
+  },
+  {
+    "apt": "elpa-ibuffer-vc 0.12-3 "
+  },
+  {
+    "apt": "elpa-ido-completing-read+ 4.14-3 "
+  },
+  {
+    "apt": "elpa-ido-vertical-mode 0.1.6-6 "
+  },
+  {
+    "apt": "elpa-iedit 0.9.9.9.9-2 "
+  },
+  {
+    "apt": "elpa-imenu-list 0.9-2 "
+  },
+  {
+    "apt": "elpa-inform-mode 1.6.2-4 "
+  },
+  {
+    "apt": "elpa-inheritenv 0.2-4 "
+  },
+  {
+    "apt": "elpa-initsplit 1.8+3+gc941d43-4 "
+  },
+  {
+    "apt": "elpa-irony 1.6.1-1 "
+  },
+  {
+    "apt": "elpa-ivy-avy 0.15.1-3 "
+  },
+  {
+    "apt": "elpa-ivy-hydra 0.15.1-3 "
+  },
+  {
+    "apt": "elpa-ivy-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-ivy 0.15.1-3 "
+  },
+  {
+    "apt": "elpa-jabber 0.9.0-1 "
+  },
+  {
+    "apt": "elpa-jinja2-mode 0.2+git20200624.159558e-2 "
+  },
+  {
+    "apt": "elpa-js2-mode 0.0~git20241205.e0c3028-2 "
+  },
+  {
+    "apt": "elpa-jsonrpc 1.0.25-2 "
+  },
+  {
+    "apt": "elpa-key-chord 0.6-9 "
+  },
+  {
+    "apt": "elpa-keychain-environment-backports 2.4.1+git20251123-2~bpo13+1 "
+  },
+  {
+    "apt": "elpa-keymap-popup-backports 0.4.3-1~bpo13+1 "
+  },
+  {
+    "apt": "elpa-kivy-mode 2.3.1-1 "
+  },
+  {
+    "apt": "elpa-kotlin-mode 0.0~git20230123.fddd747-3 "
+  },
+  {
+    "apt": "elpa-kv 0.0.19+git20140108.7211484-6 "
+  },
+  {
+    "apt": "elpa-language-id 0.20-2 "
+  },
+  {
+    "apt": "elpa-lbdb 0.56-1 "
+  },
+  {
+    "apt": "elpa-ledger 4.0.0-2 "
+  },
+  {
+    "apt": "elpa-let-alist 1.0.6-3 "
+  },
+  {
+    "apt": "elpa-ligature 1.0~git20231203.6ac1634-2 "
+  },
+  {
+    "apt": "elpa-linum-relative 0.6-3 "
+  },
+  {
+    "apt": "elpa-llama 0.6.2-1 "
+  },
+  {
+    "apt": "elpa-load-relative 1.3.2-2 "
+  },
+  {
+    "apt": "elpa-loop 1.3-3 "
+  },
+  {
+    "apt": "elpa-lsp-docker 1.0.0+git20250423.ff41f4a-1 "
+  },
+  {
+    "apt": "elpa-lsp-haskell 1.0.20211214-1 "
+  },
+  {
+    "apt": "elpa-lsp-java 0.20211124-3 "
+  },
+  {
+    "apt": "elpa-lsp-mode 9.0.0-2 "
+  },
+  {
+    "apt": "elpa-lsp-treemacs 0.5-1 "
+  },
+  {
+    "apt": "elpa-lsp-ui 9.0.0-3 "
+  },
+  {
+    "apt": "elpa-lua-mode 20250310~git.2f6b8d7-1 "
+  },
+  {
+    "apt": "elpa-lv 0.15.0-4 "
+  },
+  {
+    "apt": "elpa-m-buffer 0.15-4 "
+  },
+  {
+    "apt": "elpa-macaulay2 1.24.11+ds-5 "
+  },
+  {
+    "apt": "elpa-magit-annex 1.9.0-2 "
+  },
+  {
+    "apt": "elpa-magit-forge 0.4.5-2 "
+  },
+  {
+    "apt": "elpa-magit-popup 2.13.3-2 "
+  },
+  {
+    "apt": "elpa-magit-section 4.3.5-1+deb13u1 "
+  },
+  {
+    "apt": "elpa-magit-todos 1.8-1 "
+  },
+  {
+    "apt": "elpa-magit 4.3.5-1+deb13u1 "
+  },
+  {
+    "apt": "elpa-mailscripts 30-2 "
+  },
+  {
+    "apt": "elpa-makey 0.3-5 "
+  },
+  {
+    "apt": "elpa-marginalia 2.0-1 "
+  },
+  {
+    "apt": "elpa-markdown-mode 2.7-1 "
+  },
+  {
+    "apt": "elpa-mastodon 2.0.1-1 "
+  },
+  {
+    "apt": "elpa-matlab-mode 6.3-1 "
+  },
+  {
+    "apt": "elpa-memoize 1.1-3 "
+  },
+  {
+    "apt": "elpa-meson-mode 0.3-2 "
+  },
+  {
+    "apt": "elpa-message-templ 0.3.20161104-4 "
+  },
+  {
+    "apt": "elpa-migemo 1.9.2-5 "
+  },
+  {
+    "apt": "elpa-minimap 1.4-3 "
+  },
+  {
+    "apt": "elpa-mocker 0.5.0-2 "
+  },
+  {
+    "apt": "elpa-modus-themes 1.0.2-2 "
+  },
+  {
+    "apt": "elpa-monokai-theme 3.5.3+git20240911.dacd9d8-1 "
+  },
+  {
+    "apt": "elpa-move-text 2.0.10-2 "
+  },
+  {
+    "apt": "elpa-mpv 0.2.0-3 "
+  },
+  {
+    "apt": "elpa-muse 3.20+git20240209.8710add+dfsg2-1 "
+  },
+  {
+    "apt": "elpa-mutt-alias 1.5-7 "
+  },
+  {
+    "apt": "elpa-muttrc-mode 1.2.1-5 "
+  },
+  {
+    "apt": "elpa-neotree 0.5.2-5 "
+  },
+  {
+    "apt": "elpa-nginx-mode 1.1.10-1 "
+  },
+  {
+    "apt": "elpa-no-littering 1.7.6-1 "
+  },
+  {
+    "apt": "elpa-noflet 0.0.15-7 "
+  },
+  {
+    "apt": "elpa-notmuch 0.39-1 "
+  },
+  {
+    "apt": "elpa-nov 0.5.0-1 "
+  },
+  {
+    "apt": "elpa-oauth2 0.17-3 "
+  },
+  {
+    "apt": "elpa-ol-notmuch 2.1.0-3 "
+  },
+  {
+    "apt": "elpa-olivetti 2.0.7-1 "
+  },
+  {
+    "apt": "elpa-openwith 0.8g-7 "
+  },
+  {
+    "apt": "elpa-orderless 1.4-1 "
+  },
+  {
+    "apt": "elpa-org-appear 0.3.0-3 "
+  },
+  {
+    "apt": "elpa-org-bullets 0.2.4+git20200318.767f55f-2 "
+  },
+  {
+    "apt": "elpa-org-caldav 3.0+git20230924.1bbce67-2 "
+  },
+  {
+    "apt": "elpa-org-contrib 0.6-3 "
+  },
+  {
+    "apt": "elpa-org-d20 0.6-2 "
+  },
+  {
+    "apt": "elpa-org-drill 2.7.0+20200412+dfsg1-4 "
+  },
+  {
+    "apt": "elpa-org-make-toc 0.5-3 "
+  },
+  {
+    "apt": "elpa-org-present 0.1+git20220109.c0f1f36-3 "
+  },
+  {
+    "apt": "elpa-org-roam 2.3.1-1+deb13u1 "
+  },
+  {
+    "apt": "elpa-org-tree-slide 2.8.16+git20201215.d6e8e91-3 "
+  },
+  {
+    "apt": "elpa-org 9.7.29+dfsg-1 "
+  },
+  {
+    "apt": "elpa-orgalist 1.12-3 "
+  },
+  {
+    "apt": "elpa-ox-texinfo+ 2.3.2-2 "
+  },
+  {
+    "apt": "elpa-package-lint-flymake 0.26-2 "
+  },
+  {
+    "apt": "elpa-package-lint 0.26-2 "
+  },
+  {
+    "apt": "elpa-page-break-lines 0.14-3 "
+  },
+  {
+    "apt": "elpa-paredit-everywhere 0.4git10-3 "
+  },
+  {
+    "apt": "elpa-paredit 27~git20241103.1.af07577-1 "
+  },
+  {
+    "apt": "elpa-parent-mode 2.3.1-2 "
+  },
+  {
+    "apt": "elpa-parsebib 6.7-1 "
+  },
+  {
+    "apt": "elpa-pass 2.0-3 "
+  },
+  {
+    "apt": "elpa-password-store 1.7.4-7 "
+  },
+  {
+    "apt": "elpa-pcre2el 1.12-2 "
+  },
+  {
+    "apt": "elpa-pdf-tools-server 1.1.0-3 "
+  },
+  {
+    "apt": "elpa-pdf-tools 1.1.0-3 "
+  },
+  {
+    "apt": "elpa-persist 0.6.1+dfsg-3 "
+  },
+  {
+    "apt": "elpa-persp-projectile 1:1.0.0+git20210618.4e374d7-3 "
+  },
+  {
+    "apt": "elpa-perspective 2.2-5 "
+  },
+  {
+    "apt": "elpa-pfuture 1.9-3 "
+  },
+  {
+    "apt": "elpa-pg 0.54-1 "
+  },
+  {
+    "apt": "elpa-php-mode 1.27.0-1 "
+  },
+  {
+    "apt": "elpa-pip-requirements 0.5-4 "
+  },
+  {
+    "apt": "elpa-pkg-info 0.6-8 "
+  },
+  {
+    "apt": "elpa-plz 0.9+dfsg-2 "
+  },
+  {
+    "apt": "elpa-pod-mode 1.03-6 "
+  },
+  {
+    "apt": "elpa-poke 4.3+dfsg-1 "
+  },
+  {
+    "apt": "elpa-popon 0.13-3 "
+  },
+  {
+    "apt": "elpa-popup 0.5.8-3 "
+  },
+  {
+    "apt": "elpa-pos-tip 0.4.6+git20191227-3 "
+  },
+  {
+    "apt": "elpa-posframe 1.4.4-1 "
+  },
+  {
+    "apt": "elpa-powerline 2.4-5 "
+  },
+  {
+    "apt": "elpa-projectile 2.8.0-2 "
+  },
+  {
+    "apt": "elpa-protobuf-mode 3.21.12-11+deb13u1 "
+  },
+  {
+    "apt": "elpa-ps-ccrypt 1.11-5 "
+  },
+  {
+    "apt": "elpa-puppet-mode 0.4-5 "
+  },
+  {
+    "apt": "elpa-py-autopep8 2016.1-4 "
+  },
+  {
+    "apt": "elpa-py-isort 2016.1-6 "
+  },
+  {
+    "apt": "elpa-pyim-basedict 0.5.5-1 "
+  },
+  {
+    "apt": "elpa-pyim 5.3.4-3 "
+  },
+  {
+    "apt": "elpa-python-environment 0.0.2-7 "
+  },
+  {
+    "apt": "elpa-pyvenv 1.21+git20211014.31ea715-3 "
+  },
+  {
+    "apt": "elpa-qml-mode 0.4-5 "
+  },
+  {
+    "apt": "elpa-queue 0.2-5 "
+  },
+  {
+    "apt": "elpa-racket-mode-doc 20250501~git.2eec63c-1 "
+  },
+  {
+    "apt": "elpa-racket-mode 20250501~git.2eec63c-1 "
+  },
+  {
+    "apt": "elpa-rainbow-delimiters 2.1.5+git20230830.1.f40ece5-2 "
+  },
+  {
+    "apt": "elpa-rainbow-identifiers 0.2.2-6 "
+  },
+  {
+    "apt": "elpa-rainbow-mode 1.0.6-2 "
+  },
+  {
+    "apt": "elpa-recursive-narrow 20140811.1546+git20190306.5e3e206-2 "
+  },
+  {
+    "apt": "elpa-redtick 00.01.02+git20170220.e6d2e9b+dfsg-5 "
+  },
+  {
+    "apt": "elpa-relint 2.1+repack-1 "
+  },
+  {
+    "apt": "elpa-request 0.3.3-3 "
+  },
+  {
+    "apt": "elpa-restart-emacs 0.1.1-5 "
+  },
+  {
+    "apt": "elpa-rg 2.3.0-5 "
+  },
+  {
+    "apt": "elpa-rich-minority 1.0.3-4 "
+  },
+  {
+    "apt": "elpa-rtags 2.38-12 "
+  },
+  {
+    "apt": "elpa-rust-mode 1.0.6-1 "
+  },
+  {
+    "apt": "elpa-s 1.13.0-2 "
+  },
+  {
+    "apt": "elpa-scala-mode 1:1.1.1~git20241231.661337d-2 "
+  },
+  {
+    "apt": "elpa-sesman 0.3.4-4 "
+  },
+  {
+    "apt": "elpa-session 2.4b-4 "
+  },
+  {
+    "apt": "elpa-shut-up 0.3.3-5 "
+  },
+  {
+    "apt": "elpa-simple-httpd 1.5.1+git20231209.44fd82f-2 "
+  },
+  {
+    "apt": "elpa-smart-mode-line-powerline-theme 2.14-2 "
+  },
+  {
+    "apt": "elpa-smart-mode-line 2.14-2 "
+  },
+  {
+    "apt": "elpa-smeargle 0.03-6 "
+  },
+  {
+    "apt": "elpa-smex 3.0-8 "
+  },
+  {
+    "apt": "elpa-sml-mode 6.12-1 "
+  },
+  {
+    "apt": "elpa-snakemake-mode 2.0.0+git20231210.4ad41da-3 "
+  },
+  {
+    "apt": "elpa-snakemake 2.0.0+git20231210.4ad41da-3 "
+  },
+  {
+    "apt": "elpa-solarized-theme 2.0.5-1 "
+  },
+  {
+    "apt": "elpa-spinner 1.7.4-3 "
+  },
+  {
+    "apt": "elpa-srv 0.2-3 "
+  },
+  {
+    "apt": "elpa-subed 1.2.25-1 "
+  },
+  {
+    "apt": "elpa-suggest 0.7-4 "
+  },
+  {
+    "apt": "elpa-super-save 0.4.0-2 "
+  },
+  {
+    "apt": "elpa-svg-lib 0.2.5+ds-3 "
+  },
+  {
+    "apt": "elpa-swiper 0.15.1-3 "
+  },
+  {
+    "apt": "elpa-sxiv 0.3.3-2 "
+  },
+  {
+    "apt": "elpa-system-packages 1.0.13-2 "
+  },
+  {
+    "apt": "elpa-systemd 1.6-3 "
+  },
+  {
+    "apt": "elpa-tabbar 2.2-6 "
+  },
+  {
+    "apt": "elpa-tablist 1.0-3 "
+  },
+  {
+    "apt": "elpa-taxy-magit-section 0.13-2 "
+  },
+  {
+    "apt": "elpa-taxy 0.10.2+dfsg-1 "
+  },
+  {
+    "apt": "elpa-tp 0.7-1 "
+  },
+  {
+    "apt": "elpa-transient-doc 0.8.8-1 "
+  },
+  {
+    "apt": "elpa-transient 0.8.8-1 "
+  },
+  {
+    "apt": "elpa-transmission 0.12.2-2 "
+  },
+  {
+    "apt": "elpa-treemacs-evil 3.2-1 "
+  },
+  {
+    "apt": "elpa-treemacs-magit 3.2-1 "
+  },
+  {
+    "apt": "elpa-treemacs-projectile 3.2-1 "
+  },
+  {
+    "apt": "elpa-treemacs 3.2-1 "
+  },
+  {
+    "apt": "elpa-treepy 0.1.2-3 "
+  },
+  {
+    "apt": "elpa-tuareg 1:3.0.1-3 "
+  },
+  {
+    "apt": "elpa-undercover 0.8.1-2 "
+  },
+  {
+    "apt": "elpa-undo-tree 0.8.1-3 "
+  },
+  {
+    "apt": "elpa-uuid 0.0.3~git20120910.1519bfe-4 "
+  },
+  {
+    "apt": "elpa-vala-mode 0.1-9 "
+  },
+  {
+    "apt": "elpa-vc-fossil 2023.05.04-2 "
+  },
+  {
+    "apt": "elpa-verbiste 0.1.49-1 "
+  },
+  {
+    "apt": "elpa-vertico 2.1-1 "
+  },
+  {
+    "apt": "elpa-vimish-fold 0.2.3-6 "
+  },
+  {
+    "apt": "elpa-virtualenvwrapper 0.2.0-3 "
+  },
+  {
+    "apt": "elpa-visual-fill-column 2.4-2 "
+  },
+  {
+    "apt": "elpa-visual-regexp 1.1.2-3 "
+  },
+  {
+    "apt": "elpa-volume 1.0+git.20201002.afb75a5-4 "
+  },
+  {
+    "apt": "elpa-vterm 0.0.2+git20250113.056ad74-3~deb13u1 "
+  },
+  {
+    "apt": "elpa-wc-mode 1.4-2 "
+  },
+  {
+    "apt": "elpa-web-mode 17.3.20-1 "
+  },
+  {
+    "apt": "elpa-websocket 1.15-2 "
+  },
+  {
+    "apt": "elpa-weechat 0.5.0-6 "
+  },
+  {
+    "apt": "elpa-wgrep-ack 3.0.0+20.g208b9d0-2 "
+  },
+  {
+    "apt": "elpa-wgrep-ag 3.0.0+20.g208b9d0-2 "
+  },
+  {
+    "apt": "elpa-wgrep-helm 3.0.0+20.g208b9d0-2 "
+  },
+  {
+    "apt": "elpa-wgrep 3.0.0+20.g208b9d0-2 "
+  },
+  {
+    "apt": "elpa-which-key 3.6.0-2 "
+  },
+  {
+    "apt": "elpa-with-editor 3.4.3-1 "
+  },
+  {
+    "apt": "elpa-with-simulated-input 3.0-4 "
+  },
+  {
+    "apt": "elpa-world-time-mode 0.0.6-6 "
+  },
+  {
+    "apt": "elpa-writegood-mode 2.2.0-3 "
+  },
+  {
+    "apt": "elpa-writeroom-mode 3.11-3 "
+  },
+  {
+    "apt": "elpa-ws-butler 1.3-1 "
+  },
+  {
+    "apt": "elpa-xcite 1.60-8 "
+  },
+  {
+    "apt": "elpa-xcscope 1.5-2 "
+  },
+  {
+    "apt": "elpa-xdg-appmenu 0.1-2 "
+  },
+  {
+    "apt": "elpa-xelb 0.20-1 "
+  },
+  {
+    "apt": "elpa-xml-rpc 1.6.17-2 "
+  },
+  {
+    "apt": "elpa-xr 2.1+repack-1 "
+  },
+  {
+    "apt": "elpa-yaml-mode 0.0.16-2 "
+  },
+  {
+    "apt": "elpa-yaml 1.2.0-1 "
+  },
+  {
+    "apt": "elpa-yasnippet-snippets 1.1+dfsg-2 "
+  },
+  {
+    "apt": "elpa-yasnippet 0.14.3-1 "
+  },
+  {
+    "apt": "elpa-zenburn-theme 2.8.0-2 "
+  },
+  {
+    "apt": "elpa-ztree 1.0.6-2 "
+  },
+  {
+    "apt": "elpa-zzz-to-char 1.0.0-2 "
+  },
+  {
+    "apt": "elph 1.0.1-5 "
+  },
+  {
+    "apt": "elpi 2.0.7-1+b1 "
+  },
+  {
+    "apt": "elscreen 1.4.6-11 "
+  },
+  {
+    "apt": "elvish 0.21.0-2+b7 "
+  },
+  {
+    "apt": "emacs-bin-common,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-calfw-howm 1.6+git20180118-2 "
+  },
+  {
+    "apt": "emacs-calfw 1.6+git20180118-2 "
+  },
+  {
+    "apt": "emacs-common,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-editing-major-modes 1.2 "
+  },
+  {
+    "apt": "emacs-el,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-goodies-el 42.5 "
+  },
+  {
+    "apt": "emacs-gtk,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-intl-fonts 1.4.2-2 "
+  },
+  {
+    "apt": "emacs-jabber-omemo-backports 0.15.1-1~bpo13+1 "
+  },
+  {
+    "apt": "emacs-libvterm 0.0.2+git20250113.056ad74-3~deb13u1 "
+  },
+  {
+    "apt": "emacs-lucid,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-mozc-bin 2.29.5160.102+dfsg-1.4 "
+  },
+  {
+    "apt": "emacs-mozc 2.29.5160.102+dfsg-1.4 "
+  },
+  {
+    "apt": "emacs-nox,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-ocaml-merlin 5.4.1-503+ds-1+b1 "
+  },
+  {
+    "apt": "emacs-pgtk,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacs-window-layout 1.4-3 "
+  },
+  {
+    "apt": "emacs,stable-security 1:30.1+1-6+deb13u1 "
+  },
+  {
+    "apt": "emacsen-common,now 3.0.8  [installed,automatic]"
+  },
+  {
+    "apt": "emacspeak-espeak-server 53.0+dfsg-5 "
+  },
+  {
+    "apt": "emacspeak-ss 1.12.1-9 "
+  },
+  {
+    "apt": "emacspeak 53.0+dfsg-5 "
+  },
+  {
+    "apt": "email-reminder 0.8.3-2 "
+  },
+  {
+    "apt": "embassy-domainatrix 0.1.660-5 "
+  },
+  {
+    "apt": "embassy-domalign 0.1.660-5 "
+  },
+  {
+    "apt": "embassy-domsearch 1:0.1.660-4 "
+  },
+  {
+    "apt": "emboss-data 6.6.0+dfsg-15 "
+  },
+  {
+    "apt": "emboss-doc 6.6.0+dfsg-15 "
+  },
+  {
+    "apt": "emboss-explorer 2.2.0-12 "
+  },
+  {
+    "apt": "emboss-lib 6.6.0+dfsg-15 "
+  },
+  {
+    "apt": "emboss-test 6.6.0+dfsg-15 "
+  },
+  {
+    "apt": "emboss 6.6.0+dfsg-15 "
+  },
+  {
+    "apt": "embree-tools 4.3.3+dfsg-1 "
+  },
+  {
+    "apt": "emd 1.0.1-3+b15 "
+  },
+  {
+    "apt": "emelfm2-svg-icons 20100219-9 "
+  },
+  {
+    "apt": "emerald-themes 0.8.18-4 "
+  },
+  {
+    "apt": "emerald 0.8.18-4.2 "
+  },
+  {
+    "apt": "emf2svg 1.1.0+ds-3+b2 "
+  },
+  {
+    "apt": "emmax 0~beta.20100307-5 "
+  },
+  {
+    "apt": "emms 6.00-1 "
+  },
+  {
+    "apt": "empire 1.18-1 "
+  },
+  {
+    "apt": "emptty 0.13.0-1+b6 "
+  },
+  {
+    "apt": "emscripten-doc 3.1.69+dfsg-3 "
+  },
+  {
+    "apt": "emscripten 3.1.69+dfsg-3 "
+  },
+  {
+    "apt": "emu8051 2.0.1-3+b1 "
+  },
+  {
+    "apt": "enamdict 2024.08.08-1 "
+  },
+  {
+    "apt": "enblend 4.2-10+b2 "
+  },
+  {
+    "apt": "enca 1.19-3 "
+  },
+  {
+    "apt": "encfs 1.9.5-3 "
+  },
+  {
+    "apt": "enchant-2,now 2.8.2+dfsg1-3  [insted,automatic]"
+  },
+  {
+    "apt": "endeavour-common 43.0-5 "
+  },
+  {
+    "apt": "endeavour 43.0-5 "
+  },
+  {
+    "apt": "endless-sky-data-backports 0.11.4-1~bpo13+1 "
+  },
+  {
+    "apt": "endless-sky-backports 0.11.4-1~bpo13+1 "
+  },
+  {
+    "apt": "endlessh 1.1-5.1 "
+  },
+  {
+    "apt": "enemylines3 1.25-1+b2 "
+  },
+  {
+    "apt": "enemylines7 0.6-6 "
+  },
+  {
+    "apt": "enfuse 4.2-10+b2 "
+  },
+  {
+    "apt": "engauge-digitizer-doc 12.1+ds.1-1 "
+  },
+  {
+    "apt": "engauge-digitizer 12.1+ds.1-1+b1 "
+  },
+  {
+    "apt": "engrampa-common 1.26.2-5 "
+  },
+  {
+    "apt": "engrampa 1.26.2-5 "
+  },
+  {
+    "apt": "enigma-data 1.30+dfsg-3 "
+  },
+  {
+    "apt": "enigma-doc 1.30+dfsg-3 "
+  },
+  {
+    "apt": "enigma 1.30+dfsg-3 "
+  },
+  {
+    "apt": "enjarify 1:1.0.3-5 "
+  },
+  {
+    "apt": "enlex-data 1.0m-2 "
+  },
+  {
+    "apt": "enlightenment-data 0.27.1-1 "
+  },
+  {
+    "apt": "enlightenment-dev 0.27.1-1 "
+  },
+  {
+    "apt": "enlightenment 0.27.1-1 "
+  },
+  {
+    "apt": "enmime 0.9.3-5+b12 "
+  },
+  {
+    "apt": "enscribe 0.1.0-5 "
+  },
+  {
+    "apt": "enscript 1.6.5.90-3.1+b1 "
+  },
+  {
+    "apt": "ent 1.2debian-3 "
+  },
+  {
+    "apt": "entagged 0.35-6 "
+  },
+  {
+    "apt": "entangle 3.0-4+b1 "
+  },
+  {
+    "apt": "enter-tex 3.48.0-1 "
+  },
+  {
+    "apt": "enterprise-certificate-proxy-signer 0.3.6-1+b2 "
+  },
+  {
+    "apt": "entr 5.7-1 "
+  },
+  {
+    "apt": "entropybroker 2.9-9 "
+  },
+  {
+    "apt": "enum 1.1-2 "
+  },
+  {
+    "apt": "env-assert 0.010-1 "
+  },
+  {
+    "apt": "env2 1.1.0-4 "
+  },
+  {
+    "apt": "environment-modules 5.5.0-1 "
+  },
+  {
+    "apt": "envstore 2.1-7 "
+  },
+  {
+    "apt": "envsubst-backports 1.4.3-2~bpo13+1 "
+  },
+  {
+    "apt": "eoconv 1.5-5 "
+  },
+  {
+    "apt": "eog-dev,stable-security 47.0-1+deb13u1 "
+  },
+  {
+    "apt": "eog-plugin-disable-dark-theme 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-exif-display 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-export-to-folder 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-fit-to-width 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-fullscreen-background 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-map 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-maximize-windows 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-python-console 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-send-by-mail 44.1-3 "
+  },
+  {
+    "apt": "eog-plugin-slideshow-shuffle 44.1-3 "
+  },
+  {
+    "apt": "eog-plugins-common 44.1-3 "
+  },
+  {
+    "apt": "eog-plugins 44.1-3 "
+  },
+  {
+    "apt": "eog,stable-security 47.0-1+deb13u1 "
+  },
+  {
+    "apt": "eoip-dkms-backports 2.4-1~bpo13+1 "
+  },
+  {
+    "apt": "eoip-backports 2.4-1~bpo13+1 "
+  },
+  {
+    "apt": "eom-common 1.26.1-1 "
+  },
+  {
+    "apt": "eom-dev 1.26.1-1+b1 "
+  },
+  {
+    "apt": "eom 1.26.1-1+b1 "
+  },
+  {
+    "apt": "eot-utils 1.1-2 "
+  },
+  {
+    "apt": "eot2ttf-security 0.01-5+deb13u1 "
+  },
+  {
+    "apt": "eperl 2.2.15-1+deb13u1 "
+  },
+  {
+    "apt": "ephoto 1.6.0-1+b1 "
+  },
+  {
+    "apt": "epic4-help 1:2.0+20050315-3.1 "
+  },
+  {
+    "apt": "epic4-script-lice 1:4.2.5i-2.2 "
+  },
+  {
+    "apt": "epic4 1:2.10.10-1.2+b1 "
+  },
+  {
+    "apt": "epics-base 7.0.8.1+dfsg1-7+deb13u1 "
+  },
+  {
+    "apt": "epics-dev 7.0.8.1+dfsg1-7+deb13u1 "
+  },
+  {
+    "apt": "epics-doc 7.0.8.1+dfsg1-7+deb13u1 "
+  },
+  {
+    "apt": "epiphany-browser-data 48.5-0+deb13u1 "
+  },
+  {
+    "apt": "epiphany-browser 48.5-0+deb13u1 "
+  },
+  {
+    "apt": "epiphany-data 0.7.0+0-7 "
+  },
+  {
+    "apt": "epiphany 0.7.0+0-7 "
+  },
+  {
+    "apt": "epix 1.2.22-2 "
+  },
+  {
+    "apt": "epm 4.2-12 "
+  },
+  {
+    "apt": "eprover 3.2.5+ds-1 "
+  },
+  {
+    "apt": "epstool 3.09-4 "
+  },
+  {
+    "apt": "epub-utils 0.2.2-6+b2 "
+  },
+  {
+    "apt": "epubcheck 4.2.6-2 "
+  },
+  {
+    "apt": "eq10q 2.2~repack0-5 "
+  },
+  {
+    "apt": "eql 1.2.ds1-5+b1 "
+  },
+  {
+    "apt": "eqonomize-doc 1.5.9-1 "
+  },
+  {
+    "apt": "eqonomize 1.5.9-1 "
+  },
+  {
+    "apt": "equalx 0.7.1-5 "
+  },
+  {
+    "apt": "equivs 2.3.2 "
+  },
+  {
+    "apt": "erbium 1.0.5-2+b7 "
+  },
+  {
+    "apt": "ereandel 0.26.1-1.1 "
+  },
+  {
+    "apt": "ergo-data 3.8.2-1.1 "
+  },
+  {
+    "apt": "ergo 3.8.2-1.1 "
+  },
+  {
+    "apt": "ergochat-ldap 0.0.1+ds1-1+b1 "
+  },
+  {
+    "apt": "ergochat 2.15.0+ds1-4+b1 "
+  },
+  {
+    "apt": "eric-api-files 24.3+ds1-1 "
+  },
+  {
+    "apt": "eric 24.3+ds1-1 "
+  },
+  {
+    "apt": "erlang-asciideck 0.0+git20170714.48cbfe8b-4+b2 "
+  },
+  {
+    "apt": "erlang-asn1,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-base64url 1.0.1-8+b1 "
+  },
+  {
+    "apt": "erlang-base,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-bbmustache 1.12.2-1 "
+  },
+  {
+    "apt": "erlang-cf 0.3.1-1+b2 "
+  },
+  {
+    "apt": "erlang-cl 1.2.4-2 "
+  },
+  {
+    "apt": "erlang-common-test,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-cowlib 1.3.0-3+b2 "
+  },
+  {
+    "apt": "erlang-crypto,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-debugger,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-dev,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-dialyzer,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-diameter,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-doc,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-edoc,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-eldap,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-erlware-commons-dev 1.6.0+dfsg-1+b2 "
+  },
+  {
+    "apt": "erlang-erlware-commons 1.6.0+dfsg-1+b2 "
+  },
+  {
+    "apt": "erlang-erlydtl-backports 0.15.0-2~bpo13+1 "
+  },
+  {
+    "apt": "erlang-et,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-eunit,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-examples,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-ftp,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-getopt 1.0.2-1+b1 "
+  },
+  {
+    "apt": "erlang-goldrush 0.2.0-9+b1 "
+  },
+  {
+    "apt": "erlang-hex 2.0.6-2 "
+  },
+  {
+    "apt": "erlang-horse 0+git20161117.0.4dc81d4-1+b2 "
+  },
+  {
+    "apt": "erlang-idna 6.1.1-5+b1 "
+  },
+  {
+    "apt": "erlang-inets,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-jiffy 1.1.2-1+b1 "
+  },
+  {
+    "apt": "erlang-jinterface,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-jose 1.11.10-1+b1 "
+  },
+  {
+    "apt": "erlang-lager 3.9.2-3+b1 "
+  },
+  {
+    "apt": "erlang-luerl 1:1.2.3-1+b1 "
+  },
+  {
+    "apt": "erlang-megaco,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-metrics 2.5.0-3 "
+  },
+  {
+    "apt": "erlang-mimerl 1.3.0-2 "
+  },
+  {
+    "apt": "erlang-mnesia,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-mochiweb 3.2.2-2 "
+  },
+  {
+    "apt": "erlang-mode,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-nox,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-observer,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-odbc,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-os-mon,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-p1-acme 1.0.25-1 "
+  },
+  {
+    "apt": "erlang-p1-cache-tab 1.0.31-2 "
+  },
+  {
+    "apt": "erlang-p1-eimp 1.0.23-4 "
+  },
+  {
+    "apt": "erlang-p1-mqtree 1.0.17-2 "
+  },
+  {
+    "apt": "erlang-p1-mysql 1.0.25-1 "
+  },
+  {
+    "apt": "erlang-p1-oauth2 0.6.14-2 "
+  },
+  {
+    "apt": "erlang-p1-pam 1.0.14-3 "
+  },
+  {
+    "apt": "erlang-p1-pgsql 1.1.31-1 "
+  },
+  {
+    "apt": "erlang-p1-pkix 1.0.10-2 "
+  },
+  {
+    "apt": "erlang-p1-sip 1.0.56-1 "
+  },
+  {
+    "apt": "erlang-p1-sqlite3 1.1.15-2 "
+  },
+  {
+    "apt": "erlang-p1-stringprep 1.0.30-2 "
+  },
+  {
+    "apt": "erlang-p1-stun 1.2.15-1 "
+  },
+  {
+    "apt": "erlang-p1-tls 1.1.22-1+deb13u1 "
+  },
+  {
+    "apt": "erlang-p1-utils 1.0.26-2 "
+  },
+  {
+    "apt": "erlang-p1-xml 1.1.55-1 "
+  },
+  {
+    "apt": "erlang-p1-xmpp 1.9.4-1 "
+  },
+  {
+    "apt": "erlang-p1-yaml 1.0.37-2 "
+  },
+  {
+    "apt": "erlang-p1-yconf 1.0.17-1 "
+  },
+  {
+    "apt": "erlang-p1-zlib 1.0.13-2 "
+  },
+  {
+    "apt": "erlang-parsetools,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-poolboy 1.5.2+dfsg-2 "
+  },
+  {
+    "apt": "erlang-proper-dev 1.5.0-1 "
+  },
+  {
+    "apt": "erlang-proper-doc 1.5.0-1 "
+  },
+  {
+    "apt": "erlang-proper 1.5.0-1 "
+  },
+  {
+    "apt": "erlang-public-key,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-redis-client 1.2.0-8 "
+  },
+  {
+    "apt": "erlang-reltool,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-runtime-tools,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-snmp,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-src,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-ssh,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-ssl,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-syntax-tools,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-tftp,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-tools,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-unicode-util-compat 0.7.0-5+b1 "
+  },
+  {
+    "apt": "erlang-uuid 0.5.2-1 "
+  },
+  {
+    "apt": "erlang-wx,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-x11,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-xmerl,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erlang-yapp 2.2.0+dfsg-2 "
+  },
+  {
+    "apt": "erlang-yaws 2.2.0+dfsg-2 "
+  },
+  {
+    "apt": "erlang,stable-security 1:27.3.4.1+dfsg-1+deb13u4 "
+  },
+  {
+    "apt": "erofs-utils 1.8.6-1 "
+  },
+  {
+    "apt": "erofsfuse 1.8.6-1 "
+  },
+  {
+    "apt": "errands 46.2.8-1+deb13u1 "
+  },
+  {
+    "apt": "errbot 6.2.0+ds-5 "
+  },
+  {
+    "apt": "esbuild 0.25.5-1+b1 "
+  },
+  {
+    "apt": "escputil 5.3.4.20220624T01008808d602-4 "
+  },
+  {
+    "apt": "esekeyd 1.2.7-4 "
+  },
+  {
+    "apt": "esh 0.3.2-2 "
+  },
+  {
+    "apt": "eslint,now 6.4.0~dfsg+~6.1.9-12  [installed,automatic]"
+  },
+  {
+    "apt": "esmtp-run 1.2-19 "
+  },
+  {
+    "apt": "esmtp 1.2-19 "
+  },
+  {
+    "apt": "esnacc-doc 1.8.1-5 "
+  },
+  {
+    "apt": "esnacc 1.8.1-5 "
+  },
+  {
+    "apt": "eso-midas-testdata 23.02pl1.0-3 "
+  },
+  {
+    "apt": "eso-midas 23.02pl1.0-3 "
+  },
+  {
+    "apt": "esorex 3.13.7+ds-1 "
+  },
+  {
+    "apt": "espctag 0.4-1.1 "
+  },
+  {
+    "apt": "espeak-data 1.48.15+dfsg-3+b2 "
+  },
+  {
+    "apt": "espeak-ng-data,now 1.52.0+dfsg-5  [insted,automatic]"
+  },
+  {
+    "apt": "espeak-ng-espeak 1.52.0+dfsg-5 "
+  },
+  {
+    "apt": "espeak-ng 1.52.0+dfsg-5 "
+  },
+  {
+    "apt": "espeak 1.48.15+dfsg-3+b2 "
+  },
+  {
+    "apt": "espeakedit 1.48.15-2+b4 "
+  },
+  {
+    "apt": "espeakup 1:0.90-17 "
+  },
+  {
+    "apt": "esptool 4.7.0+dfsg-0.1 "
+  },
+  {
+    "apt": "esstra-backports 0.3.0-1~bpo13+1 "
+  },
+  {
+    "apt": "estscan 3.0.3-6 "
+  },
+  {
+    "apt": "esys-particle 2.3.5+dfsg2-11 "
+  },
+  {
+    "apt": "eta 1.0.1-1 "
+  },
+  {
+    "apt": "etc1tool 34.0.5-12 "
+  },
+  {
+    "apt": "etcd-client 3.5.16-4 "
+  },
+  {
+    "apt": "etcd-discovery 2.0.0+git2019.04.19.git.78fb45d3c9-4+b25 "
+  },
+  {
+    "apt": "etcd-server 3.5.16-4 "
+  },
+  {
+    "apt": "etckeeper 1.18.22-2 "
+  },
+  {
+    "apt": "etherape-data 0.9.20-2 "
+  },
+  {
+    "apt": "etherape 0.9.20-2+b2 "
+  },
+  {
+    "apt": "etherdfs-server 0~20180203-3 "
+  },
+  {
+    "apt": "ethereal-chess 12.00+ds1-1 "
+  },
+  {
+    "apt": "etherpuppet 0.3-5 "
+  },
+  {
+    "apt": "etherwake 1.09-5 "
+  },
+  {
+    "apt": "ethflop 0~20240916-1 "
+  },
+  {
+    "apt": "ethflux 1.0-5+b8 "
+  },
+  {
+    "apt": "ethstats 1.2.1-6 "
+  },
+  {
+    "apt": "ethstatus 0.4.9+nmu1 "
+  },
+  {
+    "apt": "ethtool 1:6.14.2-1 "
+  },
+  {
+    "apt": "etktab 3.2-15 "
+  },
+  {
+    "apt": "etl-dev 1.5.1-1 "
+  },
+  {
+    "apt": "etm 3.2.39-1 "
+  },
+  {
+    "apt": "etsf-io 1.0.4-6 "
+  },
+  {
+    "apt": "ettercap-common 1:0.8.3.1-14 "
+  },
+  {
+    "apt": "ettercap-graphical 1:0.8.3.1-14 "
+  },
+  {
+    "apt": "ettercap-text-only 1:0.8.3.1-14 "
+  },
+  {
+    "apt": "etw-data 3.6+svn162-6 "
+  },
+  {
+    "apt": "etw 3.6+svn162-6+b1 "
+  },
+  {
+    "apt": "eukleides 1.5.4-5+b1 "
+  },
+  {
+    "apt": "euler-doc 1.61.0-12 "
+  },
+  {
+    "apt": "euler 1.61.0-12+b1 "
+  },
+  {
+    "apt": "eureka 2.0.2-1 "
+  },
+  {
+    "apt": "eurephia 1.1.1-3 "
+  },
+  {
+    "apt": "euslisp-dev 9.31+dfsg-3 "
+  },
+  {
+    "apt": "euslisp-doc 9.31+dfsg-3 "
+  },
+  {
+    "apt": "euslisp 9.31+dfsg-3 "
+  },
+  {
+    "apt": "evdi-dkms 1.14.8+dfsg-1 "
+  },
+  {
+    "apt": "evemu-tools 2.7.0-4+b1 "
+  },
+  {
+    "apt": "eventstat 0.06.00-1 "
+  },
+  {
+    "apt": "eviacam 2.1.4+git20221109.a4032ed-0.1 "
+  },
+  {
+    "apt": "evilwm 1.4.3-1 "
+  },
+  {
+    "apt": "evince-common,stable-security 48.1-3+deb13u1  [upgradable from: 48.1-3]"
+  },
+  {
+    "apt": "evince,stable-security 48.1-3+deb13u1  [upgradable from: 48.1-3]"
+  },
+  {
+    "apt": "evolution-common,now 3.56.2-0+deb13u1  [installed,automatic]"
+  },
+  {
+    "apt": "evolution-data-server-common,now 3.56.2-0+deb13u1  [installed,automatic]"
+  },
+  {
+    "apt": "evolution-data-server-dev 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-data-server-doc 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-data-server-tests 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-data-server,now 3.56.2-0+deb13u1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution-dev 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-ews-core,now 3.56.1-1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution-ews,now 3.56.1-1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution-plugin-bogofilter,now 3.56.2-0+deb13u1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution-plugin-pstimport,now 3.56.2-0+deb13u1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution-plugin-spamassassin 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-plugins-experimental 3.56.2-0+deb13u1 "
+  },
+  {
+    "apt": "evolution-plugins,now 3.56.2-0+deb13u1  [insted,automatic]"
+  },
+  {
+    "apt": "evolution,now 3.56.2-0+deb13u1  [insted,automatic]"
+  },
+  {
+    "apt": "evolver-doc 2.70+ds-8 "
+  },
+  {
+    "apt": "evolver-nox 2.70+ds-8+b2 "
+  },
+  {
+    "apt": "evolver-ogl 2.70+ds-8+b2 "
+  },
+  {
+    "apt": "evolver 2.70+ds-8 "
+  },
+  {
+    "apt": "evolvotron 0.8.1-1+b2 "
+  },
+  {
+    "apt": "evremap 0.0~git20240617.cc618e8-4 "
+  },
+  {
+    "apt": "evtest 1:1.35-1 "
+  },
+  {
+    "apt": "eweouz 0.12+b4 "
+  },
+  {
+    "apt": "ewf-tools 20140816-1+b1 "
+  },
+  {
+    "apt": "ewipe 1.2.0-10 "
+  },
+  {
+    "apt": "exabgp 4.2.25-1 "
+  },
+  {
+    "apt": "exactimage 1.2.1-2 "
+  },
+  {
+    "apt": "exadrums 0.7.0-1+b1 "
+  },
+  {
+    "apt": "exaile 4.1.4~beta1+dfsg-1 "
+  },
+  {
+    "apt": "examl 3.0.22-6+b3 "
+  },
+  {
+    "apt": "excellent-bifurcation 0.0.20071015-11 "
+  },
+  {
+    "apt": "execline-doc 2.9.6.1-1 "
+  },
+  {
+    "apt": "execline 2.9.6.1-1 "
+  },
+  {
+    "apt": "execnet-doc 2.1.1-1+deb13u1 "
+  },
+  {
+    "apt": "exempi 2.6.6-2 "
+  },
+  {
+    "apt": "exfalso 4.6.0-6 "
+  },
+  {
+    "apt": "exfat-fuse 1.4.0-3+b1 "
+  },
+  {
+    "apt": "exfatprogs 1.2.9-1+deb13u1  [upgradable from: 1.2.9-1]"
+  },
+  {
+    "apt": "exif 0.6.22-4 "
+  },
+  {
+    "apt": "exiflooter 1.0.0+git20231228.22e4700-2+b6 "
+  },
+  {
+    "apt": "exifprobe 2.0.1+git20201230.eee65ff-2 "
+  },
+  {
+    "apt": "exiftags 1.01-7 "
+  },
+  {
+    "apt": "exiftran 2.14-1 "
+  },
+  {
+    "apt": "exim4-base-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exim4-config-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exim4-daemon-heavy-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exim4-daemon-light-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exim4-daemon-mod-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-dev-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exim4-doc-html 4.98-1 "
+  },
+  {
+    "apt": "exim4-doc-info 4.98-1 "
+  },
+  {
+    "apt": "exim4-mod-cyrus-sasl-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-gsasl-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-ldap-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-mysql-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-pam-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-perl-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-postgresql-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-mod-spf-backports 4.100.1-5~bpo13+1 "
+  },
+  {
+    "apt": "exim4-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "eximon4-security 4.98.2-1+deb13u6 "
+  },
+  {
+    "apt": "exip 0.1.0-2+b15 "
+  },
+  {
+    "apt": "exiv2 0.28.5+dfsg-1 "
+  },
+  {
+    "apt": "exmh 1:2.9.0-8 "
+  },
+  {
+    "apt": "exo-utils 4.20.0-1 "
+  },
+  {
+    "apt": "exonerate 2.4.0-5+b1 "
+  },
+  {
+    "apt": "expand-region-el 1.0.0-2 "
+  },
+  {
+    "apt": "expat,stable-security 2.9.0-1~deb13u1 "
+  },
+  {
+    "apt": "expect 5.45.4-4 "
+  },
+  {
+    "apt": "expeyes-clib 5.3.3+repack-2 "
+  },
+  {
+    "apt": "expeyes-doc-common 4.3-3 "
+  },
+  {
+    "apt": "expeyes-doc-en 4.3-3 "
+  },
+  {
+    "apt": "expeyes-doc-fr 4.3-3 "
+  },
+  {
+    "apt": "expeyes-web 5.3.3+repack-2 "
+  },
+  {
+    "apt": "expeyes 5.3.3+repack-2 "
+  },
+  {
+    "apt": "explain 1.4.D001-16 "
+  },
+  {
+    "apt": "explosive-c4 1.3-2 "
+  },
+  {
+    "apt": "ext3grep 0.10.2-6 "
+  },
+  {
+    "apt": "ext4magic 0.3.2-15 "
+  },
+  {
+    "apt": "extlinux 3:6.04~git20190206.bf6db5b4+dfsg1-3.1 "
+  },
+  {
+    "apt": "extra-cmake-modules-doc 6.13.0-1 "
+  },
+  {
+    "apt": "extra-cmake-modules 6.13.0-1 "
+  },
+  {
+    "apt": "extra-xdg-menus 1.0-7 "
+  },
+  {
+    "apt": "extrace 0.7-2 "
+  },
+  {
+    "apt": "extract 1:1.13-8+b1 "
+  },
+  {
+    "apt": "extractpdfmark 1.1.1-1+b3 "
+  },
+  {
+    "apt": "extremetuxracer-data 0.8.4-1 "
+  },
+  {
+    "apt": "extremetuxracer 0.8.4-1 "
+  },
+  {
+    "apt": "extrepo-offline-data 1.0.6~deb13u1 "
+  },
+  {
+    "apt": "extrepo 0.14 "
+  },
+  {
+    "apt": "extsmail 2.5-3 "
+  },
+  {
+    "apt": "extundelete 0.2.4-3+b2 "
+  },
+  {
+    "apt": "exuberant-ctags 1:5.9~svn20110310-19 "
+  },
+  {
+    "apt": "exwm 0.3 "
+  },
+  {
+    "apt": "eyed3 0.9.7-2 "
+  },
+  {
+    "apt": "eyes17-manuals-en 5.3.1+repack-1 "
+  },
+  {
+    "apt": "eyes17-manuals-es 5.3.1+repack-1 "
+  },
+  {
+    "apt": "eyes17-manuals-fr 5.3.1+repack-1 "
+  },
+  {
+    "apt": "eyes17-manuals-ml 5.3.1+repack-1 "
+  },
+  {
+    "apt": "eyes17 5.3.3+repack-2 "
+  },
+  {
+    "apt": "eza 0.21.0-1+b1 "
+  },
+  {
+    "apt": "ezquake 3.6.6-1 "
+  },
+  {
+    "apt": "ezstream 1.0.2-3 "
+  },
+  {
+    "apt": "eztrace 2.1.1-6 "
+  },
+  {
+    "apt": "ezurio-qcacld-2.0-dkms 0.0~git20240408.aa96a9f+dfsg-5 "
+  }
+]

@@ -1,0 +1,5246 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "f2c 20240504-1 "
+  },
+  {
+    "apt": "f2fs-tools 1.16.0-1.1+b1 "
+  },
+  {
+    "apt": "f2j 0.8.1+dfsg-5 "
+  },
+  {
+    "apt": "f3 9.0-1 "
+  },
+  {
+    "apt": "f3d 3.1.0+dfsg-1 "
+  },
+  {
+    "apt": "faad 2.11.2-1 "
+  },
+  {
+    "apt": "faba-icon-theme 4.3-1 "
+  },
+  {
+    "apt": "fabio-viewer 2024.9.0-7 "
+  },
+  {
+    "apt": "fabric 2.6.0-4 "
+  },
+  {
+    "apt": "facedetect 0.1-4 "
+  },
+  {
+    "apt": "fact++ 1.6.5~dfsg-3 "
+  },
+  {
+    "apt": "facter 4.10.0-1 "
+  },
+  {
+    "apt": "facterdb 1.12.1-1 "
+  },
+  {
+    "apt": "fadecut 0.2.1-1.1 "
+  },
+  {
+    "apt": "fades 9.0.2-2 "
+  },
+  {
+    "apt": "faenza-icon-theme 1.3.1-4 "
+  },
+  {
+    "apt": "fai-client 6.4.3 "
+  },
+  {
+    "apt": "fai-doc 6.4.3 "
+  },
+  {
+    "apt": "fai-nfsroot 6.4.3 "
+  },
+  {
+    "apt": "fai-quickstart 6.4.3 "
+  },
+  {
+    "apt": "fai-server 6.4.3 "
+  },
+  {
+    "apt": "fai-setup-storage 6.4.3 "
+  },
+  {
+    "apt": "faifa 0.2~svn82-3.1+b2 "
+  },
+  {
+    "apt": "fail2ban 1.1.0-8 "
+  },
+  {
+    "apt": "fair 0.5.3-4 "
+  },
+  {
+    "apt": "fairy-stockfish 11.1-1+b1 "
+  },
+  {
+    "apt": "fairymax 5.0b-2 "
+  },
+  {
+    "apt": "fake-hwclock 0.14 "
+  },
+  {
+    "apt": "fake 1.1.11-3.1 "
+  },
+  {
+    "apt": "fakechroot 2.20.1+ds-18 "
+  },
+  {
+    "apt": "fakemachine 0.0.11-1+b2 "
+  },
+  {
+    "apt": "faker-doc 33.3.1-1 "
+  },
+  {
+    "apt": "faker 33.3.1-1 "
+  },
+  {
+    "apt": "fakeroot,now 1.37.1.1-1  [insted,automatic]"
+  },
+  {
+    "apt": "faketime 0.9.10+2024-06-05+gba9ed5b2-0.6 "
+  },
+  {
+    "apt": "falcosecurity-scap-dkms 0.20.0-3 "
+  },
+  {
+    "apt": "falkon 25.04.1-1 "
+  },
+  {
+    "apt": "falselogin 0.3-4.3 "
+  },
+  {
+    "apt": "famfamfam-flag-gif 0.1-3.2 "
+  },
+  {
+    "apt": "famfamfam-flag-png 0.1-3.2 "
+  },
+  {
+    "apt": "famfamfam-silk 1.3-1.2 "
+  },
+  {
+    "apt": "fancontrol 1:3.6.2-2 "
+  },
+  {
+    "apt": "fangfrisch 1.9.0-3+deb13u1 "
+  },
+  {
+    "apt": "fapg 0.44-1 "
+  },
+  {
+    "apt": "fapolicyd 1.3.4-1 "
+  },
+  {
+    "apt": "far2l-data 2.6.5~beta+ds-3 "
+  },
+  {
+    "apt": "far2l-wx 2.6.5~beta+ds-3 "
+  },
+  {
+    "apt": "far2l 2.6.5~beta+ds-3 "
+  },
+  {
+    "apt": "farbfeld 4-3+b1 "
+  },
+  {
+    "apt": "farpd 0.2-12 "
+  },
+  {
+    "apt": "fasd 1.0.1-3 "
+  },
+  {
+    "apt": "fasm 1.73.32-1+b1 "
+  },
+  {
+    "apt": "fast5 0.6.5-9 "
+  },
+  {
+    "apt": "fasta3-doc 36.3.8i.14-Nov-2020-3 "
+  },
+  {
+    "apt": "fasta3 36.3.8i.14-Nov-2020-3 "
+  },
+  {
+    "apt": "fastahack 1.0.0+dfsg-11+b2 "
+  },
+  {
+    "apt": "fastani 1.33-3+b1 "
+  },
+  {
+    "apt": "fastaq 3.17.0-9 "
+  },
+  {
+    "apt": "fastboot 1:34.0.5-12 "
+  },
+  {
+    "apt": "fastd-doc 23-2 "
+  },
+  {
+    "apt": "fastd 23-2 "
+  },
+  {
+    "apt": "fastdds-tools 3.1.2+ds-1+b1 "
+  },
+  {
+    "apt": "fastddsgen 4.0.4+dfsg-1 "
+  },
+  {
+    "apt": "fastdnaml 1.2.2-18 "
+  },
+  {
+    "apt": "fastfetch 2.40.4+dfsg-1 "
+  },
+  {
+    "apt": "fastforward 1:0.51-10 "
+  },
+  {
+    "apt": "fastjar 2:0.98-7 "
+  },
+  {
+    "apt": "fastjet-doc 3.4.0+dfsg-1 "
+  },
+  {
+    "apt": "fastjet-examples 3.4.0+dfsg-1 "
+  },
+  {
+    "apt": "fastlink-doc 4.1P-fix100+dfsg-5 "
+  },
+  {
+    "apt": "fastlink 4.1P-fix100+dfsg-5 "
+  },
+  {
+    "apt": "fastml 3.11-4 "
+  },
+  {
+    "apt": "fastnetmon,stable-security 1.2.9-0+deb13u1 "
+  },
+  {
+    "apt": "fastp 0.24.0+dfsg-1 "
+  },
+  {
+    "apt": "fastq-pair 1.0-3 "
+  },
+  {
+    "apt": "fastqc 0.12.1+dfsg-4 "
+  },
+  {
+    "apt": "fastqtl-doc 2.184+v7+dfsg-4 "
+  },
+  {
+    "apt": "fastqtl 2.184+v7+dfsg-4+b3 "
+  },
+  {
+    "apt": "fasttext 0.9.2+ds-8+b1 "
+  },
+  {
+    "apt": "fasttrack-archive-keyring 2025.02.16 "
+  },
+  {
+    "apt": "fasttree 2.1.11-2 "
+  },
+  {
+    "apt": "fatattr 1.0.1-15+b1 "
+  },
+  {
+    "apt": "fatcat 1.1.1-3 "
+  },
+  {
+    "apt": "fathom 1.0+git.20190811.97fb5c-1+b2 "
+  },
+  {
+    "apt": "fatrace 0.18.0-1 "
+  },
+  {
+    "apt": "fatresize 1.1.0-3 "
+  },
+  {
+    "apt": "fatsort 1.6.5.640-1 "
+  },
+  {
+    "apt": "faucc 20180503-1.1 "
+  },
+  {
+    "apt": "fauhdlc 20180504-3.1+b1 "
+  },
+  {
+    "apt": "faultstat 0.01.11-1 "
+  },
+  {
+    "apt": "faust-common 2.79.3+ds-2 "
+  },
+  {
+    "apt": "faust 2.79.3+ds-2 "
+  },
+  {
+    "apt": "faustworks 0.5~repack0-6+b2 "
+  },
+  {
+    "apt": "fbautostart 2.718281828-2 "
+  },
+  {
+    "apt": "fbcat 0.5.1-1 "
+  },
+  {
+    "apt": "fbi 2.14-1 "
+  },
+  {
+    "apt": "fbless 0.2.3-6 "
+  },
+  {
+    "apt": "fbpager 0.1.5~git20090221.1.8e0927e6-3+b1 "
+  },
+  {
+    "apt": "fbreader 0.99.4+dfsg-6 "
+  },
+  {
+    "apt": "fbset 2.1-34 "
+  },
+  {
+    "apt": "fbterm-ucimf 0.2.9-7 "
+  },
+  {
+    "apt": "fbterm 1.7-5 "
+  },
+  {
+    "apt": "fbtv 3.107-4 "
+  },
+  {
+    "apt": "fbx- 3 all"
+  },
+  {
+    "apt": "fbx-tasks 3 "
+  },
+  {
+    "apt": "fcc 2.16-1 "
+  },
+  {
+    "apt": "fccexam 1.0.7-1.1 "
+  },
+  {
+    "apt": "fceux 2.6.5+dfsg1-2+b2 "
+  },
+  {
+    "apt": "fcgiwrap 1.1.0-16 "
+  },
+  {
+    "apt": "fcheck 2.7.59-27 "
+  },
+  {
+    "apt": "fcitx-anthy 0.2.4-1+b3 "
+  },
+  {
+    "apt": "fcitx-bin 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-chewing 0.2.3-2+b2 "
+  },
+  {
+    "apt": "fcitx-config-common 0.4.10-3 "
+  },
+  {
+    "apt": "fcitx-config-gtk 0.4.10-3+b1 "
+  },
+  {
+    "apt": "fcitx-data 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-dbus-status 2016062301-4 "
+  },
+  {
+    "apt": "fcitx-frontend- 1:4.2.9.9-2 all"
+  },
+  {
+    "apt": "fcitx-frontend-fbterm 0.2.0-5+b1 "
+  },
+  {
+    "apt": "fcitx-frontend-gtk2 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-frontend-gtk3 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-frontend-qt5 1.2.7-3+b3 "
+  },
+  {
+    "apt": "fcitx-frontend-qt6 1.2.7-3+b3 "
+  },
+  {
+    "apt": "fcitx-googlepinyin 0.1.6-5+b2 "
+  },
+  {
+    "apt": "fcitx-hangul 0.3.1-4+b1 "
+  },
+  {
+    "apt": "fcitx-imlist 0.5.1-9+b1 "
+  },
+  {
+    "apt": "fcitx-kkc-dev 0.1.4-3 "
+  },
+  {
+    "apt": "fcitx-kkc 0.1.4-3+b7 "
+  },
+  {
+    "apt": "fcitx-libpinyin 0.5.4-6 "
+  },
+  {
+    "apt": "fcitx-libs-dev 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-libs 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-m17n 0.2.4-3+b2 "
+  },
+  {
+    "apt": "fcitx-module-autoeng-ng 0.1.1~git20150311-2 "
+  },
+  {
+    "apt": "fcitx-module-cloudpinyin 0.3.7-1+b3 "
+  },
+  {
+    "apt": "fcitx-module-dbus 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-module-fullwidthchar-enhance 0.0~git20150311-3+b2 "
+  },
+  {
+    "apt": "fcitx-module-kimpanel 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-module-lua 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-module-punc-ng 0.1.1~git20161101-2+b2 "
+  },
+  {
+    "apt": "fcitx-module-quickphrase-editor5 1.2.7-3+b3 "
+  },
+  {
+    "apt": "fcitx-module-x11 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-modules 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-mozc-data 2.29.5160.102+dfsg-1.4 "
+  },
+  {
+    "apt": "fcitx-mozc 2.29.5160.102+dfsg-1.4 "
+  },
+  {
+    "apt": "fcitx-pinyin 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-qw 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-rime 0.3.2+git20230425-7 "
+  },
+  {
+    "apt": "fcitx-sayura 0.1.2-2+b2 "
+  },
+  {
+    "apt": "fcitx-skk 0.1.4-3+b3 "
+  },
+  {
+    "apt": "fcitx-sunpinyin 0.4.2-3+b2 "
+  },
+  {
+    "apt": "fcitx-table- 1:4.2.9.9-2 all"
+  },
+  {
+    "apt": "fcitx-table-amharic 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-arabic 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-array30-big 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-array30 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-bingchan 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-boshiamy 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cangjie-big 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cangjie3 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cangjie5 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cangjie 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-cantonese 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cantonhk 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-cns11643 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-compose 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-dianbaoma 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-easy-big 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-emoji 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-erbi 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-ipa-x-sampa 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-jyutping 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-latex 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-malayalam-phonetic 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-quick-classic 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-quick3 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-quick5 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-rustrad 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-scj6 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-stroke5 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-t9 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-tamil-remington 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-thai 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-translit-ua 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-translit 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-viqr 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-wanfeng 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-wbpy 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-wu 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-wubi-large 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-wubi 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table-yawerty 0.2.4-3 "
+  },
+  {
+    "apt": "fcitx-table-zhengma-large 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-zhengma 0.3.8-3 "
+  },
+  {
+    "apt": "fcitx-table-ziranma 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcitx-table 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-tools 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-ui-classic 1:4.2.9.9-2+b1 "
+  },
+  {
+    "apt": "fcitx-ui-light 0.1.3-5+b2 "
+  },
+  {
+    "apt": "fcitx-ui-qimpanel 2.1.3-2+b3 "
+  },
+  {
+    "apt": "fcitx-unikey 0.2.7+git20220410-1+b2 "
+  },
+  {
+    "apt": "fcitx5-anthy 5.1.6-1 "
+  },
+  {
+    "apt": "fcitx5-bamboo 1.0.7-1 "
+  },
+  {
+    "apt": "fcitx5-chewing 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-chinese-addons-bin 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-chinese-addons-data 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-chinese-addons 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-config-qt 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-data 5.1.12-2 "
+  },
+  {
+    "apt": "fcitx5-frontend- 5.1.12-2 all"
+  },
+  {
+    "apt": "fcitx5-frontend-fbterm 0.0~git20220315.620980b-2+b1 "
+  },
+  {
+    "apt": "fcitx5-frontend-gtk2 5.1.3-3 "
+  },
+  {
+    "apt": "fcitx5-frontend-gtk3 5.1.3-3 "
+  },
+  {
+    "apt": "fcitx5-frontend-gtk4 5.1.3-3 "
+  },
+  {
+    "apt": "fcitx5-frontend-qt5 5.1.9-1+b1 "
+  },
+  {
+    "apt": "fcitx5-frontend-qt6 5.1.9-1+b1 "
+  },
+  {
+    "apt": "fcitx5-frontend-tmux 0.0~git20220221.35daf5d-2 "
+  },
+  {
+    "apt": "fcitx5-hangul 5.1.6-1 "
+  },
+  {
+    "apt": "fcitx5-jyutping 1.0.13-1 "
+  },
+  {
+    "apt": "fcitx5-keyman 1.1.3-1 "
+  },
+  {
+    "apt": "fcitx5-kkc 5.1.6-1 "
+  },
+  {
+    "apt": "fcitx5-libthai 5.1.5-1 "
+  },
+  {
+    "apt": "fcitx5-m17n 5.1.3-1 "
+  },
+  {
+    "apt": "fcitx5-material-color 0.2.1-1 "
+  },
+  {
+    "apt": "fcitx5-module-chttrans 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-cloudpinyin-dev 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-cloudpinyin 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-fullwidth 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-lua-common 5.0.14-1 "
+  },
+  {
+    "apt": "fcitx5-module-lua-dev 5.0.14-1 "
+  },
+  {
+    "apt": "fcitx5-module-lua 5.0.14-1 "
+  },
+  {
+    "apt": "fcitx5-module-pinyinhelper-dev 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-pinyinhelper 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-punctuation-dev 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-module-punctuation 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-modules-dev 5.1.12-2 "
+  },
+  {
+    "apt": "fcitx5-modules 5.1.12-2 "
+  },
+  {
+    "apt": "fcitx5-mozc 2.29.5160.102+dfsg-1.4 "
+  },
+  {
+    "apt": "fcitx5-pinyin-gui 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-pinyin 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-quwei 0.0~git20250110.e03259a-1 "
+  },
+  {
+    "apt": "fcitx5-rime 5.1.10-2 "
+  },
+  {
+    "apt": "fcitx5-sayura 5.1.3-1 "
+  },
+  {
+    "apt": "fcitx5-skin-nord 0.0~git20210727.bdaa8fb-2 "
+  },
+  {
+    "apt": "fcitx5-skk 5.1.6-1 "
+  },
+  {
+    "apt": "fcitx5-solarized 0.1-2 "
+  },
+  {
+    "apt": "fcitx5-table-amharic 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-arabic 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-array30-large 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-array30 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-boshiamy 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cangjie-large 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cangjie3 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cangjie5 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cantonese 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cantonhk 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-cns11643 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-compose 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-easy-large 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-emoji 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-extra 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-ipa-x-sampa 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-jyutping 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-latex 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-malayalam-phonetic 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-other 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-quick-classic 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-quick3 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-quick5 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-rustrad 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-scj6 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-stroke5 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-t9 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-tamil-remington 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-thai 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-translit-ua 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-translit 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-viqr 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-wu 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-wubi-large 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-wubi98-pinyin 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-wubi98-single 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-wubi98 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-yawerty 5.1.4-1 "
+  },
+  {
+    "apt": "fcitx5-table-zhengma-large 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-zhengma-pinyin 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table-zhengma 5.1.7-1 "
+  },
+  {
+    "apt": "fcitx5-table 5.1.8-1 "
+  },
+  {
+    "apt": "fcitx5-unikey 5.1.6-1 "
+  },
+  {
+    "apt": "fcitx5-varnam 0.0.2-1+b1 "
+  },
+  {
+    "apt": "fcitx5-zhuyin 5.1.3-1 "
+  },
+  {
+    "apt": "fcitx5 5.1.12-2 "
+  },
+  {
+    "apt": "fcitx 1:4.2.9.9-2 "
+  },
+  {
+    "apt": "fcm 2021.05.01-2 "
+  },
+  {
+    "apt": "fcml 1.3.0-1.1+b1 "
+  },
+  {
+    "apt": "fcode-utils 1.0.3-2 "
+  },
+  {
+    "apt": "fcoe-utils 1.0.34-6 "
+  },
+  {
+    "apt": "fcrackzip 1.0-12 "
+  },
+  {
+    "apt": "fd-find 10.2.0-1+b5 "
+  },
+  {
+    "apt": "fdb5 5.15.12-1 "
+  },
+  {
+    "apt": "fdclone 3.01j-1.1 "
+  },
+  {
+    "apt": "fdisk,stable-security 2.41.5-0+deb13u1  [upgradable from: 2.41-5]"
+  },
+  {
+    "apt": "fdm-materials 5.0.0-2 "
+  },
+  {
+    "apt": "fdpowermon-icons 1.20 "
+  },
+  {
+    "apt": "fdpowermon 1.20 "
+  },
+  {
+    "apt": "fdroidcl 0.7.0-1+b11 "
+  },
+  {
+    "apt": "fdroidserver 2.4.2-1 "
+  },
+  {
+    "apt": "fdupes 1:2.3.2-1 "
+  },
+  {
+    "apt": "fdutils 5.6-4+b1 "
+  },
+  {
+    "apt": "feather-wet-backports 2.8.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "feathernotes-l10n 1.3.1-1 "
+  },
+  {
+    "apt": "feathernotes 1.3.1-1 "
+  },
+  {
+    "apt": "featherpad-l10n 1.6.1-1 "
+  },
+  {
+    "apt": "featherpad 1.6.1-1 "
+  },
+  {
+    "apt": "feature-check 2.2.0-2 "
+  },
+  {
+    "apt": "feed2exec-doc 0.22.0 "
+  },
+  {
+    "apt": "feed2exec 0.22.0 "
+  },
+  {
+    "apt": "feed2imap 1.3.4-1 "
+  },
+  {
+    "apt": "feed2toot 0.17-1+deb13u1 "
+  },
+  {
+    "apt": "feedbackd-common 0.8.2-1 "
+  },
+  {
+    "apt": "feedbackd-device-themes 0.8.3-2 "
+  },
+  {
+    "apt": "feedbackd 0.8.2-1 "
+  },
+  {
+    "apt": "feedgnuplot 1.62-1 "
+  },
+  {
+    "apt": "feenox-backports 1.2-1~bpo13+1 "
+  },
+  {
+    "apt": "feersum 1.505-1 "
+  },
+  {
+    "apt": "feff85exafs 0.2+dfsg-3 "
+  },
+  {
+    "apt": "feh 3.10.3-1 "
+  },
+  {
+    "apt": "felix-latin-data 2.0-14 "
+  },
+  {
+    "apt": "felix-latin 2.0-14+b1 "
+  },
+  {
+    "apt": "felix-main 5.0.0-7 "
+  },
+  {
+    "apt": "fence-agents-ack-manual 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-aliyun 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents- 4.16.0-3 all"
+  },
+  {
+    "apt": "fence-agents-alom 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-amt 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-apc-snmp 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-apc 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-aws 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-azure-arm 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-bladecenter 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-brocade 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-cdu 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-cisco-mds 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-cisco-ucs 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-common 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-compute 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-crosslink 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-cyberpower-ssh 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-docker 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-drac5 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-drac 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-dummy 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-eaton-snmp 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-eaton-ssh 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ecloud 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-emerson 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-eps 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-gce 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-hds-cb 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-heuristics-ping 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-hpblade 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ibm-powervs 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ibm-vpc 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ibmblade 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ibmz 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ifmib 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ilo-moonshot 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ilo-mp 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ilo-ssh 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ilo2 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-intelmodular 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ipdu 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ipmilan 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ironic 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-kdump 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-kubevirt 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ldom 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-lindy-pdu 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-lpar 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-mpath 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-netio 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-nutanix-ahv 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-openstack 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ovh 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-ovm 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-powerman 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-pve 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-raritan-px3 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-raritan 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-rcd-serial 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-redfish 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-rhevm 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-rsa 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-rsb 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-sanbox2 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-sbd 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-scsi 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-skalar 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-vbox 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-virsh 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-vmware-rest 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-vmware-soap 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-vmware-vcloud 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-vmware 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-wti 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-xenapi 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents-zvm 4.16.0-3 "
+  },
+  {
+    "apt": "fence-agents 4.16.0-3 "
+  },
+  {
+    "apt": "fence-virt 4.16.0-3 "
+  },
+  {
+    "apt": "fence-virtd 4.16.0-3 "
+  },
+  {
+    "apt": "fenics 2:0.9.0.3 "
+  },
+  {
+    "apt": "fenicsx-performance-tests-source 0.9.0-2 "
+  },
+  {
+    "apt": "fenicsx-performance-tests 0.9.0-2+b2 "
+  },
+  {
+    "apt": "fenicsx 2:0.9.0.3 "
+  },
+  {
+    "apt": "fennel 1.5.3+dfsg-2 "
+  },
+  {
+    "apt": "fenrir 2025.0.2.26-1 "
+  },
+  {
+    "apt": "ferm 2.5.1-4 "
+  },
+  {
+    "apt": "fernet-go 0.0~git20180830.9eac43b-2+b19 "
+  },
+  {
+    "apt": "ferret-datasets 7.6.0-8 "
+  },
+  {
+    "apt": "ferret-vis 7.6.0-8+b1 "
+  },
+  {
+    "apt": "ferret 0.7-4 "
+  },
+  {
+    "apt": "festival-ca 3.0.6-2 "
+  },
+  {
+    "apt": "festival-czech 0.3-6 "
+  },
+  {
+    "apt": "festival-dev 1:2.5.0-11 "
+  },
+  {
+    "apt": "festival-doc 1:2.5.0-11 "
+  },
+  {
+    "apt": "festival-freebsoft-utils 0.10-10 "
+  },
+  {
+    "apt": "festival-hi 0.1-11 "
+  },
+  {
+    "apt": "festival-mr 0.1-11 "
+  },
+  {
+    "apt": "festival-te 0.3.3-6 "
+  },
+  {
+    "apt": "festival 1:2.5.0-11 "
+  },
+  {
+    "apt": "festlex-cmu 2.4-2 "
+  },
+  {
+    "apt": "festlex-ifd 2.0+debian0-6 "
+  },
+  {
+    "apt": "festlex-poslex 2.4-1.1 "
+  },
+  {
+    "apt": "festvox-ca-ona-hts 1.3-3 "
+  },
+  {
+    "apt": "festvox-czech-dita 1.0.0-5 "
+  },
+  {
+    "apt": "festvox-czech-krb 1.0.0-5 "
+  },
+  {
+    "apt": "festvox-czech-machac 1.0.0-5 "
+  },
+  {
+    "apt": "festvox-czech-ph 0.1-6 "
+  },
+  {
+    "apt": "festvox-hi-nsk 0.1-11 "
+  },
+  {
+    "apt": "festvox-italp16k 2.0+debian0-6 "
+  },
+  {
+    "apt": "festvox-itapc16k 2.0+debian0-6 "
+  },
+  {
+    "apt": "festvox-kpc16k 2.4-1 all"
+  },
+  {
+    "apt": "festvox-kpc8k 1.4.0-5.1 all"
+  },
+  {
+    "apt": "festvox-kdlpc16k 1.4.0-6.1 "
+  },
+  {
+    "apt": "festvox-kdlpc8k 1.4.0-6.1 "
+  },
+  {
+    "apt": "festvox-mr-nsk 0.1-11 "
+  },
+  {
+    "apt": "festvox-ru 0.5+dfsg-6 "
+  },
+  {
+    "apt": "festvox-suopuhe-common 1.0g-20051204-5 "
+  },
+  {
+    "apt": "festvox-suopuhe-lj 1.0g-20051204-5 "
+  },
+  {
+    "apt": "festvox-suopuhe-mv 20041119-3 "
+  },
+  {
+    "apt": "festvox-te-nsk 0.3.3-6 "
+  },
+  {
+    "apt": "festvox-us-slt-hts 0.2010.10.25-4 "
+  },
+  {
+    "apt": "fet-data 7.0.8-3 "
+  },
+  {
+    "apt": "fet 7.0.8-3 "
+  },
+  {
+    "apt": "fetch-crl 3.0.23-1 "
+  },
+  {
+    "apt": "fetchmail 6.4.39-1 "
+  },
+  {
+    "apt": "fever 1.3.7-2+b4 "
+  },
+  {
+    "apt": "feynmf 1.08-14 "
+  },
+  {
+    "apt": "ffado-dbus-server 2.4.9-2 "
+  },
+  {
+    "apt": "ffado-mixer-qt4 2.4.9-2 "
+  },
+  {
+    "apt": "ffado-tools 2.4.9-2 "
+  },
+  {
+    "apt": "ffcvt 1.7.6-2+b7 "
+  },
+  {
+    "apt": "ffe 0.3.9-2 "
+  },
+  {
+    "apt": "ffindex 0.9.9.9-7+b1 "
+  },
+  {
+    "apt": "ffjson 0.0~git20181028.e517b90-1.1 "
+  },
+  {
+    "apt": "fflas-ffpack-common 2.5.0-3 "
+  },
+  {
+    "apt": "fflas-ffpack-dev-doc 2.5.0-3 "
+  },
+  {
+    "apt": "fflas-ffpack-user-doc 2.5.0-3 "
+  },
+  {
+    "apt": "fflas-ffpack 2.5.0-3 "
+  },
+  {
+    "apt": "ffmpeg-doc,stable-security 7:7.1.5-0+deb13u1 "
+  },
+  {
+    "apt": "ffmpeg,stable-security 7:7.1.5-0+deb13u1 "
+  },
+  {
+    "apt": "ffmpegfs 2.17-1+deb13u1 "
+  },
+  {
+    "apt": "ffmpegthumbnailer 2.2.3-2 "
+  },
+  {
+    "apt": "ffmpegthumbs 4:25.04.0-2 "
+  },
+  {
+    "apt": "ffmsindex 5.0-1+b1 "
+  },
+  {
+    "apt": "ffproxy 1.6-13 "
+  },
+  {
+    "apt": "fftw-dev 2.1.5-7+b1 "
+  },
+  {
+    "apt": "fftw-docs 2.1.5-7 "
+  },
+  {
+    "apt": "fftw2 2.1.5-7+b1 "
+  },
+  {
+    "apt": "ffuf 2.1.0-1+b9 "
+  },
+  {
+    "apt": "fgery 1.9.1+ds-2 all"
+  },
+  {
+    "apt": "fgetty 0.7-11 "
+  },
+  {
+    "apt": "fh2odg 0.9.6-3 "
+  },
+  {
+    "apt": "fhist 1.21.D001-2 "
+  },
+  {
+    "apt": "fiat-utils 1.4.1-1+b1 "
+  },
+  {
+    "apt": "fiche 0.9.1-1+b1 "
+  },
+  {
+    "apt": "fido2-tools 1.15.0-1+b1 "
+  },
+  {
+    "apt": "field3d-doc 1.7.3-5 "
+  },
+  {
+    "apt": "field3d-tools 1.7.3-5 "
+  },
+  {
+    "apt": "fierce 1.6.0-1 "
+  },
+  {
+    "apt": "fig2dev 1:3.2.9a-4 "
+  },
+  {
+    "apt": "fig2ps 1.5-7 "
+  },
+  {
+    "apt": "fig2sxd 0.23-1 "
+  },
+  {
+    "apt": "figlet 2.2.5-3+b2 "
+  },
+  {
+    "apt": "figtoipe 1:7.2.29.1-1+b2 "
+  },
+  {
+    "apt": "figtree 1.4.4-6 "
+  },
+  {
+    "apt": "fil-plugins 0.3.0-7 "
+  },
+  {
+    "apt": "file-kanji 1.1-22 "
+  },
+  {
+    "apt": "file-roller,now 44.5-1  [insted,automatic]"
+  },
+  {
+    "apt": "file,now 1:5.46-5  [insted,automatic]"
+  },
+  {
+    "apt": "filecheck 0.0.24+dfsg-2 "
+  },
+  {
+    "apt": "filelight 4:25.04.2-1 "
+  },
+  {
+    "apt": "files-to-prompt 0.6-1 "
+  },
+  {
+    "apt": "filespooler 1.2.3-1+b8 "
+  },
+  {
+    "apt": "filetea 0.1.18-3 "
+  },
+  {
+    "apt": "filetraq 0.4 "
+  },
+  {
+    "apt": "filezilla-common 3.68.1-1 "
+  },
+  {
+    "apt": "filezilla 3.68.1-1 "
+  },
+  {
+    "apt": "filius 2.8.0+ds-2 "
+  },
+  {
+    "apt": "filler 1.02-6.5 "
+  },
+  {
+    "apt": "fillets-ng-data-cs 1.0.1-2 "
+  },
+  {
+    "apt": "fillets-ng-data-nl 1.0.1-2 "
+  },
+  {
+    "apt": "fillets-ng-data 1.0.1-2 "
+  },
+  {
+    "apt": "fillets-ng 1.0.1-5 "
+  },
+  {
+    "apt": "filter 2.6.3+ds1-5 "
+  },
+  {
+    "apt": "filtergen 0.12.8-3 "
+  },
+  {
+    "apt": "filtermail 1.06.00-1 "
+  },
+  {
+    "apt": "filters 2.55-3+b1 "
+  },
+  {
+    "apt": "filtlong-data 0.2.1-4 "
+  },
+  {
+    "apt": "filtlong 0.2.1-4 "
+  },
+  {
+    "apt": "fim 0.7.1-3 "
+  },
+  {
+    "apt": "finalcif 137+dfsg-4 "
+  },
+  {
+    "apt": "finch-dev 2.14.14-1 "
+  },
+  {
+    "apt": "finch 2.14.14-1 "
+  },
+  {
+    "apt": "find-libpython 0.4.0-3 "
+  },
+  {
+    "apt": "findbugs 3.1.0~preview2-4 "
+  },
+  {
+    "apt": "findent 4.3.5-1 "
+  },
+  {
+    "apt": "findimagedupes 2.20.1-3+b3 "
+  },
+  {
+    "apt": "findutils,now 4.10.0-3  [insted]"
+  },
+  {
+    "apt": "finger 0.17-17 "
+  },
+  {
+    "apt": "fingerd 0.17-17 "
+  },
+  {
+    "apt": "finit-plugins 4.12-1 "
+  },
+  {
+    "apt": "finit-sysv 4.12-1 "
+  },
+  {
+    "apt": "finit 4.12-1 "
+  },
+  {
+    "apt": "fio-examples 3.39-1 "
+  },
+  {
+    "apt": "fio 3.39-1 "
+  },
+  {
+    "apt": "fiona 1.10.1-2+b3 "
+  },
+  {
+    "apt": "firebird-dev,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird-utils,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-common-doc 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-common 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-doc 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-examples 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-server-core 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-server 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird3.0-utils 3.0.12.ds7-13+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-common-doc,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-common,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-doc,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-examples,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-server-core,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-server,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firebird4.0-utils,stable-security 4.0.5.3140.ds6-17+deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ach-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-af-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n--security 153.8.0esr-1~deb13u1 all"
+  },
+  {
+    "apt": "firefox-esr-l10n-an-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ar-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ast-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-az-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-be-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-bg-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-bn-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-br-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-bs-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ca-valencia-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ca-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-cak-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-cs-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-cy-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-da-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-de-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-dsb-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-el-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-en-ca-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-en-gb-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-eo-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-es-ar-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-es-cl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-es-es-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-es-mx-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-et-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-eu-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-fa-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ff-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-fi-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-fr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-fur-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-fy-nl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ga-ie-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-gd-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-gl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-gn-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-gu-in-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-he-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-hi-in-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-hr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-hsb-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-hu-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-hy-am-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ia-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-id-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-is-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-it-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ja-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ka-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-kab-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-kk-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-km-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-kn-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ko-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-lij-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-lt-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-lv-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-mk-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-mr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ms-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-my-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-nb-no-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ne-np-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-nl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-nn-no-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-oc-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-pa-in-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-pl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-pt-br-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-pt-pt-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-rm-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ro-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ru-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sat-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sc-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sco-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-si-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sk-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-skr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-son-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sq-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-sv-se-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-szl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ta-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-te-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-tg-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-th-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-tl-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-tr-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-trs-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-uk-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-ur-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-uz-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-vi-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-xh-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-zh-cn-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-l10n-zh-tw-security 153.8.0esr-1~deb13u1 "
+  },
+  {
+    "apt": "firefox-esr-mobile-config 4.6.0-3 "
+  },
+  {
+    "apt": "firefox-esr-security 153.8.0esr-1~deb13u1  [upgradable from: 140.5.0esr-1~deb13u1]"
+  },
+  {
+    "apt": "firehol-common 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firehol-doc 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firehol-tools-doc 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firehol-tools 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firehol 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firejail-profiles 0.9.74-1 "
+  },
+  {
+    "apt": "firejail 0.9.74-1 "
+  },
+  {
+    "apt": "fireqos-doc 3.1.8+ds-1 "
+  },
+  {
+    "apt": "fireqos 3.1.8+ds-1 "
+  },
+  {
+    "apt": "firetools 0.9.72-1+b1 "
+  },
+  {
+    "apt": "firewalk 5.0-5+b1 "
+  },
+  {
+    "apt": "firew-applet 2.3.1-1+deb13u1 all"
+  },
+  {
+    "apt": "firew-config 2.3.1-1+deb13u1 all"
+  },
+  {
+    "apt": "firewd-tests 2.3.1-1+deb13u1 all"
+  },
+  {
+    "apt": "firewd 2.3.1-1+deb13u1 all"
+  },
+  {
+    "apt": "firm-phoenix-ware 4.7.5+repack-2 "
+  },
+  {
+    "apt": "firmware-ath9k-htc 1.4.0-110-ge888634+dfsg1-0.1 "
+  },
+  {
+    "apt": "firmware-carl9170 1.9.9-450-gad1c721+dfsg-0.1 "
+  },
+  {
+    "apt": "firmware-linux-free 20241210-2 "
+  },
+  {
+    "apt": "fis-gtm-7.1 7.1-006-1 "
+  },
+  {
+    "apt": "fis-gtm 7.1-006-1 "
+  },
+  {
+    "apt": "fische 3.2.2-7+b1 "
+  },
+  {
+    "apt": "fish-common 4.0.2-1 "
+  },
+  {
+    "apt": "fish 4.0.2-1 "
+  },
+  {
+    "apt": "fisicalab.app-common 0.4.0-3 "
+  },
+  {
+    "apt": "fisicalab.app-doc-en 0.4.0-3 "
+  },
+  {
+    "apt": "fisicalab.app-doc-es 0.4.0-3 "
+  },
+  {
+    "apt": "fisicalab.app 0.4.0-3 "
+  },
+  {
+    "apt": "fitgcp 0.0.20150429-5 "
+  },
+  {
+    "apt": "fitscut 1.4.4-6 "
+  },
+  {
+    "apt": "fitsh 0.9.4-1 "
+  },
+  {
+    "apt": "fitspng 2.0-2+b1 "
+  },
+  {
+    "apt": "fitsverify 4.22+cfitsio4.6.2-2 "
+  },
+  {
+    "apt": "fityk 1.3.2-3+b4 "
+  },
+  {
+    "apt": "fiu-utils 1.2-3+b2 "
+  },
+  {
+    "apt": "five-or-more 1:48.1-2+b1 "
+  },
+  {
+    "apt": "fizmo-console 0.7.13-2+b2 "
+  },
+  {
+    "apt": "fizmo-ncursesw 0.7.14-2+b2 "
+  },
+  {
+    "apt": "fizmo-sdl2 0.8.5-2+b2 "
+  },
+  {
+    "apt": "fizsh 1.0.9-1.1 "
+  },
+  {
+    "apt": "fl-cow 0.6-10 "
+  },
+  {
+    "apt": "flac 1.5.0+ds-2 "
+  },
+  {
+    "apt": "flactag 2.0.4-6+b3 "
+  },
+  {
+    "apt": "flake8 7.1.1-3 "
+  },
+  {
+    "apt": "flake 0.11-4 "
+  },
+  {
+    "apt": "flam3-palette 3.1.1+ds2-2 "
+  },
+  {
+    "apt": "flam3-utils 3.1.1+ds2-2+b4 "
+  },
+  {
+    "apt": "flamerobin 0.9.13.ds.2-2 "
+  },
+  {
+    "apt": "flameshot 12.1.0+ds-2 "
+  },
+  {
+    "apt": "flamethrower 0.1.8-6.2 "
+  },
+  {
+    "apt": "flamp 2.2.14-1 "
+  },
+  {
+    "apt": "flang-17 1:17.0.6-22+b2 "
+  },
+  {
+    "apt": "flang-18 1:18.1.8-18+b1 "
+  },
+  {
+    "apt": "flang-19 1:19.1.7-3+b1 "
+  },
+  {
+    "apt": "flang-21-backports 1:21.1.8-3~bpo13+2 "
+  },
+  {
+    "apt": "flang-22 1:22.1.8-1~deb13u5 "
+  },
+  {
+    "apt": "flang 1:19.0-63 "
+  },
+  {
+    "apt": "flann-doc 1.9.2+dfsg-2 "
+  },
+  {
+    "apt": "flare-engine 1.14-3 "
+  },
+  {
+    "apt": "flare-game 1.14-1 "
+  },
+  {
+    "apt": "flash 1.2.11-2 "
+  },
+  {
+    "apt": "flashbench 62-1.1 "
+  },
+  {
+    "apt": "flashrom 1.4.0-3 "
+  },
+  {
+    "apt": "flask-migrate-doc 4.1.0-1 "
+  },
+  {
+    "apt": "flask-sqlalchemy-doc 3.1.1-4 "
+  },
+  {
+    "apt": "flatbuffers-compiler-dev 23.5.26+dfsg-4 "
+  },
+  {
+    "apt": "flatbuffers-compiler 23.5.26+dfsg-4 "
+  },
+  {
+    "apt": "flatlatex 0.15-1 "
+  },
+  {
+    "apt": "flatpak-builder-tests 1.4.4-2 "
+  },
+  {
+    "apt": "flatpak-builder 1.4.4-2 "
+  },
+  {
+    "apt": "flatpak-tests-security 1.16.6-1~deb13u4 "
+  },
+  {
+    "apt": "flatpak-xdg-utils-tests 1.0.6-1 "
+  },
+  {
+    "apt": "flatpak-xdg-utils 1.0.6-1 "
+  },
+  {
+    "apt": "flatpak-security 1.16.6-1~deb13u4 "
+  },
+  {
+    "apt": "flatseal 2.3.1-1 "
+  },
+  {
+    "apt": "flawfinder 2.0.19-1.1 "
+  },
+  {
+    "apt": "fldiff 1.1+0-7 "
+  },
+  {
+    "apt": "fldigi 4.2.06-1+deb13u1 "
+  },
+  {
+    "apt": "flent 2.2.0-2 "
+  },
+  {
+    "apt": "flex-doc 2.6.4-8.2 "
+  },
+  {
+    "apt": "flex 2.6.4-8.2+b4 "
+  },
+  {
+    "apt": "flexbar 1:3.5.0-5 "
+  },
+  {
+    "apt": "flexc++ 2.17.01-1 "
+  },
+  {
+    "apt": "flexml 1.9.6-5.1 "
+  },
+  {
+    "apt": "flexpart 9.02-26 "
+  },
+  {
+    "apt": "flextra 5.0-17 "
+  },
+  {
+    "apt": "flickcurl-doc 1.26-9 "
+  },
+  {
+    "apt": "flickcurl-utils 1.26-9 "
+  },
+  {
+    "apt": "flight-of-the-amazon-queen 1.0.0-11 "
+  },
+  {
+    "apt": "flightcrew 0.9.3+dfsg-2.1+b2 "
+  },
+  {
+    "apt": "flightgear-data-ai 1:2020.3.19+dfsg-1 "
+  },
+  {
+    "apt": "flightgear-data- 1:2020.3.19+dfsg-1 all"
+  },
+  {
+    "apt": "flightgear-data-base 1:2020.3.19+dfsg-1 "
+  },
+  {
+    "apt": "flightgear-data-models 1:2020.3.19+dfsg-1 "
+  },
+  {
+    "apt": "flightgear 1:2020.3.19+dfsg-1 "
+  },
+  {
+    "apt": "flim 1:1.14.9+0.20230205-1 "
+  },
+  {
+    "apt": "fling 1.1-3 "
+  },
+  {
+    "apt": "flintqs 1:1.0-4 "
+  },
+  {
+    "apt": "flip 1.20-5 "
+  },
+  {
+    "apt": "flit 3.12.0-1 "
+  },
+  {
+    "apt": "flite1-dev 2.2-7 "
+  },
+  {
+    "apt": "flite 2.2-7 "
+  },
+  {
+    "apt": "flmsg 4.0.23-1+b1 "
+  },
+  {
+    "apt": "floatbg 1.0-28.3 "
+  },
+  {
+    "apt": "flobopuyo 0.20-6 "
+  },
+  {
+    "apt": "floppyd 4.0.48-1 "
+  },
+  {
+    "apt": "flowblade 2.20-1 "
+  },
+  {
+    "apt": "flowgrind-dbg 0.8.2-2+b4 "
+  },
+  {
+    "apt": "flowgrind 0.8.2-2+b4 "
+  },
+  {
+    "apt": "flpsed-data 0.7.3-9 "
+  },
+  {
+    "apt": "flpsed 0.7.3-9+b2 "
+  },
+  {
+    "apt": "flrig 2.0.05-1 "
+  },
+  {
+    "apt": "fltk-options 1.4.3-1 "
+  },
+  {
+    "apt": "fltk1.3-doc 1.3.11-2 "
+  },
+  {
+    "apt": "fltk1.3-games 1.3.11-2 "
+  },
+  {
+    "apt": "fltk1.4-doc 1.4.3-1 "
+  },
+  {
+    "apt": "fltk1.4-games 1.4.3-1 "
+  },
+  {
+    "apt": "fluid-soundfont-gm 3.1-5.3 "
+  },
+  {
+    "apt": "fluid-soundfont-gs 3.1-5.3 "
+  },
+  {
+    "apt": "fluid 1.4.3-1 "
+  },
+  {
+    "apt": "fluidr3mono-gm-soundfont 2.315-7 "
+  },
+  {
+    "apt": "fluidsynth-dssi 1.0.0-9 "
+  },
+  {
+    "apt": "fluidsynth 2.4.4+dfsg-1+deb13u3 "
+  },
+  {
+    "apt": "fluster 1.0.1+git20231211.d9106f5-1 "
+  },
+  {
+    "apt": "fluxbox 1.3.7-1+b1 "
+  },
+  {
+    "apt": "flvmeta 1.2.2-1 "
+  },
+  {
+    "apt": "flvstreamer 2.1c1-2+deb13u1 "
+  },
+  {
+    "apt": "flwm 1.02+git2015.10.03+7dbb30-7+b1 "
+  },
+  {
+    "apt": "flwrap 1.3.6-1+b1 "
+  },
+  {
+    "apt": "flycheck-doc 35.0-1 "
+  },
+  {
+    "apt": "flydraw 2:4.29a+dfsg1-3 "
+  },
+  {
+    "apt": "flye 2.9.5+dfsg-1 "
+  },
+  {
+    "apt": "fmit 1.2.14-0.1+b1 "
+  },
+  {
+    "apt": "fml-asm 0.1+git20221215.85f159e-1 "
+  },
+  {
+    "apt": "fmtools 2.0.8+rey2.0.7-3 "
+  },
+  {
+    "apt": "fnotifystat 0.03.00-1 "
+  },
+  {
+    "apt": "fnott 1.7.1+ds-1 "
+  },
+  {
+    "apt": "fnt 1.9-1 "
+  },
+  {
+    "apt": "fntsample 5.4-3+b3 "
+  },
+  {
+    "apt": "focuswriter 1.8.11-1 "
+  },
+  {
+    "apt": "folialint 2.21.1-1+b1 "
+  },
+  {
+    "apt": "foliate 4.~rey3.3.0-1 all"
+  },
+  {
+    "apt": "folks-common,now 0.15.9-5  [installed,automatic]"
+  },
+  {
+    "apt": "folks-tools 0.15.9-5+b1 "
+  },
+  {
+    "apt": "foma 1:0.10.0+s311.20240712-1 "
+  },
+  {
+    "apt": "fomp 1.2.4-1 "
+  },
+  {
+    "apt": "fondu 0.0.20060102-7 "
+  },
+  {
+    "apt": "font-downloader 10.0.0-4 "
+  },
+  {
+    "apt": "font-manager-common 0.9.4-2 "
+  },
+  {
+    "apt": "font-manager 0.9.4-2 "
+  },
+  {
+    "apt": "font-viewer 0.9.4-2 "
+  },
+  {
+    "apt": "fontconfig-config,now 2.15.0-2.3  [insted,automatic]"
+  },
+  {
+    "apt": "fontconfig,now 2.15.0-2.3  [insted,automatic]"
+  },
+  {
+    "apt": "fontcustom 2.0.0+ds4-6 "
+  },
+  {
+    "apt": "fontforge-common 1:20230101~dfsg-4 "
+  },
+  {
+    "apt": "fontforge-doc 1:20230101~dfsg-4 "
+  },
+  {
+    "apt": "fontforge-extras 1:20230101~dfsg-4+b1 "
+  },
+  {
+    "apt": "fontforge-nox 1:20230101~dfsg-4+b1 "
+  },
+  {
+    "apt": "fontforge 1:20230101~dfsg-4+b1 "
+  },
+  {
+    "apt": "fontmake 3.10.0-2 "
+  },
+  {
+    "apt": "fontmanager.app 0.1-4+b2 "
+  },
+  {
+    "apt": "fontmatrix-backports 1.0.1+ds-2~bpo13+1 "
+  },
+  {
+    "apt": "fonts-3270 3.0.1-1 "
+  },
+  {
+    "apt": "fonts-adf-accanthis 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-baskervald 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-berenis 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-gillius 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-ikarius 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-irianis 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-libris 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-mekanus 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-oldania 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-romande 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-solothurn 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-switzera 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-tribun 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-universalis 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adf-verana 0.20190904-3 "
+  },
+  {
+    "apt": "fonts-adobe-sourcesans3 3.052+dfsg-2 "
+  },
+  {
+    "apt": "fonts-aenigma 0.0.20080511+dfsg-5 "
+  },
+  {
+    "apt": "fonts-agave 37-4 "
+  },
+  {
+    "apt": "fonts-aksharyogini2 1.0-3 "
+  },
+  {
+    "apt": "fonts-alee 13.3 "
+  },
+  {
+    "apt": "fonts-erta 2.01+dfsg1-5 all"
+  },
+  {
+    "apt": "fonts-amiga 1.0-3 "
+  },
+  {
+    "apt": "fonts-ancient-scripts 2.60-2 "
+  },
+  {
+    "apt": "fonts-anonymous-pro 1.003-6 "
+  },
+  {
+    "apt": "fonts-aoyagi-kouzan-t 20160404-6 "
+  },
+  {
+    "apt": "fonts-aoyagi-soseki 20070207-17 "
+  },
+  {
+    "apt": "fonts-apropal 1.0-3 "
+  },
+  {
+    "apt": "fonts-arabeyes 2.1-7 "
+  },
+  {
+    "apt": "fonts-arphic-bkai00mp 2.10-21 "
+  },
+  {
+    "apt": "fonts-arphic-bsmi00lp 2.10-18 "
+  },
+  {
+    "apt": "fonts-arphic-gbsn00lp 2.11-16 "
+  },
+  {
+    "apt": "fonts-arphic-gkai00mp 2.11-16 "
+  },
+  {
+    "apt": "fonts-arphic-ukai 0.2.20080216.2-5 "
+  },
+  {
+    "apt": "fonts-arphic-uming 0.2.20080216.2-11 "
+  },
+  {
+    "apt": "fonts-arundina 0.3.2-2 "
+  },
+  {
+    "apt": "fonts-atarism 2.3-3 all"
+  },
+  {
+    "apt": "fonts-atarist 0+git20230822+ds-2 "
+  },
+  {
+    "apt": "fonts-atkinson-hyperlegible-ttf 0.0~git20210430.1cb3116-3 "
+  },
+  {
+    "apt": "fonts-atkinson-hyperlegible-web 0.0~git20210430.1cb3116-3 "
+  },
+  {
+    "apt": "fonts-atkinson-hyperlegible 0.0~git20210430.1cb3116-3 "
+  },
+  {
+    "apt": "fonts-averia-gwf 1.00-3.1 "
+  },
+  {
+    "apt": "fonts-averia-sans-gwf 1.00-2.1 "
+  },
+  {
+    "apt": "fonts-averia-serif-gwf 1.00-2.1 "
+  },
+  {
+    "apt": "fonts-b612 1.008-4 "
+  },
+  {
+    "apt": "fonts-babelstone-han 16.0.1-1 "
+  },
+  {
+    "apt": "fonts-babelstone-modern 6.002-3 "
+  },
+  {
+    "apt": "fonts-baekmuk 2.2-13 "
+  },
+  {
+    "apt": "fonts-bajaderka 1.0-5 "
+  },
+  {
+    "apt": "fonts-bebas-neue 3.0-2 "
+  },
+  {
+    "apt": "fonts-beng-extra 3.6.0-1 "
+  },
+  {
+    "apt": "fonts-beng 2:1.3 "
+  },
+  {
+    "apt": "fonts-beteckna 0.5-3 "
+  },
+  {
+    "apt": "fonts-blankenburg 0.1-4 "
+  },
+  {
+    "apt": "fonts-bpg-georgian 2012-5 "
+  },
+  {
+    "apt": "fonts-breip 1:0.5.1-3 "
+  },
+  {
+    "apt": "fonts-bwht 0.1-4 "
+  },
+  {
+    "apt": "fonts-cabin 1.5-3 "
+  },
+  {
+    "apt": "fonts-cabinsketch 1.02-3 "
+  },
+  {
+    "apt": "fonts-campania 2.009-2 "
+  },
+  {
+    "apt": "fonts-cantarell,now 0.303.1-4  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-cardo 1.04-3 "
+  },
+  {
+    "apt": "fonts-cascadia-code 2407.24-1 "
+  },
+  {
+    "apt": "fonts-cegui 0.8.7+git20220615-6 "
+  },
+  {
+    "apt": "fonts-century-catalogue 001.001-8 "
+  },
+  {
+    "apt": "fonts-cherrybomb 3.00+dfsg-3 "
+  },
+  {
+    "apt": "fonts-chomsky 2.3+ds-3 "
+  },
+  {
+    "apt": "fonts-circos-symbols 0.69.9+dfsg-2 "
+  },
+  {
+    "apt": "fonts-clear-sans 1.00-2 "
+  },
+  {
+    "apt": "fonts-cmu 0.7.0-5 "
+  },
+  {
+    "apt": "fonts-cns11643-kai 103.1+20181001-1 "
+  },
+  {
+    "apt": "fonts-cns11643-pixmaps 103.1+20181001-1 "
+  },
+  {
+    "apt": "fonts-cns11643-sung 103.1+20181001-1 "
+  },
+  {
+    "apt": "fonts-comfortaa 3.001-4 "
+  },
+  {
+    "apt": "fonts-comic-neue 2.51-4 "
+  },
+  {
+    "apt": "fonts-compagnon 0.2-4 "
+  },
+  {
+    "apt": "fonts-courier-prime 0+git20190115-4 "
+  },
+  {
+    "apt": "fonts-creep2 0.0~git20210325.69dc0de+ds-5 "
+  },
+  {
+    "apt": "fonts-croscore 20201225-2 "
+  },
+  {
+    "apt": "fonts-crosextra-caladea 20200211-2 "
+  },
+  {
+    "apt": "fonts-crosextra-carlito 20230309-2 "
+  },
+  {
+    "apt": "fonts-culmus-fancy 0.0.20240129.1 "
+  },
+  {
+    "apt": "fonts-culmus 0.140-3 "
+  },
+  {
+    "apt": "fonts-cwtex-docs 1.0-4 "
+  },
+  {
+    "apt": "fonts-cwtex-fs 1.0-4 "
+  },
+  {
+    "apt": "fonts-cwtex-heib 1.0-4 "
+  },
+  {
+    "apt": "fonts-cwtex-kai 1.0-4 "
+  },
+  {
+    "apt": "fonts-cwtex-ming 1.0-4 "
+  },
+  {
+    "apt": "fonts-cwtex-yen 1.0-4 "
+  },
+  {
+    "apt": "fonts-dancingscript 1.2-2 "
+  },
+  {
+    "apt": "fonts-dclfonts 7.5.2-1 "
+  },
+  {
+    "apt": "fonts-ddc-uchen 1.0-1.2 "
+  },
+  {
+    "apt": "fonts-dejavu-core,now 2.37-8  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-dejavu-extra,now 2.37-8  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-dejavu-mono,now 2.37-8  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-dejavu-web 2.37-8 "
+  },
+  {
+    "apt": "fonts-dejavu,now 2.37-8  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-dejima-mincho 227-16 "
+  },
+  {
+    "apt": "fonts-denemo 2.6.39-0.3 "
+  },
+  {
+    "apt": "fonts-deva-extra 3.0-6 "
+  },
+  {
+    "apt": "fonts-deva 2:1.4 "
+  },
+  {
+    "apt": "fonts-dkg-handwriting 0.17-1 "
+  },
+  {
+    "apt": "fonts-dosis 1.7-3 "
+  },
+  {
+    "apt": "fonts-dotgothic16 1.101-1 "
+  },
+  {
+    "apt": "fonts-droid-fback,now 1:8.1.0r7-1~1.gbp36536b all [installed,automatic]"
+  },
+  {
+    "apt": "fonts-dseg 0.46-2 "
+  },
+  {
+    "apt": "fonts-dustin 20030517-14 "
+  },
+  {
+    "apt": "fonts-dzongkha 0.3-9 "
+  },
+  {
+    "apt": "fonts-ebgaramond-extra 0.016+git20210310.42d4f9f2-1 "
+  },
+  {
+    "apt": "fonts-ebgaramond 0.016+git20210310.42d4f9f2-1 "
+  },
+  {
+    "apt": "fonts-ecolier-court 1.00-6 "
+  },
+  {
+    "apt": "fonts-ecolier-lignes-court 1.00-7 "
+  },
+  {
+    "apt": "fonts-eeyek 2.000-1 "
+  },
+  {
+    "apt": "fonts-elstob 3.001+ds-1 "
+  },
+  {
+    "apt": "fonts-elusive-icons 2.0.0-4 "
+  },
+  {
+    "apt": "fonts-engadget 1.001-1-6 "
+  },
+  {
+    "apt": "fonts-essays1743 2.100-5 "
+  },
+  {
+    "apt": "fonts-eurofurence 4.0-3 "
+  },
+  {
+    "apt": "fonts-evertype-conakry 0.002+source-5 "
+  },
+  {
+    "apt": "fonts-f500 1.0-12 "
+  },
+  {
+    "apt": "fonts-fantasma 1.1+repack1-5 "
+  },
+  {
+    "apt": "fonts-fantasque-sans 1.8.0+git20220316+dfsg-2 "
+  },
+  {
+    "apt": "fonts-fanwood 1.1-8 "
+  },
+  {
+    "apt": "fonts-farsiweb 0.4.dfsg-13 "
+  },
+  {
+    "apt": "fonts-femkeklaver 1.0-4 "
+  },
+  {
+    "apt": "fonts-ferrite-core 2.02+ds-2 "
+  },
+  {
+    "apt": "fonts-firacode 6.2-2 "
+  },
+  {
+    "apt": "fonts-font-awesome 5.0.10+rey4.7.0~dfsg-4.1 all"
+  },
+  {
+    "apt": "fonts-fork-awesome 1.2.0+ds1-1 "
+  },
+  {
+    "apt": "fonts-freefarsi 1.0.0~beta1-8 "
+  },
+  {
+    "apt": "fonts-freefont-otf 20211204+svn4273-2 "
+  },
+  {
+    "apt": "fonts-freefont-ttf 20211204+svn4273-2 "
+  },
+  {
+    "apt": "fonts-gamaliel 0.1-3 "
+  },
+  {
+    "apt": "fonts-gargi 2.0-6 "
+  },
+  {
+    "apt": "fonts-gemunu-libre 1.100+ds-3 "
+  },
+  {
+    "apt": "fonts-georgewilliams 20031023-3 "
+  },
+  {
+    "apt": "fonts-gfs-artemisia 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-baskerville 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-bodoni-classic 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-complutum 1.1-7 "
+  },
+  {
+    "apt": "fonts-gfs-didot-classic 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-didot 1.1-7 "
+  },
+  {
+    "apt": "fonts-gfs-gazis 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-neohellenic 1.1-7 "
+  },
+  {
+    "apt": "fonts-gfs-olga 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-porson 1.1-7 "
+  },
+  {
+    "apt": "fonts-gfs-solomos 1.1-6 "
+  },
+  {
+    "apt": "fonts-gfs-theokritos 1.1-6 "
+  },
+  {
+    "apt": "fonts-glasstty 0-2 "
+  },
+  {
+    "apt": "fonts-glyphicons-halflings 1.009~3.4.1+dfsg-6 "
+  },
+  {
+    "apt": "fonts-gnutypewriter 1.0-3 "
+  },
+  {
+    "apt": "fonts-go 0~20170330-2 "
+  },
+  {
+    "apt": "fonts-gotico-antiqua 0+git20190704-5 "
+  },
+  {
+    "apt": "fonts-goudybookletter 2010.07.03-7 "
+  },
+  {
+    "apt": "fonts-gr-framework 0.73.14+dfsg-1 "
+  },
+  {
+    "apt": "fonts-gubbi 1.3-7 "
+  },
+  {
+    "apt": "fonts-gujr-extra 1.0.1-2 "
+  },
+  {
+    "apt": "fonts-gujr 2:1.5 "
+  },
+  {
+    "apt": "fonts-guru-extra 2.0-5 "
+  },
+  {
+    "apt": "fonts-guru 2:1.3 "
+  },
+  {
+    "apt": "fonts-hack-otf 3.003-3 "
+  },
+  {
+    "apt": "fonts-hack-ttf 3.003-3 "
+  },
+  {
+    "apt": "fonts-hack-web 3.003-3 "
+  },
+  {
+    "apt": "fonts-hack 3.003-3 "
+  },
+  {
+    "apt": "fonts-hanazono 20170904-3 "
+  },
+  {
+    "apt": "fonts-havana 1.0-5 "
+  },
+  {
+    "apt": "fonts-hermit 1.2.0+ds2-4 "
+  },
+  {
+    "apt": "fonts-horai-umefont 670-5 "
+  },
+  {
+    "apt": "fonts-hosny-amiri 1.001-1 "
+  },
+  {
+    "apt": "fonts-hosny-thabit 0.02-2.1 "
+  },
+  {
+    "apt": "fonts-humor-sans 1.0-4 "
+  },
+  {
+    "apt": "fonts-inconsolata 001.010-6 "
+  },
+  {
+    "apt": "fonts-indic 2:1.4 "
+  },
+  {
+    "apt": "fonts-inter-variable 4.1+ds-1 "
+  },
+  {
+    "apt": "fonts-inter 4.1+ds-1 "
+  },
+  {
+    "apt": "fonts-ipaexfont-gothic 00401-5 "
+  },
+  {
+    "apt": "fonts-ipaexfont-mincho 00401-5 "
+  },
+  {
+    "apt": "fonts-ipaexfont 00401-5 "
+  },
+  {
+    "apt": "fonts-ipafont-gothic 00303-23 "
+  },
+  {
+    "apt": "fonts-ipafont-mincho 00303-23 "
+  },
+  {
+    "apt": "fonts-ipafont 00303-23 "
+  },
+  {
+    "apt": "fonts-ipamj-mincho 005.01-2.1 "
+  },
+  {
+    "apt": "fonts-isabella 1.202-4 "
+  },
+  {
+    "apt": "fonts-jetbrains-mono-web 2.304+ds-5 "
+  },
+  {
+    "apt": "fonts-jetbrains-mono 2.304+ds-5 "
+  },
+  {
+    "apt": "fonts-johnsmith-induni 20101012-7.1 "
+  },
+  {
+    "apt": "fonts-joscelyn 1.012+ds-4 "
+  },
+  {
+    "apt": "fonts-jsmath 0.090709+0-4 "
+  },
+  {
+    "apt": "fonts-junction 20140329+fb7326-1 "
+  },
+  {
+    "apt": "fonts-junicode 2.211+ds-1 "
+  },
+  {
+    "apt": "fonts-jura 5.103-4 "
+  },
+  {
+    "apt": "fonts-kacst-one 5.0+svn11846-10 "
+  },
+  {
+    "apt": "fonts-kalapi 1.0-5 "
+  },
+  {
+    "apt": "fonts-kanjistrokeorders 4.003~dfsg-1 "
+  },
+  {
+    "apt": "fonts-karla 20230419-1 "
+  },
+  {
+    "apt": "fonts-karmilla 016+git20201120+1ee314b604eb-3 "
+  },
+  {
+    "apt": "fonts-katex 0.16.10+~cs6.1.0-2 "
+  },
+  {
+    "apt": "fonts-kaushanscript 1.02-2.1 "
+  },
+  {
+    "apt": "fonts-khmeros 5.0-9 "
+  },
+  {
+    "apt": "fonts-kiloji 1:2.1.0-25 "
+  },
+  {
+    "apt": "fonts-klaudia-berenika 2011-09-03-2 "
+  },
+  {
+    "apt": "fonts-klee 1.000-20210121-3 "
+  },
+  {
+    "apt": "fonts-knda 2:1.3.1 "
+  },
+  {
+    "apt": "fonts-kode-mono 1.202+ds-2 "
+  },
+  {
+    "apt": "fonts-komatuna 20101113-15 "
+  },
+  {
+    "apt": "fonts-konatu 20121218-11 "
+  },
+  {
+    "apt": "fonts-kouzan-mouhitsu 20170411-3 "
+  },
+  {
+    "apt": "fonts-kristi 20101220-1 "
+  },
+  {
+    "apt": "fonts-lao 0.0.20060226-10 "
+  },
+  {
+    "apt": "fonts-lato 2.015-1 "
+  },
+  {
+    "apt": "fonts-ldco 1.0.0.part3-1.1 "
+  },
+  {
+    "apt": "fonts-le-murmure 0.2-3 "
+  },
+  {
+    "apt": "fonts-league-mono 2.300+ds-2 "
+  },
+  {
+    "apt": "fonts-league-spartan 2.210-2 "
+  },
+  {
+    "apt": "fonts-leckerli-one 20120409-1 "
+  },
+  {
+    "apt": "fonts-lemonada 4.004+git20190612-2 "
+  },
+  {
+    "apt": "fonts-levien-museum 001.002-5 "
+  },
+  {
+    "apt": "fonts-levien-typoscript 000.001-5 "
+  },
+  {
+    "apt": "fonts-lexi-gulim 20090423-3 "
+  },
+  {
+    "apt": "fonts-lexi-saebom 20100129-4 "
+  },
+  {
+    "apt": "fonts-lg-aboriginal 1.0-7 "
+  },
+  {
+    "apt": "fonts-liberation-sans-narrow,now 1:1.07.6-4  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-liberation2 1:2.1.5-3 "
+  },
+  {
+    "apt": "fonts-liberation,now 1:2.1.5-3  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-libfinal 0.9.1-1 "
+  },
+  {
+    "apt": "fonts-lindenhill 1.2-7 "
+  },
+  {
+    "apt": "fonts-linex 2.2-9 "
+  },
+  {
+    "apt": "fonts-linuxlibertine 5.3.0-6 "
+  },
+  {
+    "apt": "fonts-lklug-sinhala 0.6-4 "
+  },
+  {
+    "apt": "fonts-lmodern 2.005-1 "
+  },
+  {
+    "apt": "fonts-lobster 2.0-2.1 "
+  },
+  {
+    "apt": "fonts-lobstertwo 2.0-2.1 "
+  },
+  {
+    "apt": "fonts-lohit-beng-assamese 2.91.5-2 "
+  },
+  {
+    "apt": "fonts-lohit-beng-bengali 2.91.5-3 "
+  },
+  {
+    "apt": "fonts-lohit-deva-marathi 2.94.2-5 "
+  },
+  {
+    "apt": "fonts-lohit-deva-nepali 2.94.2-4 "
+  },
+  {
+    "apt": "fonts-lohit-deva 2.95.4-5 "
+  },
+  {
+    "apt": "fonts-lohit-gujr 2.92.4-4 "
+  },
+  {
+    "apt": "fonts-lohit-guru 2.91.2-3 "
+  },
+  {
+    "apt": "fonts-lohit-knda 2.5.4-3 "
+  },
+  {
+    "apt": "fonts-lohit-mlym 2.92.2-2 "
+  },
+  {
+    "apt": "fonts-lohit-orya 2.91.2-2 "
+  },
+  {
+    "apt": "fonts-lohit-taml-classical 2.5.4-2 "
+  },
+  {
+    "apt": "fonts-lohit-taml 2.91.3-2 "
+  },
+  {
+    "apt": "fonts-lohit-telu 2.5.5-2 "
+  },
+  {
+    "apt": "fonts-lxgw-wenkai-doc 1.511+repack-1 "
+  },
+  {
+    "apt": "fonts-lxgw-wenkai 1.511+repack-1 "
+  },
+  {
+    "apt": "fonts-lyx 2.4.3-1 "
+  },
+  {
+    "apt": "fonts-manchufont 2.007.svn0068-5.1 "
+  },
+  {
+    "apt": "fonts-manrope 4.504+git20201211-4 "
+  },
+  {
+    "apt": "fonts-material-design-icons-iconfont 6.7.0+dfsg-1 "
+  },
+  {
+    "apt": "fonts-materialdesignicons-webfont 1.6.50-3 "
+  },
+  {
+    "apt": "fonts-mathjax-extras 2.7.9+dfsg-1 "
+  },
+  {
+    "apt": "fonts-mathjax 2.7.9+dfsg-1 "
+  },
+  {
+    "apt": "fonts-meera-inimai 2.0-3 "
+  },
+  {
+    "apt": "fonts-migmix 20200307-1 "
+  },
+  {
+    "apt": "fonts-millimetre 0.2-3 "
+  },
+  {
+    "apt": "fonts-misaki 20210505-1 "
+  },
+  {
+    "apt": "fonts-mlym 2:1.3 "
+  },
+  {
+    "apt": "fonts-mmcedar 20101113a-5.1 "
+  },
+  {
+    "apt": "fonts-mona 1:2.90-1.1 "
+  },
+  {
+    "apt": "fonts-monapo 20170722-3 "
+  },
+  {
+    "apt": "fonts-monlam 1.0-2 "
+  },
+  {
+    "apt": "fonts-monofur 1.0-3 "
+  },
+  {
+    "apt": "fonts-monoid-halfloose 0.61-4 "
+  },
+  {
+    "apt": "fonts-monoid-halftight 0.61-4 "
+  },
+  {
+    "apt": "fonts-monoid-loose 0.61-4 "
+  },
+  {
+    "apt": "fonts-monoid-tight 0.61-4 "
+  },
+  {
+    "apt": "fonts-monoid 0.61-4 "
+  },
+  {
+    "apt": "fonts-mononoki 1.6+dfsg-2 "
+  },
+  {
+    "apt": "fonts-montserrat 7.222-3 "
+  },
+  {
+    "apt": "fonts-morisawa-bizud-gothic 1.051-2 "
+  },
+  {
+    "apt": "fonts-morisawa-bizud-mincho 1.06-2 "
+  },
+  {
+    "apt": "fonts-motoya-l-cedar 1.01-7 "
+  },
+  {
+    "apt": "fonts-motoya-l-maruberi 1.01-5 "
+  },
+  {
+    "apt": "fonts-mph-2b-damase 001.000.dfsg.2+ds1-7 "
+  },
+  {
+    "apt": "fonts-mplus 063+git20221017+ds-2 "
+  },
+  {
+    "apt": "fonts-myanmar 0.0-1 "
+  },
+  {
+    "apt": "fonts-nafees 1.2-5.1 "
+  },
+  {
+    "apt": "fonts-nakula 1.0-4 "
+  },
+  {
+    "apt": "fonts-nanum-eco 1.000-7 "
+  },
+  {
+    "apt": "fonts-nanum-extra 20200506-1 "
+  },
+  {
+    "apt": "fonts-nanum 20200506-1 "
+  },
+  {
+    "apt": "fonts-national-park 0.0~20220205-2 "
+  },
+  {
+    "apt": "fonts-naver-d2coding 1.3.2-2 "
+  },
+  {
+    "apt": "fonts-navilu 1.2-4 "
+  },
+  {
+    "apt": "fonts-noto-cjk-extra 1:20240730+repack1-1 "
+  },
+  {
+    "apt": "fonts-noto-cjk 1:20240730+repack1-1 "
+  },
+  {
+    "apt": "fonts-noto-color-emoji,now 2.051-0+deb13u1  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-noto-core 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto-extra 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto-hinted 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto-mono,now 20201225-2  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-noto-ui-core 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto-ui-extra 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto-unhinted 20201225-2 "
+  },
+  {
+    "apt": "fonts-noto 20201225-2 "
+  },
+  {
+    "apt": "fonts-ocr-a 1.0-11 "
+  },
+  {
+    "apt": "fonts-ocr-b 0.3.1~dfsg-1 "
+  },
+  {
+    "apt": "fonts-oflb-asana-math 000.907-7 "
+  },
+  {
+    "apt": "fonts-oflb-euterpe 1.1-6 "
+  },
+  {
+    "apt": "fonts-okolaks 0.6.0-2 "
+  },
+  {
+    "apt": "fonts-oldstandard 2.2rey-4 all"
+  },
+  {
+    "apt": "fonts-open-sans 1.11-2 "
+  },
+  {
+    "apt": "fonts-opendin 1.0-5 "
+  },
+  {
+    "apt": "fonts-opendyslexic 20160623-4 "
+  },
+  {
+    "apt": "fonts-opensymbol-security 4:102.12+LibO25.2.3-2+deb13u12  [upgradable from: 4:102.12+LibO25.2.3-2+deb13u2]"
+  },
+  {
+    "apt": "fonts-oradano-mincho-gsrr 0.2018-3 "
+  },
+  {
+    "apt": "fonts-orya-extra 2.0-6 "
+  },
+  {
+    "apt": "fonts-orya 2:1.3 "
+  },
+  {
+    "apt": "fonts-osifont 0.1.20230322+ds-4 "
+  },
+  {
+    "apt": "fonts-ottilie 0~20130218+ds-2 "
+  },
+  {
+    "apt": "fonts-pagul 1.0-9 "
+  },
+  {
+    "apt": "fonts-paktype 0.0svn20121225-3 "
+  },
+  {
+    "apt": "fonts-paratype 20181108-4 "
+  },
+  {
+    "apt": "fonts-pc-extra 1.0-2 "
+  },
+  {
+    "apt": "fonts-pc 1.0-2 "
+  },
+  {
+    "apt": "fonts-play 1.002+20150307.1-0.1 "
+  },
+  {
+    "apt": "fonts-povray 1:3.7.0.10-3 "
+  },
+  {
+    "apt": "fonts-powerline 2.8.4-1 "
+  },
+  {
+    "apt": "fonts-pretendard 1.3.9-2 "
+  },
+  {
+    "apt": "fonts-prociono 2.3-7 "
+  },
+  {
+    "apt": "fonts-proggy 1.2.0+ds2-4 "
+  },
+  {
+    "apt": "fonts-quattrocento 1.1-2.1 "
+  },
+  {
+    "apt": "fonts-quicksand,now 0.2016-2.1  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-radisnoir 0.9b-5 "
+  },
+  {
+    "apt": "fonts-rampart 1.000-20210120-3 "
+  },
+  {
+    "apt": "fonts-recommended 2 "
+  },
+  {
+    "apt": "fonts-reggae 1.100-1 "
+  },
+  {
+    "apt": "fonts-ricty-diminished 4.1.1-4 "
+  },
+  {
+    "apt": "fonts-rit-sundar 2.0.0+20170909-2.1 "
+  },
+  {
+    "apt": "fonts-roadgeek 3.1-4 "
+  },
+  {
+    "apt": "fonts-roboto-fontface 0.5.0-3 "
+  },
+  {
+    "apt": "fonts-roboto-slab 1.100263+20170512-2 "
+  },
+  {
+    "apt": "fonts-roboto-unhinted 2:0~20170802-4 "
+  },
+  {
+    "apt": "fonts-roboto 2:0~20170802-4 "
+  },
+  {
+    "apt": "fonts-rocknroll 1.100-1 "
+  },
+  {
+    "apt": "fonts-routed-gothic 1.0.0+git20210723.e22ee83+dfsg-2 "
+  },
+  {
+    "apt": "fonts-rufscript 010-6 "
+  },
+  {
+    "apt": "fonts-sahadeva 1.0-5 "
+  },
+  {
+    "apt": "fonts-sahel-variable 3.4.0-3 "
+  },
+  {
+    "apt": "fonts-sahel 3.4.0-3 "
+  },
+  {
+    "apt": "fonts-sambhota-tsugring 1.0-1.1 "
+  },
+  {
+    "apt": "fonts-sambhota-yigchung 1.2-2.1 "
+  },
+  {
+    "apt": "fonts-samyak-deva 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-samyak-gujr 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-samyak-mlym 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-samyak-orya 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-samyak-taml 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-samyak 1.2.2-6 "
+  },
+  {
+    "apt": "fonts-sarai 1.0-3 "
+  },
+  {
+    "apt": "fonts-sawarabi-gothic 20161015-4 "
+  },
+  {
+    "apt": "fonts-sawarabi-mincho 20220815-1 "
+  },
+  {
+    "apt": "fonts-schraubenkiste 0~20210318+dfsg-2 "
+  },
+  {
+    "apt": "fonts-senamirmir-washra 4.1-10 "
+  },
+  {
+    "apt": "fonts-seto 6.20-8 "
+  },
+  {
+    "apt": "fonts-sil-abyssinica 2.201-1 "
+  },
+  {
+    "apt": "fonts-sil-akatab 3.000-1 "
+  },
+  {
+    "apt": "fonts-sil-alkalami 3.000-1 "
+  },
+  {
+    "apt": "fonts-sil-andika-compact 5.000-3 "
+  },
+  {
+    "apt": "fonts-sil-andika 6.200-1 "
+  },
+  {
+    "apt": "fonts-sil-andikanewbasic 5.500-3.1 "
+  },
+  {
+    "apt": "fonts-sil-annapurna 2.000-2 "
+  },
+  {
+    "apt": "fonts-sil-awami-nastaliq 3.200-3 "
+  },
+  {
+    "apt": "fonts-sil-charis-compact 6.200-1 "
+  },
+  {
+    "apt": "fonts-sil-charis 6.200-1 "
+  },
+  {
+    "apt": "fonts-sil-dai-banna 2.200-2 "
+  },
+  {
+    "apt": "fonts-sil-doulos-compact 5.000-3 "
+  },
+  {
+    "apt": "fonts-sil-doulos 6.200-1 "
+  },
+  {
+    "apt": "fonts-sil-ezra 2.51-9 "
+  },
+  {
+    "apt": "fonts-sil-galatia 2.1-6 "
+  },
+  {
+    "apt": "fonts-sil-gentium-basic 1.102-1.1 "
+  },
+  {
+    "apt": "fonts-sil-gentium 20081126:1.03-4 "
+  },
+  {
+    "apt": "fonts-sil-gentiumplus-compact 5.000-4 "
+  },
+  {
+    "apt": "fonts-sil-gentiumplus 6.200-1 "
+  },
+  {
+    "apt": "fonts-sil-harmattan 4.000-1 "
+  },
+  {
+    "apt": "fonts-sil-lateef 4.200-1 "
+  },
+  {
+    "apt": "fonts-sil-mingzat 1.100-1 "
+  },
+  {
+    "apt": "fonts-sil-mondulkiri-extra 5.300-2 "
+  },
+  {
+    "apt": "fonts-sil-mondulkiri 7.100-3 "
+  },
+  {
+    "apt": "fonts-sil-nuosusil 2.300-1 "
+  },
+  {
+    "apt": "fonts-sil-padauk 5.001-1 "
+  },
+  {
+    "apt": "fonts-sil-scheherazade 2.100-2.1 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-gsm 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-guifan 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-mas 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-mgs 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-salaowu 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-sapushan 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-taogu 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan-zonghe 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-shimenkan 1.000-3 "
+  },
+  {
+    "apt": "fonts-sil-sophia-nubian 1.000-8 "
+  },
+  {
+    "apt": "fonts-sil-tagmukay 2.000-2.1 "
+  },
+  {
+    "apt": "fonts-sil-taiheritagepro 2.600-2 "
+  },
+  {
+    "apt": "fonts-sil-zaghawa-beria 1.001-1 "
+  },
+  {
+    "apt": "fonts-sixtyfour 1.0-3 "
+  },
+  {
+    "apt": "fonts-sjfonts 2.1-2 "
+  },
+  {
+    "apt": "fonts-smc-anjalioldlipi 7.1.2-2 "
+  },
+  {
+    "apt": "fonts-smc-chilanka 1.540-2 "
+  },
+  {
+    "apt": "fonts-smc-dyuthi 3.0.2-2 "
+  },
+  {
+    "apt": "fonts-smc-gayathri 1.200-1 "
+  },
+  {
+    "apt": "fonts-smc-karumbi 1.1.2-2 "
+  },
+  {
+    "apt": "fonts-smc-keraleeyam 3.0.2-2 "
+  },
+  {
+    "apt": "fonts-smc-manjari 2.200-1 "
+  },
+  {
+    "apt": "fonts-smc-meera 7.0.3-1 "
+  },
+  {
+    "apt": "fonts-smc-rachana 7.0.2-1 "
+  },
+  {
+    "apt": "fonts-smc-raghumalayalamsans 2.2.1-1 "
+  },
+  {
+    "apt": "fonts-smc-suruma 3.2.3-1 "
+  },
+  {
+    "apt": "fonts-smc-uroob 2.0.2-1 "
+  },
+  {
+    "apt": "fonts-smc 1:7.5 "
+  },
+  {
+    "apt": "fonts-smiley-sans 2.0.1-2 "
+  },
+  {
+    "apt": "fonts-sn-pro 1.1.0-1 "
+  },
+  {
+    "apt": "fonts-solide-mirage 0.2-3 "
+  },
+  {
+    "apt": "fonts-sora 0+git20201221+ds-3 "
+  },
+  {
+    "apt": "fonts-spleen 2.1.0-1 "
+  },
+  {
+    "apt": "fonts-staypuft 0.04-10 "
+  },
+  {
+    "apt": "fonts-stick 1.000-20210120-3 "
+  },
+  {
+    "apt": "fonts-stix 1.1.1-5 "
+  },
+  {
+    "apt": "fonts-summersby 1.007-12 "
+  },
+  {
+    "apt": "fonts-symbola,now 2.60-2  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-tagbanwa 1.013 "
+  },
+  {
+    "apt": "fonts-takao-gothic 00303.01-3 "
+  },
+  {
+    "apt": "fonts-takao-mincho 00303.01-3 "
+  },
+  {
+    "apt": "fonts-takao 00303.01-3 "
+  },
+  {
+    "apt": "fonts-taml-tamu 1.0-4 "
+  },
+  {
+    "apt": "fonts-taml-tscu 1.0-3 "
+  },
+  {
+    "apt": "fonts-taml 2:1.4 "
+  },
+  {
+    "apt": "fonts-telu-extra 2.0-6 "
+  },
+  {
+    "apt": "fonts-telu 2:1.3 "
+  },
+  {
+    "apt": "fonts-teluguvijayam 2.1-1 "
+  },
+  {
+    "apt": "fonts-terminus-otb 4.48-3.1 "
+  },
+  {
+    "apt": "fonts-terminus 1.2.0+ds2-4 "
+  },
+  {
+    "apt": "fonts-texgyre-math 20180621-6 "
+  },
+  {
+    "apt": "fonts-texgyre 20180621-6 "
+  },
+  {
+    "apt": "fonts-texmacs 1:2.1.4+ds-3 "
+  },
+  {
+    "apt": "fonts-thai-tlwg-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-thai-tlwg-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-thai-tlwg-web 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-thai-tlwg 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tibetan-machine 1.901b-6 "
+  },
+  {
+    "apt": "fonts-tiresias 0.1-6 "
+  },
+  {
+    "apt": "fonts-tlwg-garuda-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-garuda-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-garuda 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-kinnari-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-kinnari-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-kinnari 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-laksaman-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-laksaman-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-laksaman 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-loma-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-loma-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-loma 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-mono-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-mono-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-mono 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-norasi-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-norasi-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-norasi 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-purisa-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-purisa-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-purisa 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-sawasdee-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-sawasdee-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-sawasdee 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typewriter-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typewriter-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typewriter 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typist-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typist-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typist 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typo-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typo-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-typo 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-umpush-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-umpush-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-umpush 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-waree-otf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-waree-ttf 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tlwg-waree 1:0.7.3-1 "
+  },
+  {
+    "apt": "fonts-tomsontalks 1.1-10 "
+  },
+  {
+    "apt": "fonts-topaz-unicode 1+git20250226+ds-2 "
+  },
+  {
+    "apt": "fonts-train 1.100-1 "
+  },
+  {
+    "apt": "fonts-triod-postnaja 20130809-2 "
+  },
+  {
+    "apt": "fonts-tt2020 0.2.1+ds-3 "
+  },
+  {
+    "apt": "fonts-tuffy 20120614-3 "
+  },
+  {
+    "apt": "fonts-ubuntu-title 1:0.3-3 "
+  },
+  {
+    "apt": "fonts-ukij-uyghur 20110217-4 "
+  },
+  {
+    "apt": "fonts-umeplus-cl 20180604-2 "
+  },
+  {
+    "apt": "fonts-umeplus 20180604-3 "
+  },
+  {
+    "apt": "fonts-unfonts-core 1:1.0.2-080608-19 "
+  },
+  {
+    "apt": "fonts-unfonts-extra 1:1.0.2-080608+dfsg-11 "
+  },
+  {
+    "apt": "fonts-unifont 1:15.1.01-1 "
+  },
+  {
+    "apt": "fonts-unikurdweb 1.0-6 "
+  },
+  {
+    "apt": "fonts-uniol 1.0.1-2 "
+  },
+  {
+    "apt": "fonts-uralic 0.0.20040829-7 "
+  },
+  {
+    "apt": "fonts-urw-base35,now 20200910-8  [installed,automatic]"
+  },
+  {
+    "apt": "fonts-vazirmatn-variable 33.003-3 "
+  },
+  {
+    "apt": "fonts-vazirmatn 33.003-3 "
+  },
+  {
+    "apt": "fonts-vlgothic 20220612-1 "
+  },
+  {
+    "apt": "fonts-vollkorn 4.105-3 "
+  },
+  {
+    "apt": "fonts-weather-icons 2.0.12-2 "
+  },
+  {
+    "apt": "fonts-wine 10.0~repack-6 "
+  },
+  {
+    "apt": "fonts-woowa-bm 20241002-1 "
+  },
+  {
+    "apt": "fonts-wqy-microhei 0.2.0-beta-4 "
+  },
+  {
+    "apt": "fonts-wqy-zenhei 0.9.45-8 "
+  },
+  {
+    "apt": "fonts-yanone-kaffeesatz 2.0+git20211102+ds-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont-antique 14.04-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont-cute 14.04-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont-edu 14.04-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont-new-kana 14.04-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont-standard-kana 14.04-2 "
+  },
+  {
+    "apt": "fonts-yozvox-yozfont 14.04-2 "
+  },
+  {
+    "apt": "fonts-yrsa-rasa 2.005-1 "
+  },
+  {
+    "apt": "fonts-yusei-magic 1.000-20210130-2 "
+  },
+  {
+    "apt": "fonttools 4.57.0-1+deb13u1 "
+  },
+  {
+    "apt": "fonty-rg 0.7-1.1 "
+  },
+  {
+    "apt": "foobillardplus-data 3.43~svn170+dfsg-7 "
+  },
+  {
+    "apt": "foobillardplus 3.43~svn170+dfsg-7+b1 "
+  },
+  {
+    "apt": "fookb 4.1-3 "
+  },
+  {
+    "apt": "foolsm 1.0.21-2 "
+  },
+  {
+    "apt": "foomatic-db-compressed-ppds 20230202-1 "
+  },
+  {
+    "apt": "foomatic-db-engine 4.0.13-6 "
+  },
+  {
+    "apt": "foomatic-db 20230202-1 "
+  },
+  {
+    "apt": "foomatic-filters-beh 4.0.17-16 "
+  },
+  {
+    "apt": "foomatic-filters 4.0.17-16 "
+  },
+  {
+    "apt": "foomuuri-firewd,stable-security 0.27-2+deb13u1 all"
+  },
+  {
+    "apt": "foomuuri,stable-security 0.27-2+deb13u1 "
+  },
+  {
+    "apt": "foot-extra-terminfo 1.21.0-2 "
+  },
+  {
+    "apt": "foot-terminfo 1.21.0-2 "
+  },
+  {
+    "apt": "foot-themes 1.21.0-2 "
+  },
+  {
+    "apt": "foot 1.21.0-2 "
+  },
+  {
+    "apt": "fop-doc 1:2.10+dfsg-2 "
+  },
+  {
+    "apt": "fop 1:2.10+dfsg-2 "
+  },
+  {
+    "apt": "force-ip-protocol 0.2.0-3 "
+  },
+  {
+    "apt": "foremancli 1.0-3 "
+  },
+  {
+    "apt": "foremost 1.5.7-11+b2 "
+  },
+  {
+    "apt": "forensic-artifacts 20230928-1 "
+  },
+  {
+    "apt": "forensics--gui 3.61 all"
+  },
+  {
+    "apt": "forensics- 3.61 all"
+  },
+  {
+    "apt": "forensics-colorize 1.1-7 "
+  },
+  {
+    "apt": "forensics-extra-gui 2.58 "
+  },
+  {
+    "apt": "forensics-extra 2.58 "
+  },
+  {
+    "apt": "forensics-full 2.58 "
+  },
+  {
+    "apt": "forensics-samples- 1.1.4-5 all"
+  },
+  {
+    "apt": "forensics-samples-btrfs 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-exfat 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-ext2 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-ext4 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-files 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-multiple 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-ntfs 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-tools 1.1.4-5 "
+  },
+  {
+    "apt": "forensics-samples-vfat 1.1.4-5 "
+  },
+  {
+    "apt": "forkstat 0.04.00-1 "
+  },
+  {
+    "apt": "form-doc 4.3.1+git20250227+ds-2 "
+  },
+  {
+    "apt": "form 4.3.1+git20250227+ds-2 "
+  },
+  {
+    "apt": "formiko 1.4.3-2.1 "
+  },
+  {
+    "apt": "fort-validator,stable-security 1.6.8-0+deb13u1 "
+  },
+  {
+    "apt": "fort77 1.15-13 "
+  },
+  {
+    "apt": "fortran-language-server 3.2.2+dfsg-1 "
+  },
+  {
+    "apt": "fortunate.app 3.1-5+b2 "
+  },
+  {
+    "apt": "fortune-anarchism 1.9.0-1 "
+  },
+  {
+    "apt": "fortune-mod 1:1.99.1-9 "
+  },
+  {
+    "apt": "fortunes-bg 1.4+nmu2 "
+  },
+  {
+    "apt": "fortunes-bofh-excuses 1.2-3 "
+  },
+  {
+    "apt": "fortunes-br 20220821 "
+  },
+  {
+    "apt": "fortunes-cs 2.0.9-1.1 "
+  },
+  {
+    "apt": "fortunes-de 0.37-1 "
+  },
+  {
+    "apt": "fortunes-debian-hints 2.01.5+nmu1 "
+  },
+  {
+    "apt": "fortunes-eo 20250604-1 "
+  },
+  {
+    "apt": "fortunes-es-off 1.36+nmu1 "
+  },
+  {
+    "apt": "fortunes-es 1.36+nmu1 "
+  },
+  {
+    "apt": "fortunes-ga 0.10+nmu1 "
+  },
+  {
+    "apt": "fortunes-it-brianza 2.16-2 "
+  },
+  {
+    "apt": "fortunes-it 2.16-2 "
+  },
+  {
+    "apt": "fortunes-min 1:1.99.1-9 "
+  },
+  {
+    "apt": "fortunes-pl 0.0.20130525-3 "
+  },
+  {
+    "apt": "fortunes-ru 1.52-4 "
+  },
+  {
+    "apt": "fortunes-scn 2.16-2 "
+  },
+  {
+    "apt": "fortunes-zh 2.98.1 "
+  },
+  {
+    "apt": "fortunes 1:1.99.1-9 "
+  },
+  {
+    "apt": "fosfat-dev 1.0.1-2+b1 "
+  },
+  {
+    "apt": "fosfat 1.0.1-2+b1 "
+  },
+  {
+    "apt": "fossil 1:2.26-2 "
+  },
+  {
+    "apt": "fotoxx-common 24.70-1 "
+  },
+  {
+    "apt": "fotoxx 24.70-1 "
+  },
+  {
+    "apt": "four-in-a-row 1:3.38.1-4 "
+  },
+  {
+    "apt": "foxeye-dev 0.12.1-5.1 "
+  },
+  {
+    "apt": "foxeye 0.12.1-5.1 "
+  },
+  {
+    "apt": "fp-compiler-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-compiler 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-docs-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-docs 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-ide-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-ide 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-base-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-base 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-castle-game-engine 7.0~alpha.3+dfsg2-4 "
+  },
+  {
+    "apt": "fp-units-db-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-db 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-fcl-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-fcl 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-fv-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-fv 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-gfx-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-gfx 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-gtk2-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-gtk2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-math-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-math 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-misc-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-misc 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-multimedia-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-multimedia 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-net-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-net 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-rtl-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-rtl 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-wasm-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-wasm 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-base-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-base 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-db-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-db 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-fcl-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-fcl 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-fv-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-fv 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-gfx-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-gfx 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-gtk2-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-gtk2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-math-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-math 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-misc-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-misc 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-multimedia-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-multimedia 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-net-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-net 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-rtl-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-rtl 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-wasm-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-units-win-wasm 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-utils-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fp-utils 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fpart 1.7.0-1 "
+  },
+  {
+    "apt": "fpc-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fpc-source-3.2.2 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fpc-source 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fpc 3.2.2+dfsg-46 "
+  },
+  {
+    "apt": "fpdns 20190131-1.1 "
+  },
+  {
+    "apt": "fpga-icestorm-chipdb 0~20250207git7fbf8c0+dfsg1-1 "
+  },
+  {
+    "apt": "fpga-icestorm 0~20250207git7fbf8c0+dfsg1-1 "
+  },
+  {
+    "apt": "fpga-trellis-database 1.4-2 "
+  },
+  {
+    "apt": "fpga-trellis 1.4-2+b4 "
+  },
+  {
+    "apt": "fpgatools 0.0+201212-1.1 "
+  },
+  {
+    "apt": "fping 5.1-1 "
+  },
+  {
+    "apt": "fplll-tools 5.5.0-1.1 "
+  },
+  {
+    "apt": "fprintd-doc 1.94.5-2 "
+  },
+  {
+    "apt": "fprintd 1.94.5-2 "
+  },
+  {
+    "apt": "fprobe 1.1-8+b1 "
+  },
+  {
+    "apt": "fpzip-utils 1.3.0-5 "
+  },
+  {
+    "apt": "fq 0.9.0-2 "
+  },
+  {
+    "apt": "fqterm 0.9.10.1-5 "
+  },
+  {
+    "apt": "fracatux 1.5.2+dfsg1-1 "
+  },
+  {
+    "apt": "fracplanet 0.5.1-6+b2 "
+  },
+  {
+    "apt": "fractalnow 0.8.2-5+b1 "
+  },
+  {
+    "apt": "fractgen 2.1.13-1+b1 "
+  },
+  {
+    "apt": "fragmaster 1.8-2 "
+  },
+  {
+    "apt": "fragments 3.0.1-8+b1 "
+  },
+  {
+    "apt": "frame-tools 2.5.0-6+b1 "
+  },
+  {
+    "apt": "frameworkintegration6 6.13.0-2 "
+  },
+  {
+    "apt": "frameworkintegration 5.116.0-1 "
+  },
+  {
+    "apt": "fraqtive 0.4.8.1-1+b1 "
+  },
+  {
+    "apt": "freac-common-backports 1.1.7+git20260412.6402dcb7+ds-2~bpo13+1 "
+  },
+  {
+    "apt": "freac-doc-backports 1.1.7+git20260412.6402dcb7+ds-2~bpo13+1 "
+  },
+  {
+    "apt": "freac-backports 1.1.7+git20260412.6402dcb7+ds-2~bpo13+1 "
+  },
+  {
+    "apt": "free42-nologo 3.2.8+ds-1 "
+  },
+  {
+    "apt": "freealchemist 0.5-2 "
+  },
+  {
+    "apt": "freeaptx-utils 0.2.2-1 "
+  },
+  {
+    "apt": "freebayes 1.3.9-1 "
+  },
+  {
+    "apt": "freeboard 1.1.0+dfsg.1-5 "
+  },
+  {
+    "apt": "freebsd-manpages 12.2-2 "
+  },
+  {
+    "apt": "freecad-common,stable-security 1.0.0+dfsg-8+deb13u3 "
+  },
+  {
+    "apt": "freecad-python3,stable-security 1.0.0+dfsg-8+deb13u3 "
+  },
+  {
+    "apt": "freecad,stable-security 1.0.0+dfsg-8+deb13u3 "
+  },
+  {
+    "apt": "freecdb 0.78 "
+  },
+  {
+    "apt": "freecell-solver-bin 5.0.0-2.1 "
+  },
+  {
+    "apt": "freeciv-client-extras,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-client-gtk3,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-client-gtk4,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-client-qt,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-client-sdl,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-data,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-ruleset-tools,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv-server,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freeciv,stable-security 3.1.4+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freecol 1.2.0-1 "
+  },
+  {
+    "apt": "freecontact 1.0.21-15 "
+  },
+  {
+    "apt": "freediameter-extensions 1.5.0-1 "
+  },
+  {
+    "apt": "freediameter 1.5.0-1 "
+  },
+  {
+    "apt": "freediameterd 1.5.0-1 "
+  },
+  {
+    "apt": "freedict-tools 0.7.0-2 "
+  },
+  {
+    "apt": "freedink-data 1.08.20190120-3 "
+  },
+  {
+    "apt": "freedink-dfarc 3.14-8 "
+  },
+  {
+    "apt": "freedink-engine 109.6-7 "
+  },
+  {
+    "apt": "freedink 109.6-7 "
+  },
+  {
+    "apt": "freedm 0.13.0-2 "
+  },
+  {
+    "apt": "freedom-maker 0.34 "
+  },
+  {
+    "apt": "freedombox-doc-en-security 25.9.3+deb13u2 "
+  },
+  {
+    "apt": "freedombox-doc-es-security 25.9.3+deb13u2 "
+  },
+  {
+    "apt": "freedombox-security 25.9.3+deb13u2 "
+  },
+  {
+    "apt": "freedoom 0.13.0-2 "
+  },
+  {
+    "apt": "freedroid-data 1.2.3.apk-1 "
+  },
+  {
+    "apt": "freedroid 1.2.3.apk-1 "
+  },
+  {
+    "apt": "freedv 1.8.11-1+b5 "
+  },
+  {
+    "apt": "freefem++-doc 4.15+dfsg-1 "
+  },
+  {
+    "apt": "freefem++ 4.15+dfsg-1 "
+  },
+  {
+    "apt": "freefem-doc 3.5.8-7 "
+  },
+  {
+    "apt": "freefem-examples 3.5.8-7 "
+  },
+  {
+    "apt": "freefem 3.5.8-7 "
+  },
+  {
+    "apt": "freefilesync 13.7-1 "
+  },
+  {
+    "apt": "freegish-data 1.53+git20170110+dfsg-2 "
+  },
+  {
+    "apt": "freegish 1.53+git20170110+dfsg-2+b1 "
+  },
+  {
+    "apt": "freeglut3-dev 3.4.0-4 "
+  },
+  {
+    "apt": "freeipa-client-epn 4.12.4-1 "
+  },
+  {
+    "apt": "freeipa-client-samba 4.12.4-1 "
+  },
+  {
+    "apt": "freeipa-client 4.12.4-1 "
+  },
+  {
+    "apt": "freeipa-common 4.12.4-1 "
+  },
+  {
+    "apt": "freeipa-healthcheck 0.16-2 "
+  },
+  {
+    "apt": "freeipmi-bmc-watchdog 1.6.15-1 "
+  },
+  {
+    "apt": "freeipmi-common 1.6.15-1 "
+  },
+  {
+    "apt": "freeipmi-ipmidetect 1.6.15-1 "
+  },
+  {
+    "apt": "freeipmi-ipmiseld 1.6.15-1 "
+  },
+  {
+    "apt": "freeipmi-tools 1.6.15-1 "
+  },
+  {
+    "apt": "freeipmi 1.6.15-1 "
+  },
+  {
+    "apt": "freenect 1:0.5.3-3.2+b1 "
+  },
+  {
+    "apt": "freeorion-data 0.5.1-2 "
+  },
+  {
+    "apt": "freeorion 0.5.1-2 "
+  },
+  {
+    "apt": "freepats 20060219-4 "
+  },
+  {
+    "apt": "freephone 1.0m-2 "
+  },
+  {
+    "apt": "freepwing 1.6.1-1 "
+  },
+  {
+    "apt": "freeradius-common 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-config 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-dhcp 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-iodbc 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-krb5 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-ldap 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-memcached 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-mysql 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-postgresql 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-python3 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-redis 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-rest 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-utils 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius-yubikey 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freeradius 3.2.7+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freerdp-proxy-modules-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp-proxy-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp-sdl-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp-shadow-x11-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp-wayland-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp-x11-backports 3.33.1+dfsg-3~bpo13+1 "
+  },
+  {
+    "apt": "freerdp3-dev 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-proxy-modules 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-proxy 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-sdl 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-shadow-x11 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-wayland 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freerdp3-x11 3.15.0+dfsg-2.1+deb13u3 "
+  },
+  {
+    "apt": "freesasa 2.1.2-4 "
+  },
+  {
+    "apt": "freesweep 1.0.2-2 "
+  },
+  {
+    "apt": "freetable 2.3-4.4 "
+  },
+  {
+    "apt": "freetds-bin 1.3.17+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freetds-common 1.3.17+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freetds-dev 1.3.17+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freetds-doc 1.3.17+ds-2+deb13u1 "
+  },
+  {
+    "apt": "freetts 1.2.2-8 "
+  },
+  {
+    "apt": "freetuxtv 0.6.8~dfsg1-2+b1 "
+  },
+  {
+    "apt": "freetype2-demos 2.13.3+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freetype2-doc 2.13.3+dfsg-1+deb13u2 "
+  },
+  {
+    "apt": "freewheeling 0.6.6-1+b1 "
+  },
+  {
+    "apt": "frei0r-plugins-dev 2.3.3-1 "
+  },
+  {
+    "apt": "frei0r-plugins-doc 2.3.3-1 "
+  },
+  {
+    "apt": "frei0r-plugins 2.3.3-1+b1 "
+  },
+  {
+    "apt": "frescobaldi 3.3.0+ds1-3 "
+  },
+  {
+    "apt": "fretsonfire-songs-muldjord 2.dfsg-3 "
+  },
+  {
+    "apt": "fretsonfire-songs-sectoid 1.dfsg-4 "
+  },
+  {
+    "apt": "fricas-databases 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-doc 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-graphics-data 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-graphics 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-hypertex-data 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-hypertex 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-source 1.3.11-3 "
+  },
+  {
+    "apt": "fricas-test 1.3.11-3 "
+  },
+  {
+    "apt": "fricas 1.3.11-3 "
+  },
+  {
+    "apt": "friso-dict 1.6.4+ds-3 "
+  },
+  {
+    "apt": "friso 1.6.4+ds-3 "
+  },
+  {
+    "apt": "fritzing-data 1.0.1-1 "
+  },
+  {
+    "apt": "fritzing-parts 0.9.6~unreleased-1 "
+  },
+  {
+    "apt": "fritzing 1.0.1-1+b6 "
+  },
+  {
+    "apt": "frobby 0.9.5-4+b3 "
+  },
+  {
+    "apt": "frog 0.34-1+b1 "
+  },
+  {
+    "apt": "frogdata 0.22-2 "
+  },
+  {
+    "apt": "frogr-data 1.8.1-1 "
+  },
+  {
+    "apt": "frogr 1.8.1-1+b1 "
+  },
+  {
+    "apt": "frotz 2.55+dfsg-2 "
+  },
+  {
+    "apt": "frozen-bubble-data 2.212-13 "
+  },
+  {
+    "apt": "frozen-bubble 2.212-13+b1 "
+  },
+  {
+    "apt": "frr-doc,stable-security 10.3-3+deb13u1 "
+  },
+  {
+    "apt": "frr-pythontools,stable-security 10.3-3+deb13u1 "
+  },
+  {
+    "apt": "frr-rpki-rtrlib,stable-security 10.3-3+deb13u1 "
+  },
+  {
+    "apt": "frr-snmp,stable-security 10.3-3+deb13u1 "
+  },
+  {
+    "apt": "frr,stable-security 10.3-3+deb13u1 "
+  },
+  {
+    "apt": "frugen 2.1-3 "
+  },
+  {
+    "apt": "fs-uae-arcade 3.1.63-2 "
+  },
+  {
+    "apt": "fs-uae 3.1.66-2+b1 "
+  },
+  {
+    "apt": "fsa 1.15.9+dfsg-6 "
+  },
+  {
+    "apt": "fsarchiver 0.8.8-1 "
+  },
+  {
+    "apt": "fscrypt 0.3.5-1+b5 "
+  },
+  {
+    "apt": "fsearch 0.2.3-5+b1 "
+  },
+  {
+    "apt": "fsm-lite 1.0-8 "
+  },
+  {
+    "apt": "fsmark 3.3-5 "
+  },
+  {
+    "apt": "fspanel 0.7-15 "
+  },
+  {
+    "apt": "fspy 0.1.1-4 "
+  },
+  {
+    "apt": "fssync 1.7-1 "
+  },
+  {
+    "apt": "fst-dev 0.177.0-1 "
+  },
+  {
+    "apt": "fstl 0.11.0-1 "
+  },
+  {
+    "apt": "fstransform 0.9.4-1 "
+  },
+  {
+    "apt": "fstrcmp-doc 0.7.D001-5 "
+  },
+  {
+    "apt": "fstrcmp 0.7.D001-5 "
+  },
+  {
+    "apt": "fstrm-bin 0.6.1-1+b3 "
+  },
+  {
+    "apt": "fsverity 1.6-1.2 "
+  },
+  {
+    "apt": "fsviewer-icons 1.0-9 "
+  },
+  {
+    "apt": "fsvs 1.2.12-1+b1 "
+  },
+  {
+    "apt": "fswatch 1.14.0+repack-13.1+b1 "
+  },
+  {
+    "apt": "fswebcam 20140113-2 "
+  },
+  {
+    "apt": "ftdi-eeprom 1.5-10 "
+  },
+  {
+    "apt": "fte-console 0.50.2b6-20110708-7 "
+  },
+  {
+    "apt": "fte-docs 0.50.2b6-20110708-7 "
+  },
+  {
+    "apt": "fte-terminal 0.50.2b6-20110708-7 "
+  },
+  {
+    "apt": "fte-xwindow 0.50.2b6-20110708-7 "
+  },
+  {
+    "apt": "fte 0.50.2b6-20110708-7 "
+  },
+  {
+    "apt": "fteqcc 3343+svn3400-6 "
+  },
+  {
+    "apt": "ftnchek 3.3.1-7 "
+  },
+  {
+    "apt": "ftools-fv 5.5.3+dfsg-1 "
+  },
+  {
+    "apt": "ftools-pow 5.5.3+dfsg-1+b1 "
+  },
+  {
+    "apt": "ftp-proxy-doc 1.9.2.4-11 "
+  },
+  {
+    "apt": "ftp-proxy 1.9.2.4-11+b1 "
+  },
+  {
+    "apt": "ftp-ssl 0.17.34+rey0.17-2 "
+  },
+  {
+    "apt": "ftp-upload 1.6-4 "
+  },
+  {
+    "apt": "ftp.app 0.6-3+b2 "
+  },
+  {
+    "apt": "ftp 20230507-2 "
+  },
+  {
+    "apt": "ftpcopy 0.6.7-7 "
+  },
+  {
+    "apt": "ftpgrab 0.1.5-7 "
+  },
+  {
+    "apt": "ftpmirror 1.96+dfsg-16.1+b2 "
+  },
+  {
+    "apt": "ftpsync 20180513+nmu1 "
+  },
+  {
+    "apt": "ftpwatch 1.24+nmu2 "
+  },
+  {
+    "apt": "ftxui-doc 5.0.0-2 "
+  },
+  {
+    "apt": "ftxui-examples 5.0.0-2+b1 "
+  },
+  {
+    "apt": "fullquottel 0.1.5-2 "
+  },
+  {
+    "apt": "funcoeszz 21.1-1 "
+  },
+  {
+    "apt": "fungw 1.2.1-3.1+b2 "
+  },
+  {
+    "apt": "funnelweb-doc 3.2d-4.2 "
+  },
+  {
+    "apt": "funnelweb 3.2-6 "
+  },
+  {
+    "apt": "funnyboat 1.5-11 "
+  },
+  {
+    "apt": "funtools 1.4.8-1.1+b2 "
+  },
+  {
+    "apt": "furnace 0.6.8.1+git20250403+ds-1 "
+  },
+  {
+    "apt": "furo 2024.08.06+dfsg-1 "
+  },
+  {
+    "apt": "fuse-convmvfs 0.2.6-2.1+b1 "
+  },
+  {
+    "apt": "fuse-emulator-common 1.6.0+dfsg1-2 "
+  },
+  {
+    "apt": "fuse-emulator-gtk 1.6.0+dfsg1-2+b1 "
+  },
+  {
+    "apt": "fuse-emulator-sdl 1.6.0+dfsg1-2+b1 "
+  },
+  {
+    "apt": "fuse-emulator-utils 1.4.3-2+b1 "
+  },
+  {
+    "apt": "fuse-overlayfs 1.14-1+b1 "
+  },
+  {
+    "apt": "fuse-posixovl 1.3-1.1 "
+  },
+  {
+    "apt": "fuse-zip 0.7.2-3 "
+  },
+  {
+    "apt": "fuse2fs 1.47.2-3+b12 "
+  },
+  {
+    "apt": "fuse3,now 3.17.2-3  [insted,automatic]"
+  },
+  {
+    "apt": "fuse 3.17.2-3 "
+  },
+  {
+    "apt": "fuseext2 1.47.2-3 "
+  },
+  {
+    "apt": "fusefat 0.3+dfsg-1+b2 "
+  },
+  {
+    "apt": "fusefile 2.0-1+b1 "
+  },
+  {
+    "apt": "fuseiso9660 20070708-7 "
+  },
+  {
+    "apt": "fuseiso 20070708-7 "
+  },
+  {
+    "apt": "fusion-icon 0.2.4-9 "
+  },
+  {
+    "apt": "fusioninventory-agent-task-collect 1:2.6-4 "
+  },
+  {
+    "apt": "fusioninventory-agent-task-deploy 1:2.6-4 "
+  },
+  {
+    "apt": "fusioninventory-agent-task-esx 1:2.6-4 "
+  },
+  {
+    "apt": "fusioninventory-agent-task-network 1:2.6-4 "
+  },
+  {
+    "apt": "fusioninventory-agent 1:2.6-4 "
+  },
+  {
+    "apt": "futatabi 2.3.0-2 "
+  },
+  {
+    "apt": "futhark-doc 0.25.27-1 "
+  },
+  {
+    "apt": "futhark 0.25.27-1+b1 "
+  },
+  {
+    "apt": "fuzz 0.6-19.1 "
+  },
+  {
+    "apt": "fuzzel 1.12.0+ds-1 "
+  },
+  {
+    "apt": "fuzzylite 6.0+dfsg-8+b1 "
+  },
+  {
+    "apt": "fuzzyocr 3.6.0-16 "
+  },
+  {
+    "apt": "fvwm-crystal 3.4.1+dfsg-3 "
+  },
+  {
+    "apt": "fvwm-icons 20070101-7 "
+  },
+  {
+    "apt": "fvwm3 1.1.2+ds-1 "
+  },
+  {
+    "apt": "fvwm 1:2.7.0-3 "
+  },
+  {
+    "apt": "fwanalog 0.6.9-11 "
+  },
+  {
+    "apt": "fwbuilder-common 5.3.7-8 "
+  },
+  {
+    "apt": "fwbuilder-doc 5.3.7-8 "
+  },
+  {
+    "apt": "fwbuilder 5.3.7-8 "
+  },
+  {
+    "apt": "fwknop-apparmor-profile 2.6.11-2 "
+  },
+  {
+    "apt": "fwknop-client 2.6.11-2+b1 "
+  },
+  {
+    "apt": "fwknop-server 2.6.11-2+b1 "
+  },
+  {
+    "apt": "fwlogwatch 1.4-5 "
+  },
+  {
+    "apt": "fwsnort 1.6.8-2 "
+  },
+  {
+    "apt": "fwupd--signed-template 1:1.7-1 amd64"
+  },
+  {
+    "apt": "fwupd--signed,now 1:1.7+1 amd64 [insted,automatic]"
+  },
+  {
+    "apt": "fwupd-doc 2.0.20-1~deb13u1 "
+  },
+  {
+    "apt": "fwupd-tests 2.0.20-1~deb13u1 "
+  },
+  {
+    "apt": "fwupd-unsigned-dev 1:1.7-1 "
+  },
+  {
+    "apt": "fwupd-unsigned 1:1.7-1 "
+  },
+  {
+    "apt": "fwupd 2.0.20-1~deb13u1  [upgradable from: 2.0.8-3]"
+  },
+  {
+    "apt": "fxload 0.0.20081013-3 "
+  },
+  {
+    "apt": "fxt-tools 0.3.15-1 "
+  },
+  {
+    "apt": "fyi 1.0.4-1 "
+  },
+  {
+    "apt": "fypp 3.1-3 "
+  },
+  {
+    "apt": "fzf 0.60.3-1+b2 "
+  },
+  {
+    "apt": "fzy 1.0-1 "
+  }
+]

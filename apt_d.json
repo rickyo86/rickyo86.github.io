@@ -1,0 +1,4040 @@
+[
+  {
+    "apt": "Listing..."
+  },
+  {
+    "apt": "d-feet 0.3.16-4 "
+  },
+  {
+    "apt": "d-itg 2.8.1-r1023-6 "
+  },
+  {
+    "apt": "d-shlibs 0.109 "
+  },
+  {
+    "apt": "d-spy 48.0-3 "
+  },
+  {
+    "apt": "d3-dsv-tools 1.2.0+~1.2.3-1 "
+  },
+  {
+    "apt": "d52 3.4.1-1.3 "
+  },
+  {
+    "apt": "daa2iso 0.1.7e-1.1 "
+  },
+  {
+    "apt": "dablin 1.16.0-2 "
+  },
+  {
+    "apt": "dacco-common 2021.01.01-1 "
+  },
+  {
+    "apt": "dact 0.8.42-6 "
+  },
+  {
+    "apt": "daemon 0.8.4-1 "
+  },
+  {
+    "apt": "daemonize 1.7.8-4 "
+  },
+  {
+    "apt": "daemonlogger 1.2.2-1 "
+  },
+  {
+    "apt": "daemontools-run 1:0.76-14 "
+  },
+  {
+    "apt": "daemontools 1:0.76-14 "
+  },
+  {
+    "apt": "dahdi-dkms 1:3.1.0+git20230717~dfsg-10.1 "
+  },
+  {
+    "apt": "dahdi-linux 1:3.1.0+git20230717~dfsg-10.1 "
+  },
+  {
+    "apt": "dahdi-source 1:3.1.0+git20230717~dfsg-10.1 "
+  },
+  {
+    "apt": "dahdi 1:3.1.0-2.1 "
+  },
+  {
+    "apt": "daisy-player 13.0-4+b1 "
+  },
+  {
+    "apt": "daligner 1.0+git20240119.335105d-3 "
+  },
+  {
+    "apt": "damapper 0.0+git20240314.b025cf9-1 "
+  },
+  {
+    "apt": "damo 2.8.3-1 "
+  },
+  {
+    "apt": "dangen 0.5-7 "
+  },
+  {
+    "apt": "danmaq 0.3.0-1 "
+  },
+  {
+    "apt": "daphne 4.1.2-2+deb13u1 "
+  },
+  {
+    "apt": "daps 3.3.2+cleaned1-6.1 "
+  },
+  {
+    "apt": "daptup 0.12.7+rey0.12.7-0.1 all"
+  },
+  {
+    "apt": "dar-docs 2.7.17-1 "
+  },
+  {
+    "apt": "dar-static 2.7.17-1+b20 "
+  },
+  {
+    "apt": "dar 2.7.17-1+b20 "
+  },
+  {
+    "apt": "darcs 2.18.4-1 "
+  },
+  {
+    "apt": "darcsum 1.10+20120116-6 "
+  },
+  {
+    "apt": "darcula 2018.2-3 "
+  },
+  {
+    "apt": "dares 0.6.5+repack-2+b2 "
+  },
+  {
+    "apt": "darkblood-gtk-theme 0-4 "
+  },
+  {
+    "apt": "darkcold-gtk-theme 5.0.0-3 "
+  },
+  {
+    "apt": "darkfire-gtk-theme 0-4 "
+  },
+  {
+    "apt": "darkice 1.5-1 "
+  },
+  {
+    "apt": "darkmint-gtk-theme 2.0.0-3 "
+  },
+  {
+    "apt": "darknet 0.0.0+git20180914.61c9d02e-3+b1 "
+  },
+  {
+    "apt": "darkplaces-server 0~20180908~beta1-6 "
+  },
+  {
+    "apt": "darkplaces 0~20180908~beta1-6 "
+  },
+  {
+    "apt": "darkradiant-plugins-darkmod 3.9.0-1+b2 "
+  },
+  {
+    "apt": "darkradiant 3.9.0-1+b2 "
+  },
+  {
+    "apt": "darkslide 6.0.0-2 "
+  },
+  {
+    "apt": "darkstat 3.0.721-2 "
+  },
+  {
+    "apt": "darktable 5.0.1-2 "
+  },
+  {
+    "apt": "darnwdl 0.8-1 "
+  },
+  {
+    "apt": "dart-doc 6.13.2+ds-3 "
+  },
+  {
+    "apt": "darts 0.32-20 "
+  },
+  {
+    "apt": "das-watchdog 0.9.0-5 "
+  },
+  {
+    "apt": "dascrubber 1.1-4 "
+  },
+  {
+    "apt": "dasel 2.8.1-1 "
+  },
+  {
+    "apt": "dash,now 0.5.12-12  [insted]"
+  },
+  {
+    "apt": "dasher-data 5.0.0~beta~repack2-4 "
+  },
+  {
+    "apt": "dasher 5.0.0~beta~repack2-4+b1 "
+  },
+  {
+    "apt": "dasm 2.20.15~20201109+rey2.20.14.1-2 "
+  },
+  {
+    "apt": "datalad-container 1.2.5-1 "
+  },
+  {
+    "apt": "datalad 1.1.5-2.1 "
+  },
+  {
+    "apt": "datamash 1.9-1 "
+  },
+  {
+    "apt": "datamodel-codegen 0.26.4-3 "
+  },
+  {
+    "apt": "datapacker 1.0.3+nmu1 "
+  },
+  {
+    "apt": "dataset-fashion-mnist 0.0~git20200523.55506a9-1 "
+  },
+  {
+    "apt": "dataurl 0.0~git20191104.d1553a7-1.1+b17 "
+  },
+  {
+    "apt": "datefudge 1.27 "
+  },
+  {
+    "apt": "dateutils 0.4.11-1 "
+  },
+  {
+    "apt": "datum-gateway-backports 0.5.1~beta-1~bpo13+1 "
+  },
+  {
+    "apt": "dav-text 0.9.0-3 "
+  },
+  {
+    "apt": "dav1d 1.5.1-1 "
+  },
+  {
+    "apt": "davegnukem-data 1.0.3-4 "
+  },
+  {
+    "apt": "davegnukem-datasrc 1.0.3-4 "
+  },
+  {
+    "apt": "davegnukem 1.0.3-4 "
+  },
+  {
+    "apt": "davfs2 1.7.1-1 "
+  },
+  {
+    "apt": "davical-doc 1.1.12-2.1 "
+  },
+  {
+    "apt": "davical 1.1.12-2.1 "
+  },
+  {
+    "apt": "davix-dev 0.8.10-1 "
+  },
+  {
+    "apt": "davix-doc 0.8.10-1 "
+  },
+  {
+    "apt": "davix-tests 0.8.10-1 "
+  },
+  {
+    "apt": "davix 0.8.10-1 "
+  },
+  {
+    "apt": "davmail-server 6.3.0.3627-1 "
+  },
+  {
+    "apt": "davmail 6.3.0.3627-1 "
+  },
+  {
+    "apt": "dawg 1.2-4+b1 "
+  },
+  {
+    "apt": "dawgdic-tools 0.4.5-4 "
+  },
+  {
+    "apt": "daxctl 81-1 "
+  },
+  {
+    "apt": "dazzdb 1.0+git20250217.a3eefd4-1 "
+  },
+  {
+    "apt": "db-util 5.3.4 "
+  },
+  {
+    "apt": "db5.3-doc 5.3.28+dfsg2-9 "
+  },
+  {
+    "apt": "db5.3-util 5.3.28+dfsg2-9 "
+  },
+  {
+    "apt": "dbar 0.0.20100524-7 "
+  },
+  {
+    "apt": "dbconfig-common 2.0.25 "
+  },
+  {
+    "apt": "dbconfig-mysql 2.0.25 "
+  },
+  {
+    "apt": "dbconfig-no-thanks 2.0.25 "
+  },
+  {
+    "apt": "dbconfig-pgsql 2.0.25 "
+  },
+  {
+    "apt": "dbconfig-sqlite3 2.0.25 "
+  },
+  {
+    "apt": "dbeacon 0.4.0-3 "
+  },
+  {
+    "apt": "dbench 4.0-2.1 "
+  },
+  {
+    "apt": "dbf2mysql 1.14a-7+b1 "
+  },
+  {
+    "apt": "dblatex-doc 0.3.12py3-5 "
+  },
+  {
+    "apt": "dblatex 0.3.12py3-5 "
+  },
+  {
+    "apt": "dbskkd-cdb 1:3.00-5 "
+  },
+  {
+    "apt": "dbtoepub 0+svn9904-7 "
+  },
+  {
+    "apt": "dbus-1-doc 1.16.2-2 "
+  },
+  {
+    "apt": "dbus-bin,now 1.16.2-2  [insted]"
+  },
+  {
+    "apt": "dbus-broker 37-2 "
+  },
+  {
+    "apt": "dbus-cpp-bin 5.0.4-2 "
+  },
+  {
+    "apt": "dbus-cpp-dev-examples 5.0.4-2 "
+  },
+  {
+    "apt": "dbus-daemon,now 1.16.2-2  [insted]"
+  },
+  {
+    "apt": "dbus-session-bus-common,now 1.16.2-2  [installed]"
+  },
+  {
+    "apt": "dbus-system-bus-common,now 1.16.2-2  [installed]"
+  },
+  {
+    "apt": "dbus-test-runner 19.04.0-1.1 "
+  },
+  {
+    "apt": "dbus-tests 1.16.2-2 "
+  },
+  {
+    "apt": "dbus-user-session,now 1.16.2-2  [insted,automatic]"
+  },
+  {
+    "apt": "dbus-x11 1.16.2-2 "
+  },
+  {
+    "apt": "dbus,now 1.16.2-2  [insted]"
+  },
+  {
+    "apt": "dbuskit-dev-tools 0.1.1-13 "
+  },
+  {
+    "apt": "dbuskit-doc 0.1.1-13 "
+  },
+  {
+    "apt": "dbview 1.0.4-6 "
+  },
+  {
+    "apt": "dc3dd 7.3.1-3 "
+  },
+  {
+    "apt": "dc 1.07.1-4 "
+  },
+  {
+    "apt": "dcap-dev 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcap-tunnel-gsi 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcap-tunnel-krb 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcap-tunnel-ssl 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcap-tunnel-telnet 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcap 2.47.14-2+b1 "
+  },
+  {
+    "apt": "dcfldd 1.9.2-1 "
+  },
+  {
+    "apt": "dcl-f77-docs 7.5.2-1 "
+  },
+  {
+    "apt": "dcl-f77 7.5.2-1 "
+  },
+  {
+    "apt": "dclock 2.2.2-15 "
+  },
+  {
+    "apt": "dcm2niix 1.0.20241211-1 "
+  },
+  {
+    "apt": "dcmtk-data 3.6.9-5+deb13u3 "
+  },
+  {
+    "apt": "dcmtk-doc 3.6.9-5+deb13u3 "
+  },
+  {
+    "apt": "dcmtk 3.6.9-5+deb13u3 "
+  },
+  {
+    "apt": "dconf-cli,now 0.40.0-5  [insted,automatic]"
+  },
+  {
+    "apt": "dconf-editor 45.0.1-2+b1 "
+  },
+  {
+    "apt": "dconf-gsettings-backend,now 0.40.0-5  [insted,automatic]"
+  },
+  {
+    "apt": "dconf-service,now 0.40.0-5  [insted,automatic]"
+  },
+  {
+    "apt": "dcraw 9.28-8 "
+  },
+  {
+    "apt": "dctrl-tools 2.24-3+b1 "
+  },
+  {
+    "apt": "dctrl2xml 0.24 "
+  },
+  {
+    "apt": "ddate 0.2.2-1.1 "
+  },
+  {
+    "apt": "ddcci-dkms 0.4.5-1 "
+  },
+  {
+    "apt": "ddccontrol-db 20250504-1 "
+  },
+  {
+    "apt": "ddccontrol 1.0.3-1+b1 "
+  },
+  {
+    "apt": "ddclient 3.11.2-2 "
+  },
+  {
+    "apt": "ddcui 0.6.0-1 "
+  },
+  {
+    "apt": "ddcutil 2.2.0-2 "
+  },
+  {
+    "apt": "ddd-doc 1:3.3.12-5.4 "
+  },
+  {
+    "apt": "ddd 1:3.3.12-5.4+b1 "
+  },
+  {
+    "apt": "dde-account-faces 1.0.17-1 "
+  },
+  {
+    "apt": "dde-calendar 5.14.13-1 "
+  },
+  {
+    "apt": "dde-qt5integration 5.7.12-1 "
+  },
+  {
+    "apt": "dde-store 1.2.5-2 "
+  },
+  {
+    "apt": "ddgr 2.2-1 "
+  },
+  {
+    "apt": "ddir 2025.0129-3 "
+  },
+  {
+    "apt": "ddnet-data 19.1-2 "
+  },
+  {
+    "apt": "ddnet-server 19.1-2 "
+  },
+  {
+    "apt": "ddnet-tools 19.1-2 "
+  },
+  {
+    "apt": "ddnet 19.1-2 "
+  },
+  {
+    "apt": "ddpt 0.97-2 "
+  },
+  {
+    "apt": "ddrescueview 0.4.5-2 "
+  },
+  {
+    "apt": "ddrutility 2.8-4 "
+  },
+  {
+    "apt": "dds2tar 2.5.2-10 "
+  },
+  {
+    "apt": "ddskk 17.1+0.20221030-2 "
+  },
+  {
+    "apt": "ddtc 0.17.5 "
+  },
+  {
+    "apt": "ddupdate 0.7.2-1 "
+  },
+  {
+    "apt": "de4dot 3.1.41592.3405-2 "
+  },
+  {
+    "apt": "deal 3.1.9-13 "
+  },
+  {
+    "apt": "dealer 20211121+ds-3 "
+  },
+  {
+    "apt": "deap-doc 1.4.1-3 "
+  },
+  {
+    "apt": "deb-gview 0.3.8 "
+  },
+  {
+    "apt": "debarchiver 0.11.7 "
+  },
+  {
+    "apt": "debaux-debconf 0.1.12-1.2 "
+  },
+  {
+    "apt": "debaux 0.1.12-1.2 "
+  },
+  {
+    "apt": "debbugs-local 2.6.4 "
+  },
+  {
+    "apt": "debbugs-web 2.6.4 "
+  },
+  {
+    "apt": "debbugs 2.6.4 "
+  },
+  {
+    "apt": "debcargo 2.7.8-4 "
+  },
+  {
+    "apt": "debci-collector 3.12 "
+  },
+  {
+    "apt": "debci-worker 3.12 "
+  },
+  {
+    "apt": "debci 3.12 "
+  },
+  {
+    "apt": "debconf-doc 1.5.91 "
+  },
+  {
+    "apt": "debconf-i18n,now 1.5.91  [installed]"
+  },
+  {
+    "apt": "debconf-kde-data 1.1.0-1 "
+  },
+  {
+    "apt": "debconf-kde-helper 1.1.0-1+b3 "
+  },
+  {
+    "apt": "debconf-utils 1.5.91 "
+  },
+  {
+    "apt": "debconf,now 1.5.91  [installed]"
+  },
+  {
+    "apt": "debcraft 0.5.0 "
+  },
+  {
+    "apt": "debdate 0.20210102-1 "
+  },
+  {
+    "apt": "debdelta-doc 0.70+nmu1 "
+  },
+  {
+    "apt": "debdelta 0.70+nmu1 "
+  },
+  {
+    "apt": "debfoster 2.8-1 "
+  },
+  {
+    "apt": "debgpt 0.7.7 "
+  },
+  {
+    "apt": "debhelper 13.24.2 "
+  },
+  {
+    "apt": "debian-archive-keyring,now 2025.1  [installed]"
+  },
+  {
+    "apt": "debian-astro-logo 5.0 "
+  },
+  {
+    "apt": "debian-cd 3.2.2 "
+  },
+  {
+    "apt": "debian-cloud-images-packages 0.0.9 "
+  },
+  {
+    "apt": "debian-codesearch-cli 1.0.0+nmu1 "
+  },
+  {
+    "apt": "debian-coq-tools 0.14 "
+  },
+  {
+    "apt": "debian-edu-artwork-ceratopsian 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork-emerald 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork-futureprototype 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork-homeworld 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork-softwaves 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork-spacefun 20260916-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-artwork 2.13.6-1~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-config 2.13.11~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-da 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-de 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-en 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-es 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-fr 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-id 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-it 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-ja 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-en 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-fr 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-ja 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-nb-no 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-nl 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-pl 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-pt-br 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-pt-pt 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-sv 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-uk 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-legacy-zh-cn 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-lo 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-nb-no 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-nl 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-pt-br 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-pt-pt 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-ro 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-sv 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-ta 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-uk 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-doc-zh-cn 2.13.3~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-fai 2025.06.27.1 "
+  },
+  {
+    "apt": "debian-edu-inst 2.12.11+deb13u2 all"
+  },
+  {
+    "apt": "debian-edu-router-common 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-config 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-deployserver 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-fai-l10n 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-fai 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-plugin.content-filter 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-plugin.krb5-connector 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-plugin.ldap-connector 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-edu-router-plugin.mdns-reflector 2.13.6~deb13u1 "
+  },
+  {
+    "apt": "debian-faq-de 12.2 "
+  },
+  {
+    "apt": "debian-faq-fr 12.2 "
+  },
+  {
+    "apt": "debian-faq-it 12.2 "
+  },
+  {
+    "apt": "debian-faq-ja 12.2 "
+  },
+  {
+    "apt": "debian-faq-ko 12.2 "
+  },
+  {
+    "apt": "debian-faq-nl 12.2 "
+  },
+  {
+    "apt": "debian-faq-pt 12.2 "
+  },
+  {
+    "apt": "debian-faq-ru 12.2 "
+  },
+  {
+    "apt": "debian-faq-zh-cn 12.2 "
+  },
+  {
+    "apt": "debian-faq 12.2 "
+  },
+  {
+    "apt": "debian-goodies 0.88.2 "
+  },
+  {
+    "apt": "debian-handbook 11.20220922 "
+  },
+  {
+    "apt": "debian-history 13.7 "
+  },
+  {
+    "apt": "debian-inster-13-netboot- 20250803+deb13u8 all"
+  },
+  {
+    "apt": "debian-inster-13-netboot-arm64 20250803+deb13u8 all"
+  },
+  {
+    "apt": "debian-inster-13-netboot-armhf 20250803+deb13u8 all"
+  },
+  {
+    "apt": "debian-inster-13-netboot-ppc64el 20250803+deb13u8 all"
+  },
+  {
+    "apt": "debian-inster-13-netboot-riscv64 20250803+deb13u8 all"
+  },
+  {
+    "apt": "debian-inster-launcher 44 all"
+  },
+  {
+    "apt": "debian-inster 20250803+deb13u8 "
+  },
+  {
+    "apt": "debian-kernel-handbook 1.0.21 "
+  },
+  {
+    "apt": "debian-keyring 2025.07.26 "
+  },
+  {
+    "apt": "debian-lomiri-default-settings 0.3-11+deb13u1 "
+  },
+  {
+    "apt": "debian-mate-default-settings 1.26.1-2 "
+  },
+  {
+    "apt": "debian-package-book-de 0.9.9 "
+  },
+  {
+    "apt": "debian-package-book-en-us 0.9.9 "
+  },
+  {
+    "apt": "debian-package-scripts 0.9.9 "
+  },
+  {
+    "apt": "debian-paketmanagement-buch 0~2023.03.11 "
+  },
+  {
+    "apt": "debian-policy-ja 4.7.2.0 "
+  },
+  {
+    "apt": "debian-policy-zh-cn 4.7.2.0 "
+  },
+  {
+    "apt": "debian-policy 4.7.2.0 "
+  },
+  {
+    "apt": "debian-ports-archive-keyring 2026.02.04~deb13u1 "
+  },
+  {
+    "apt": "debian-refcard 13.1 "
+  },
+  {
+    "apt": "debian-reference-common 2.127 "
+  },
+  {
+    "apt": "debian-reference-de 2.127 "
+  },
+  {
+    "apt": "debian-reference-en 2.127 "
+  },
+  {
+    "apt": "debian-reference-es 2.127 "
+  },
+  {
+    "apt": "debian-reference-fr 2.127 "
+  },
+  {
+    "apt": "debian-reference-id 2.127 "
+  },
+  {
+    "apt": "debian-reference-it 2.127 "
+  },
+  {
+    "apt": "debian-reference-ja 2.127 "
+  },
+  {
+    "apt": "debian-reference-pt-br 2.127 "
+  },
+  {
+    "apt": "debian-reference-pt 2.127 "
+  },
+  {
+    "apt": "debian-reference-zh-cn 2.127 "
+  },
+  {
+    "apt": "debian-reference-zh-tw 2.127 "
+  },
+  {
+    "apt": "debian-reference 2.127 "
+  },
+  {
+    "apt": "debian-repro-status 0.3.1-2 "
+  },
+  {
+    "apt": "debian-security-support 1:13+2026.01.04 "
+  },
+  {
+    "apt": "debian-tag2upload-keyring 1.1 "
+  },
+  {
+    "apt": "debiandoc-sgml-doc-pt-br 1.1.13+nmu1 "
+  },
+  {
+    "apt": "debiandoc-sgml-doc 1.1.26 "
+  },
+  {
+    "apt": "debiandoc-sgml 1.2.32-2.1 "
+  },
+  {
+    "apt": "debianutils,now 5.23.2  [insted]"
+  },
+  {
+    "apt": "debichem-analytical-biochemistry 0.0.12 "
+  },
+  {
+    "apt": "debichem-cheminformatics 0.0.12 "
+  },
+  {
+    "apt": "debichem-crystography 0.0.12 all"
+  },
+  {
+    "apt": "debichem-development 0.0.12 "
+  },
+  {
+    "apt": "debichem-input-generation-output-processing 0.0.12 "
+  },
+  {
+    "apt": "debichem-molecular-abinitio 0.0.12 "
+  },
+  {
+    "apt": "debichem-molecular-dynamics 0.0.12 "
+  },
+  {
+    "apt": "debichem-molecular-modelling 0.0.12 "
+  },
+  {
+    "apt": "debichem-periodic-abinitio 0.0.12 "
+  },
+  {
+    "apt": "debichem-semiempirical 0.0.12 "
+  },
+  {
+    "apt": "debichem-tasks 0.0.12 "
+  },
+  {
+    "apt": "debichem-view-edit-2d 0.0.12 "
+  },
+  {
+    "apt": "debichem-visualisation 0.0.12 "
+  },
+  {
+    "apt": "debiman 0.0~git20220907.a582536-1.1 "
+  },
+  {
+    "apt": "deblur 1.1.1-4 "
+  },
+  {
+    "apt": "debmake-doc 1.22-1 "
+  },
+  {
+    "apt": "debmake 4.5.1-2 "
+  },
+  {
+    "apt": "debmirror 1:2.47+deb13u1 "
+  },
+  {
+    "apt": "debocker 0.2.6 "
+  },
+  {
+    "apt": "debomatic 0.40-1 "
+  },
+  {
+    "apt": "debootstick 2.8 "
+  },
+  {
+    "apt": "debootstrap 1.0.141 "
+  },
+  {
+    "apt": "debos 1.1.5-1+deb13u1 "
+  },
+  {
+    "apt": "debputy-lsp 0.2.2 "
+  },
+  {
+    "apt": "debram-data 2.3.0+nmu1 "
+  },
+  {
+    "apt": "debram 2.3.0+nmu1 "
+  },
+  {
+    "apt": "debroster 1.19 "
+  },
+  {
+    "apt": "debsbom-backports 0.10.2-1~bpo13+1 "
+  },
+  {
+    "apt": "debsecan 0.4.20.1 "
+  },
+  {
+    "apt": "debsig-verify 0.33+b4 "
+  },
+  {
+    "apt": "debsigs 0.2.2-1 "
+  },
+  {
+    "apt": "debspawn 0.6.4-2 "
+  },
+  {
+    "apt": "debsums 3.0.2.3 "
+  },
+  {
+    "apt": "debtree 1.1.2 "
+  },
+  {
+    "apt": "debuerreotype 0.15-1.1 "
+  },
+  {
+    "apt": "debug-me-server 1.20221231-2.1 "
+  },
+  {
+    "apt": "debug-me 1.20221231-2.1 "
+  },
+  {
+    "apt": "debugbreak 1.0-1+b1 "
+  },
+  {
+    "apt": "debugedit 1:5.1-2 "
+  },
+  {
+    "apt": "debuginfod 0.192-4 "
+  },
+  {
+    "apt": "debusine-client 0.11.3+deb13u1 "
+  },
+  {
+    "apt": "debusine-doc 0.11.3+deb13u1 "
+  },
+  {
+    "apt": "debusine-server 0.11.3+deb13u1 "
+  },
+  {
+    "apt": "debusine-signing 0.11.3+deb13u1 "
+  },
+  {
+    "apt": "debusine-worker 0.11.3+deb13u1 "
+  },
+  {
+    "apt": "debvm 0.4.5+deb13u1 "
+  },
+  {
+    "apt": "deck 1.4.0-1+b24 "
+  },
+  {
+    "apt": "decopy 0.2.4.9-0.1 "
+  },
+  {
+    "apt": "dee-tools 1.2.7+17.10.20170616-7+b6 "
+  },
+  {
+    "apt": "deepin-album 5.9.1+dfsg-3 "
+  },
+  {
+    "apt": "deepin-boot-maker 5.10.0+dfsg2-2 "
+  },
+  {
+    "apt": "deepin-calculator 6.5.4-1 "
+  },
+  {
+    "apt": "deepin-deb-inster 6.5.5-1 "
+  },
+  {
+    "apt": "deepin-gettext-tools 1.0.11-1 "
+  },
+  {
+    "apt": "deepin-icon-theme 2025.03.27-1 "
+  },
+  {
+    "apt": "deepin-image-viewer 5.8.2-4 "
+  },
+  {
+    "apt": "deepin-log-viewer 6.5.8+ds1-1+b1 "
+  },
+  {
+    "apt": "deepin-movie 5.15.10-3 "
+  },
+  {
+    "apt": "deepin-music 6.2.40-1+b1 "
+  },
+  {
+    "apt": "deepin-notifications 3.3.4-2+b1 "
+  },
+  {
+    "apt": "deepin-picker 6.0.3-1 "
+  },
+  {
+    "apt": "deepin-screen-recorder 5.8.0.46-3+b2 "
+  },
+  {
+    "apt": "deepin-shortcut-viewer 5.0.9-1 "
+  },
+  {
+    "apt": "deepin-sound-theme 15.10.6-1 "
+  },
+  {
+    "apt": "deepin-terminal 5.9.51+dfsg-1+b1 "
+  },
+  {
+    "apt": "deets 0.3.2-1+b13 "
+  },
+  {
+    "apt": "default-d-compiler 0.6.10 "
+  },
+  {
+    "apt": "default-jdk-doc 2:1.21-76 "
+  },
+  {
+    "apt": "default-jdk-headless 2:1.21-76 "
+  },
+  {
+    "apt": "default-jdk 2:1.21-76 "
+  },
+  {
+    "apt": "default-jre-headless 2:1.21-76 "
+  },
+  {
+    "apt": "default-jre 2:1.21-76 "
+  },
+  {
+    "apt": "default-libmysqlclient-dev 1.1.1 "
+  },
+  {
+    "apt": "default-mysql-client-core 1.1.1 "
+  },
+  {
+    "apt": "default-mysql-client 1.1.1 "
+  },
+  {
+    "apt": "default-mysql-server-core 1.1.1 "
+  },
+  {
+    "apt": "default-mysql-server 1.1.1 "
+  },
+  {
+    "apt": "deheader 1.11-1 "
+  },
+  {
+    "apt": "dehydrated-apache2 0.7.2-2 "
+  },
+  {
+    "apt": "dehydrated-hook-ddns-tsig 0.1.4-8 "
+  },
+  {
+    "apt": "dehydrated 0.7.2-2 "
+  },
+  {
+    "apt": "deja-dup 45.2-3+b1 "
+  },
+  {
+    "apt": "dejagnu 1.6.3-1.1 "
+  },
+  {
+    "apt": "deken 0.10.4-1 "
+  },
+  {
+    "apt": "dekko 0.4.1+dfsg-8 "
+  },
+  {
+    "apt": "delay 1.0-6 "
+  },
+  {
+    "apt": "delly 1.1.8-1+b2 "
+  },
+  {
+    "apt": "delta 2006.08.03-13 "
+  },
+  {
+    "apt": "deltarpm 3.6.5+dfsg-1+b1 "
+  },
+  {
+    "apt": "deluge-common 2.2.0-1 "
+  },
+  {
+    "apt": "deluge-console 2.2.0-1 "
+  },
+  {
+    "apt": "deluge-gtk 2.2.0-1 "
+  },
+  {
+    "apt": "deluge-web 2.2.0-1 "
+  },
+  {
+    "apt": "deluge 2.2.0-1 "
+  },
+  {
+    "apt": "deluged 2.2.0-1 "
+  },
+  {
+    "apt": "delve 1.24.0-4+b4 "
+  },
+  {
+    "apt": "denemo-data 2.6.39-0.3 "
+  },
+  {
+    "apt": "denemo-doc 2.6.39-0.3 "
+  },
+  {
+    "apt": "denemo 2.6.39-0.3 "
+  },
+  {
+    "apt": "density-fitness 1.1.3-1 "
+  },
+  {
+    "apt": "depqbf 5.01-3 "
+  },
+  {
+    "apt": "deps-tools-cli 0.13-4.3 "
+  },
+  {
+    "apt": "depthcharge-tools 0.6.2-2 "
+  },
+  {
+    "apt": "derby-doc 10.14.2.0-3 "
+  },
+  {
+    "apt": "derby-tools 10.14.2.0-3 "
+  },
+  {
+    "apt": "derivations 0.57.20210107-3 "
+  },
+  {
+    "apt": "designate-agent,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-api,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-central,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-common,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-doc,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-mdns,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-pool-manager,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-producer,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-sink,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-tempest-plugin 0.25.0-2 "
+  },
+  {
+    "apt": "designate-tlds 0.1.0-3 "
+  },
+  {
+    "apt": "designate-worker,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate-zone-manager,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designate,stable-security 1:20.0.0-2+deb13u1 "
+  },
+  {
+    "apt": "designer-qt6-plugins 6.8.2-5 "
+  },
+  {
+    "apt": "designer-qt6 6.8.2-5 "
+  },
+  {
+    "apt": "deskflow 1.22.0+dfsg-7 "
+  },
+  {
+    "apt": "desktop-autoloader 0.0.4-2 "
+  },
+  {
+    "apt": "desktop-base,now 13.0.4  [installed,automatic]"
+  },
+  {
+    "apt": "desktop-file-utils,now 0.28-1  [insted,automatic]"
+  },
+  {
+    "apt": "desktopfolder 1.1.3-4 "
+  },
+  {
+    "apt": "desmume 0.9.13-4 "
+  },
+  {
+    "apt": "detachtty 11.0.0-2+b1 "
+  },
+  {
+    "apt": "detox 2.0.0-4 "
+  },
+  {
+    "apt": "deutex 5.2.3-1 "
+  },
+  {
+    "apt": "devede 4.17.0-2 "
+  },
+  {
+    "apt": "develock-el 0.47-3.1 "
+  },
+  {
+    "apt": "developers-reference-de 13.20 "
+  },
+  {
+    "apt": "developers-reference-fr 13.20 "
+  },
+  {
+    "apt": "developers-reference-it 13.20 "
+  },
+  {
+    "apt": "developers-reference-ja 13.20 "
+  },
+  {
+    "apt": "developers-reference-ru 13.20 "
+  },
+  {
+    "apt": "developers-reference 13.20 "
+  },
+  {
+    "apt": "devhelp-common 43.0-5 "
+  },
+  {
+    "apt": "devhelp 43.0-5+b1 "
+  },
+  {
+    "apt": "device-tree-compiler 1.7.2-2+b1 "
+  },
+  {
+    "apt": "deviceinfo-extras 0.2.3-1 "
+  },
+  {
+    "apt": "deviceinfo-tools 0.2.3-1 "
+  },
+  {
+    "apt": "devilspie2 0.43-5+b1 "
+  },
+  {
+    "apt": "devilspie 0.23-4 "
+  },
+  {
+    "apt": "devio 1.2-3 "
+  },
+  {
+    "apt": "devrplay3 3.3.2-20 "
+  },
+  {
+    "apt": "devscripts-el 40.7 "
+  },
+  {
+    "apt": "devscripts 2.25.15+deb13u1 "
+  },
+  {
+    "apt": "devtodo 0.1.20+git20200830.0ad52b0-3 "
+  },
+  {
+    "apt": "dex 0.10.1-1 "
+  },
+  {
+    "apt": "dexdump 14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "dexlist 14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "dextractor 1.0-6+b2 "
+  },
+  {
+    "apt": "dfc 3.1.1-2 "
+  },
+  {
+    "apt": "dfcgen-gtk 0.6-2+b2 "
+  },
+  {
+    "apt": "dfrs 0.0.7-11+b2 "
+  },
+  {
+    "apt": "dfu-programmer 0.6.1-1+b2 "
+  },
+  {
+    "apt": "dfu-util 0.11-3 "
+  },
+  {
+    "apt": "dgedit 0.10.0-2+b1 "
+  },
+  {
+    "apt": "dgit-infrastructure 12.16 "
+  },
+  {
+    "apt": "dgit 12.16 "
+  },
+  {
+    "apt": "dh-acc 2.3-3 "
+  },
+  {
+    "apt": "dh-ada-library 9.9 "
+  },
+  {
+    "apt": "dh-apparmor 4.1.0-1 "
+  },
+  {
+    "apt": "dh-autoreconf 20 "
+  },
+  {
+    "apt": "dh-builtusing 0.0.7 "
+  },
+  {
+    "apt": "dh-cargo 32 "
+  },
+  {
+    "apt": "dh-clojure 0.2.0 "
+  },
+  {
+    "apt": "dh-cmake 0.6.2 "
+  },
+  {
+    "apt": "dh-consoledata 0.7.91 "
+  },
+  {
+    "apt": "dh-coq 0.14 "
+  },
+  {
+    "apt": "dh-cruft 0.9.71 "
+  },
+  {
+    "apt": "dh-debputy 0.1.67.1 "
+  },
+  {
+    "apt": "dh-di 11 "
+  },
+  {
+    "apt": "dh-dist-zilla 1.4.1 "
+  },
+  {
+    "apt": "dh-dkms 3.2.2-1~deb13u1 "
+  },
+  {
+    "apt": "dh-dlang 0.6.10 "
+  },
+  {
+    "apt": "dh-dlopenlibdeps 0.15 "
+  },
+  {
+    "apt": "dh-elpa-helper 2.1.9 "
+  },
+  {
+    "apt": "dh-elpa 2.1.9 "
+  },
+  {
+    "apt": "dh-exec 0.30 "
+  },
+  {
+    "apt": "dh-fortran-mod 0.43 "
+  },
+  {
+    "apt": "dh-golang 1.63 "
+  },
+  {
+    "apt": "dh-haskell 0.6.6 "
+  },
+  {
+    "apt": "dh-linktree 0.9 "
+  },
+  {
+    "apt": "dh-lisp 0.7.2 "
+  },
+  {
+    "apt": "dh-lua 33 "
+  },
+  {
+    "apt": "dh-make-elpa 0.19.5 "
+  },
+  {
+    "apt": "dh-make-golang 0.8.0-1 "
+  },
+  {
+    "apt": "dh-make-perl 0.128 "
+  },
+  {
+    "apt": "dh-make-raku 0.8 "
+  },
+  {
+    "apt": "dh-make 2.202503 "
+  },
+  {
+    "apt": "dh-nodejs 0.15.23 "
+  },
+  {
+    "apt": "dh-nss 1.7 "
+  },
+  {
+    "apt": "dh-ocaml 2.4 "
+  },
+  {
+    "apt": "dh-octave-autopkgtest 1.8.0 "
+  },
+  {
+    "apt": "dh-octave 1.8.0 "
+  },
+  {
+    "apt": "dh-package-notes 0.15 "
+  },
+  {
+    "apt": "dh-php 5.10 "
+  },
+  {
+    "apt": "dh-puppet 1.1 "
+  },
+  {
+    "apt": "dh-puredata 3.2.0 "
+  },
+  {
+    "apt": "dh-python 6.20250414 "
+  },
+  {
+    "apt": "dh-r 20241218 "
+  },
+  {
+    "apt": "dh-raku 0.19 "
+  },
+  {
+    "apt": "dh-rebar 0.0.6 "
+  },
+  {
+    "apt": "dh-ros 0.14.2 "
+  },
+  {
+    "apt": "dh-runit 2.16.4 "
+  },
+  {
+    "apt": "dh-rust 0.0.11 "
+  },
+  {
+    "apt": "dh-shell-completions 0.1.0 "
+  },
+  {
+    "apt": "dh-strip-nondeterminism 1.14.1-2 "
+  },
+  {
+    "apt": "dh-sysuser 1.6.0 "
+  },
+  {
+    "apt": "dh-user-session-migration 0.4.3+nmu1 "
+  },
+  {
+    "apt": "dh-vim-addon 0.5 "
+  },
+  {
+    "apt": "dh-virtualenv 1.2.2-1.7 "
+  },
+  {
+    "apt": "dh 1.42.1-1+b1 "
+  },
+  {
+    "apt": "dhav2mkv 1.4.1-2 "
+  },
+  {
+    "apt": "dhcp-helper 1.2-3.3 "
+  },
+  {
+    "apt": "dhcp-probe 1.3.1-1 "
+  },
+  {
+    "apt": "dhcpcd-base 1:10.1.0-11+deb13u5  [upgradable from: 1:10.1.0-11+deb13u1]"
+  },
+  {
+    "apt": "dhcpcd-gtk 0.7.9-5+b1 "
+  },
+  {
+    "apt": "dhcpcd5 1:10.1.0-11+deb13u5 "
+  },
+  {
+    "apt": "dhcpcd 1:10.1.0-11+deb13u5 "
+  },
+  {
+    "apt": "dhcpd-pools 3.2-1 "
+  },
+  {
+    "apt": "dhcpdump 1.9-1+b1 "
+  },
+  {
+    "apt": "dhcpig 1.6-1 "
+  },
+  {
+    "apt": "dhcping 1.2-6 "
+  },
+  {
+    "apt": "dhcpoptinj 0.5.3-1 "
+  },
+  {
+    "apt": "dhcpstarv 0.2.2-2+b1 "
+  },
+  {
+    "apt": "dhcpy6d 1.2.3-1.1 "
+  },
+  {
+    "apt": "dhelp 0.6.31 "
+  },
+  {
+    "apt": "dhex 0.69-4+b1 "
+  },
+  {
+    "apt": "di-netboot-assistant 0.79 "
+  },
+  {
+    "apt": "di 6.0.0-1+b1 "
+  },
+  {
+    "apt": "dia-common 0.98+git20250126-2 "
+  },
+  {
+    "apt": "dia-rib-network 0.1-3 "
+  },
+  {
+    "apt": "dia-shapes 0.6.0-5 "
+  },
+  {
+    "apt": "dia2code 0.8.3-4.3 "
+  },
+  {
+    "apt": "dia 0.98+git20250126-2 "
+  },
+  {
+    "apt": "dialect 2.5.0+~2.5.0-1 "
+  },
+  {
+    "apt": "dialign-tx-data 1.0.2-15 "
+  },
+  {
+    "apt": "dialign-tx 1.0.2-15 "
+  },
+  {
+    "apt": "dialign 2.2.1-13 "
+  },
+  {
+    "apt": "dialog 1.3-20250116-1 "
+  },
+  {
+    "apt": "diamond-aligner 2.1.11-2 "
+  },
+  {
+    "apt": "dianara 1.4.4-3 "
+  },
+  {
+    "apt": "diaspora-common 0.9.0.0+debian2+nmu1 "
+  },
+  {
+    "apt": "diatheke 1.9.0+dfsg-7+b2 "
+  },
+  {
+    "apt": "dibbler-client-dbg 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-client 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-doc 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-relay-dbg 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-relay 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-server-dbg 1.0.1-2 "
+  },
+  {
+    "apt": "dibbler-server 1.0.1-2 "
+  },
+  {
+    "apt": "dicelab 0.7-7 "
+  },
+  {
+    "apt": "diceware-doc 1.0.1-1 "
+  },
+  {
+    "apt": "diceware 1.0.1-1 "
+  },
+  {
+    "apt": "dico-dev 2.12-3 "
+  },
+  {
+    "apt": "dico-doc 2.12-3 "
+  },
+  {
+    "apt": "dico-module-greek-kbd 2.12-3 "
+  },
+  {
+    "apt": "dico-module-guile 2.12-3 "
+  },
+  {
+    "apt": "dico-module-mediawiki 2.12-3 "
+  },
+  {
+    "apt": "dico-module-python 2.12-3 "
+  },
+  {
+    "apt": "dico-module-wordnet 2.12-3 "
+  },
+  {
+    "apt": "dico 2.12-3 "
+  },
+  {
+    "apt": "dicod 2.12-3 "
+  },
+  {
+    "apt": "dicom3tools 1.00~20240118131615-1 "
+  },
+  {
+    "apt": "dicomscope-doc 3.6.0-27 "
+  },
+  {
+    "apt": "dicomscope 3.6.0-27 "
+  },
+  {
+    "apt": "dicoweb 2.12-3 "
+  },
+  {
+    "apt": "dict-cc-cedict 0.0~repack20250329-1 "
+  },
+  {
+    "apt": "dict-de-en 1.9-9 "
+  },
+  {
+    "apt": "dict-devil 1.0-13.1 "
+  },
+  {
+    "apt": "dict-elements 20240910094116-1 "
+  },
+  {
+    "apt": "dict-foldoc 20250211-1 "
+  },
+  {
+    "apt": "dict-freedict-afr-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-afr-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ara-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-bre-fra 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-cat-eng 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-cat-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-cat-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-cat-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-cat-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-cat-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ces-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ckb-kmr 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-cym-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-dan-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-ita 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-kur 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-nld 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-por 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-deu-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-deu-tur 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ell-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-eng 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-nld 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ell-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-afr 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-ara 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-ces 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-cym 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-dan 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-ell 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-fra 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-gle 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-hin 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-hrv 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-hun 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-ita 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-lat 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-lit 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-nld 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-pol 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-por 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-rom 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-srp 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-eng-swh 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-tur 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-eng-zho 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-epo-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-fin-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-eng 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-nld 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fin-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-bre 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-fra-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-fra-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-nld 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-fra-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-tur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-fra-zho 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-gla-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-gle-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-gle-pol 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-hrv-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-hun-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-isl-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ita-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ita-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-ita-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-nld 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-ita-tur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-jpn-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-jpn-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-jpn-fra 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-jpn-rus 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-kha-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-kha-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-kur-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-kur-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-kur-tur 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-lat-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-lat-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-lit-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-mkd-bul 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-nld-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-nld-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-nld-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-fra 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-nld-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nld-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-nno-nob 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-oci-cat 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-pol-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-eng 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-gle 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-pol-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-nld 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-swe 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-pol-tur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-por-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-por-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-por-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-por-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-eng 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-rus-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-san-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-slk-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-slv-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-spa-ast 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-spa-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-spa-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-spa-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-spa-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-spa-por 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-spa-tur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-srp-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-swe-bul 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-deu 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-ell 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-swe-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-fra 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-gle 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-ita 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-nld 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-pol 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-por 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-spa 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-tur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swe-zho 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-swh-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-swh-pol 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-tur-cat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-tur-deu 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-tur-eng 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-tur-fin 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-tur-jpn 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-wol-fra 2022.04.21-1 "
+  },
+  {
+    "apt": "dict-freedict-zho-ind 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-kur 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-lat 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-lit 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-mlg 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-nor 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-freedict-zho-rus 2024.11.01-2 "
+  },
+  {
+    "apt": "dict-gcide 0.48.5+nmu4 "
+  },
+  {
+    "apt": "dict-jargon 4.4.7-3.1 "
+  },
+  {
+    "apt": "dict-vera 1:1.24-1 "
+  },
+  {
+    "apt": "dict-wn 1:3.0-39 "
+  },
+  {
+    "apt": "dict 1.13.1+dfsg-1 "
+  },
+  {
+    "apt": "dictconv 0.2-7.2 "
+  },
+  {
+    "apt": "dictd 1.13.1+dfsg-1 "
+  },
+  {
+    "apt": "dictem 1.0.4-4.2 "
+  },
+  {
+    "apt": "dictfmt 1.13.1+dfsg-1 "
+  },
+  {
+    "apt": "diction 1.14-1 "
+  },
+  {
+    "apt": "dictionaries-common-dev 1.30.10 "
+  },
+  {
+    "apt": "dictionaries-common,now 1.30.10  [installed,automatic]"
+  },
+  {
+    "apt": "dictionaryreader.app 0+20080616+dfsg-3+b2 "
+  },
+  {
+    "apt": "dictzip 1.13.1+dfsg-1 "
+  },
+  {
+    "apt": "didder 1.3.0-1+b1 "
+  },
+  {
+    "apt": "didiwiki 3.0.4-1 "
+  },
+  {
+    "apt": "dieharder 3.31.1.4-1.1+b1 "
+  },
+  {
+    "apt": "dietlibc-dev 0.34~cvs20160606-18 "
+  },
+  {
+    "apt": "dietlibc-doc 0.34~cvs20160606-18 "
+  },
+  {
+    "apt": "diff-cover 9.2.2-1 "
+  },
+  {
+    "apt": "diff-pdf-wx 0.5.1-2+b3 "
+  },
+  {
+    "apt": "difference 2.0.0-1+b14 "
+  },
+  {
+    "apt": "diffmon 20020222-9.2 "
+  },
+  {
+    "apt": "diffoscope-minimal 297+deb13u1 "
+  },
+  {
+    "apt": "diffoscope 297+deb13u1 "
+  },
+  {
+    "apt": "diffpdf 2.1.3.1-2+b1 "
+  },
+  {
+    "apt": "diffr 0.1.5-2+b7 "
+  },
+  {
+    "apt": "diffstat 1.67-1 "
+  },
+  {
+    "apt": "diffuse 0.9.0-1 "
+  },
+  {
+    "apt": "diffutils-doc 1:3.10-4 "
+  },
+  {
+    "apt": "diffutils,now 1:3.10-4  [insted]"
+  },
+  {
+    "apt": "digikam-data 4:8.6.0-1 "
+  },
+  {
+    "apt": "digikam-private-libs 4:8.6.0-1 "
+  },
+  {
+    "apt": "digikam 4:8.6.0-1 "
+  },
+  {
+    "apt": "digimend-dkms 13-4 "
+  },
+  {
+    "apt": "digitemp 3.7.2-2 "
+  },
+  {
+    "apt": "digup 0.6.57-1 "
+  },
+  {
+    "apt": "dillo 3.0.5-7.1 "
+  },
+  {
+    "apt": "dimbl 0.17-3 "
+  },
+  {
+    "apt": "dime 0.20111205-2.2 "
+  },
+  {
+    "apt": "din-data 58.1+ds-1 "
+  },
+  {
+    "apt": "din 58.1+ds-1+b1 "
+  },
+  {
+    "apt": "ding 1.9-9 "
+  },
+  {
+    "apt": "dino-im-common 0.5.0-1 "
+  },
+  {
+    "apt": "dino-im 0.5.0-1 "
+  },
+  {
+    "apt": "diod 1.0.24-5.1 "
+  },
+  {
+    "apt": "diodon-dev 1.13.0-1+b3 "
+  },
+  {
+    "apt": "diodon 1.13.0-1+b3 "
+  },
+  {
+    "apt": "dioptas 0.6.1-2 "
+  },
+  {
+    "apt": "diploma 1.2.16 "
+  },
+  {
+    "apt": "dir2ogg 0.13-1 "
+  },
+  {
+    "apt": "dirb 2.22+dfsg-7 "
+  },
+  {
+    "apt": "dircproxy 1.0.5-7 "
+  },
+  {
+    "apt": "dirdiff 2.1-9+b2 "
+  },
+  {
+    "apt": "directx-headers-dev 1.614.1-1 "
+  },
+  {
+    "apt": "direnv 2.32.1-2+b16 "
+  },
+  {
+    "apt": "direvent 5.2-1+b3 "
+  },
+  {
+    "apt": "direwolf 1.7+dfsg-2+deb13u1 "
+  },
+  {
+    "apt": "dirmngr 2.4.7-21+deb13u1+b5  [upgradable from: 2.4.7-21+b3]"
+  },
+  {
+    "apt": "dirsearch 0.4.3-1 "
+  },
+  {
+    "apt": "dirvish 1.2.1-2.1 "
+  },
+  {
+    "apt": "dis51 0.5-2 "
+  },
+  {
+    "apt": "disc-cover 1.5.6-5 "
+  },
+  {
+    "apt": "discosnp 1:2.6.2-4+b2 "
+  },
+  {
+    "apt": "discount 2.2.7-2.1 "
+  },
+  {
+    "apt": "discover-data 2.2013.01.13+nmu1 "
+  },
+  {
+    "apt": "discover 2.1.2-10.1 "
+  },
+  {
+    "apt": "discus 0.5.0-3 "
+  },
+  {
+    "apt": "dish 1.19.1-1.1 "
+  },
+  {
+    "apt": "disk-filltest 0.8.2-1 "
+  },
+  {
+    "apt": "diskimage-builder-doc 3.37.0-2 "
+  },
+  {
+    "apt": "diskscan 0.21-1 "
+  },
+  {
+    "apt": "disktype 9-13 "
+  },
+  {
+    "apt": "dislocker 0.7.3+git20240607-3+b1 "
+  },
+  {
+    "apt": "disorderfs 0.5.11-4 "
+  },
+  {
+    "apt": "display-dhammapada 1.0-0.1+b2 "
+  },
+  {
+    "apt": "displaycal 3.9.16-1 "
+  },
+  {
+    "apt": "dist 1:3.5-236-1.1 "
+  },
+  {
+    "apt": "distcc-pump 3.4+rey3.4-12 "
+  },
+  {
+    "apt": "distcc 3.4+rey3.4-12 "
+  },
+  {
+    "apt": "distccmon-gnome 3.4+rey3.4-12 "
+  },
+  {
+    "apt": "distribution-gpg-keys 1.119+ds-1~deb13u1 "
+  },
+  {
+    "apt": "distro-info-data 0.66+deb13u2 "
+  },
+  {
+    "apt": "distro-info 1.13 "
+  },
+  {
+    "apt": "distrobox 1.8.1.2-1 "
+  },
+  {
+    "apt": "distrobuilder-images 0.0~git20250414.b414478-1 "
+  },
+  {
+    "apt": "distrobuilder 3.2-2+b9 "
+  },
+  {
+    "apt": "disulfinder-data 1.2.11-12 "
+  },
+  {
+    "apt": "disulfinder 1.2.11-12 "
+  },
+  {
+    "apt": "ditaa 0.10+ds1-1.4 "
+  },
+  {
+    "apt": "divxcomp 0.1-9.1 "
+  },
+  {
+    "apt": "dizzy 0.3-5 "
+  },
+  {
+    "apt": "django-sortedm2m-data 3.1.1-1 "
+  },
+  {
+    "apt": "djbdns-conf 1:1.05-22 "
+  },
+  {
+    "apt": "djbdns-utils 1:1.05-22 "
+  },
+  {
+    "apt": "djstub 0.6-1 "
+  },
+  {
+    "apt": "djview3 3.5.28-2.2 "
+  },
+  {
+    "apt": "djview4 4.12-3+b3 "
+  },
+  {
+    "apt": "djview 3.5.28-2.2 "
+  },
+  {
+    "apt": "djvubind 1.2.1-7 "
+  },
+  {
+    "apt": "djvulibre-bin 3.5.28-2.2 "
+  },
+  {
+    "apt": "djvulibre-desktop 3.5.28-2.2 "
+  },
+  {
+    "apt": "djvuserve 3.5.28-2.2 "
+  },
+  {
+    "apt": "dkim-rotate 1.1 "
+  },
+  {
+    "apt": "dkimpy-milter 1.2.3-3 "
+  },
+  {
+    "apt": "dkms-noautoinst-test-dkms 3.2.2-1~deb13u1 all"
+  },
+  {
+    "apt": "dkms-replace-test-dkms 3.2.2-1~deb13u1 "
+  },
+  {
+    "apt": "dkms-test-dkms 3.2.2-1~deb13u1 "
+  },
+  {
+    "apt": "dkms 3.2.2-1~deb13u1 "
+  },
+  {
+    "apt": "dkopp 8.2-1 "
+  },
+  {
+    "apt": "dlang-libevent 2.0.16.1~rey2.0.2-0.2 all"
+  },
+  {
+    "apt": "dlang-openssl 2.0.0+1.1.0h-0.2 "
+  },
+  {
+    "apt": "dleyna-renderer 0.8.3-2 "
+  },
+  {
+    "apt": "dleyna-server 0.8.3-2 "
+  },
+  {
+    "apt": "dlint 1.4.0-8.2 "
+  },
+  {
+    "apt": "dlm-controld 4.3.0-3 "
+  },
+  {
+    "apt": "dlmodelbox 1.1.1-1 "
+  },
+  {
+    "apt": "dlocate 1.17 "
+  },
+  {
+    "apt": "dlt-daemon 2.18.10-10+b1 "
+  },
+  {
+    "apt": "dlt-tools 2.18.10-10+b1 "
+  },
+  {
+    "apt": "dlt-viewer-dev 2.27.0+dfsg-2 "
+  },
+  {
+    "apt": "dlt-viewer 2.27.0+dfsg-2 "
+  },
+  {
+    "apt": "dm-writeboost-dkms 2.2.18-0.1 "
+  },
+  {
+    "apt": "dm-zoned-tools 2.2.2-1+b1 "
+  },
+  {
+    "apt": "dma 0.13-1+b2 "
+  },
+  {
+    "apt": "dmagnetic 0.37-1 "
+  },
+  {
+    "apt": "dmarc-cat 0.15.0-1+b18 "
+  },
+  {
+    "apt": "dmarc-srg 2.3-1 "
+  },
+  {
+    "apt": "dmarcts-report-parser 1.0+git20230715.9dd92cf-3 "
+  },
+  {
+    "apt": "dmeventd 2:1.02.205-2 "
+  },
+  {
+    "apt": "dmg2img 1.6.7+git20201227.a3e4134-0.1 "
+  },
+  {
+    "apt": "dmidecode,now 3.6-2  [insted]"
+  },
+  {
+    "apt": "dmitry 1.3a-6 "
+  },
+  {
+    "apt": "dmktools 20.0+dfsg-1.2 "
+  },
+  {
+    "apt": "dmm-utils 0.1.1-1 "
+  },
+  {
+    "apt": "dmrconfig 1.1+git20230126.03bb768-1+b1 "
+  },
+  {
+    "apt": "dmrgpp 6.06-2+b1 "
+  },
+  {
+    "apt": "dmsetup,now 2:1.02.205-2  [insted,automatic]"
+  },
+  {
+    "apt": "dmtracedump 1:14.0.0+r15-4+b1 "
+  },
+  {
+    "apt": "dmtx-utils 0.7.6-1.1+b4 "
+  },
+  {
+    "apt": "dmucs 0.6.1+dfsg-1+b1 "
+  },
+  {
+    "apt": "dmz-cursor-theme 0.4.5.2 "
+  },
+  {
+    "apt": "dnaclust 3-7+b3 "
+  },
+  {
+    "apt": "dnapi 1.1-3 "
+  },
+  {
+    "apt": "dnarrange 1.5.3-1.1 "
+  },
+  {
+    "apt": "dnf-data 4.23.0-1 "
+  },
+  {
+    "apt": "dnf-doc 4.23.0-1 "
+  },
+  {
+    "apt": "dnf-plugins-core 4.10.1-4 "
+  },
+  {
+    "apt": "dnf 4.23.0-1 "
+  },
+  {
+    "apt": "dns-browse 1.9-8.3 "
+  },
+  {
+    "apt": "dns-flood-detector 1.20-7+b2 "
+  },
+  {
+    "apt": "dns-root-data,now 2025080400~deb13u1  [installed,automatic]"
+  },
+  {
+    "apt": "dns2tcp 0.5.2-3 "
+  },
+  {
+    "apt": "dns323-firmware-tools 0.7.3-1.2 "
+  },
+  {
+    "apt": "dnscache 1:1.05-22 "
+  },
+  {
+    "apt": "dnscap-dev 2.3.1-1 "
+  },
+  {
+    "apt": "dnscap 2.3.1-1 "
+  },
+  {
+    "apt": "dnscrypt-proxy 2.1.8+ds1-1+b4 "
+  },
+  {
+    "apt": "dnsdbq 2.6.8-1 "
+  },
+  {
+    "apt": "dnsdiag 2.6.0-1 "
+  },
+  {
+    "apt": "dnsdist-security 2.1.4-1~deb13u1 "
+  },
+  {
+    "apt": "dnsenum 1.3.2-1 "
+  },
+  {
+    "apt": "dnsjit 1.5.0-2 "
+  },
+  {
+    "apt": "dnsmap 0.36-4 "
+  },
+  {
+    "apt": "dnsmasq-base-lua 2.91-1+deb13u2 "
+  },
+  {
+    "apt": "dnsmasq-base 2.91-1+deb13u2  [upgradable from: 2.91-1]"
+  },
+  {
+    "apt": "dnsmasq-utils 2.91-1+deb13u2 "
+  },
+  {
+    "apt": "dnsmasq 2.91-1+deb13u2 "
+  },
+  {
+    "apt": "dnsperf 2.14.0-5 "
+  },
+  {
+    "apt": "dnsproxy 1.17+git20211129.22329c4-6+b2 "
+  },
+  {
+    "apt": "dnsrecon 1.2.0-3 "
+  },
+  {
+    "apt": "dnss 0.1.0-1+b9 "
+  },
+  {
+    "apt": "dnssec-trigger 0.17+repack-5.3 "
+  },
+  {
+    "apt": "dnstap-ldns 0.2.1-1+b1 "
+  },
+  {
+    "apt": "dnstop 20240820-1 "
+  },
+  {
+    "apt": "dnstracer 1.9-8 "
+  },
+  {
+    "apt": "dnstwist 0~20250130-1 "
+  },
+  {
+    "apt": "dnsvi 1.5 "
+  },
+  {
+    "apt": "dnsviz 0.11.1-1 "
+  },
+  {
+    "apt": "dnswalk 2.0.2.dfsg.1-3 "
+  },
+  {
+    "apt": "doas 6.8.2-1+b1 "
+  },
+  {
+    "apt": "doc-base 0.11.2 "
+  },
+  {
+    "apt": "doc-central 1.9.1 "
+  },
+  {
+    "apt": "doc-debian 11.3+nmu1 "
+  },
+  {
+    "apt": "docbook-defguide 2.0.17+svn9912-4 "
+  },
+  {
+    "apt": "docbook-dsssl-doc 1.79-9 "
+  },
+  {
+    "apt": "docbook-dsssl 1.79-10 "
+  },
+  {
+    "apt": "docbook-ebnf 1.2~cr1-8 "
+  },
+  {
+    "apt": "docbook-html-forms 1.1.0-5.1 "
+  },
+  {
+    "apt": "docbook-mathml 1.1CR1-3 "
+  },
+  {
+    "apt": "docbook-simple 1.1-6 "
+  },
+  {
+    "apt": "docbook-slides-demo 3.4.0-1.1 "
+  },
+  {
+    "apt": "docbook-slides 3.4.0-5.1 "
+  },
+  {
+    "apt": "docbook-to-man 1:2.0.0-48 "
+  },
+  {
+    "apt": "docbook-utils 0.6.14-4 "
+  },
+  {
+    "apt": "docbook-website 2.5.0.0-10 "
+  },
+  {
+    "apt": "docbook-xml,now 4.5-13  [installed,automatic]"
+  },
+  {
+    "apt": "docbook-xsl-doc-html 1.79.1-2 "
+  },
+  {
+    "apt": "docbook-xsl-doc-pdf 1.79.1-2 "
+  },
+  {
+    "apt": "docbook-xsl-doc-text 1.79.1-2 "
+  },
+  {
+    "apt": "docbook-xsl-ns 1.79.2+dfsg-7 "
+  },
+  {
+    "apt": "docbook-xsl-saxon 1.00.dfsg.1-9 "
+  },
+  {
+    "apt": "docbook-xsl 1.79.2+dfsg-7 "
+  },
+  {
+    "apt": "docbook2x 0.8.8-18 "
+  },
+  {
+    "apt": "docbook5-xml 5.0-4 "
+  },
+  {
+    "apt": "docbook 4.5-11 "
+  },
+  {
+    "apt": "docdiff 0.6.1-1 "
+  },
+  {
+    "apt": "dochelp 0.1.8+b8 "
+  },
+  {
+    "apt": "docker-buildx 0.13.1+ds1-3 "
+  },
+  {
+    "apt": "docker-clean 2.0.4-5 "
+  },
+  {
+    "apt": "docker-cli 26.1.5+dfsg1-9+deb13u1+b1 "
+  },
+  {
+    "apt": "docker-compose 2.26.1-4 "
+  },
+  {
+    "apt": "docker-doc,stable-security 26.1.5+dfsg1-9+deb13u1 "
+  },
+  {
+    "apt": "docker-registry 2.8.3+ds1-2+b8 "
+  },
+  {
+    "apt": "docker.io 26.1.5+dfsg1-9+deb13u1+b1 "
+  },
+  {
+    "apt": "docknot 8.0.1-1 "
+  },
+  {
+    "apt": "doclifter 2.21-3 "
+  },
+  {
+    "apt": "doctest-dev 2.4.11-1 "
+  },
+  {
+    "apt": "doctest 0.22.6-1+b2 "
+  },
+  {
+    "apt": "docutils-common 0.21.2+dfsg-2 "
+  },
+  {
+    "apt": "docutils-doc 0.21.2+dfsg-2 "
+  },
+  {
+    "apt": "docx2txt 1.4-5 "
+  },
+  {
+    "apt": "dodgindiamond2 0.2.2-5 "
+  },
+  {
+    "apt": "dodgy 0.1.9-5 "
+  },
+  {
+    "apt": "dokujclient 3.9.1-1 "
+  },
+  {
+    "apt": "dokuwiki-farm 2024-02-06b+dfsg-9 "
+  },
+  {
+    "apt": "dokuwiki-plugins-extra 20241201-5 "
+  },
+  {
+    "apt": "dokuwiki-templates-extra 20241201-5 "
+  },
+  {
+    "apt": "dokuwiki 2024-02-06b+dfsg-9 "
+  },
+  {
+    "apt": "dolfin-bin 2019.2.0~legacy20240219.1c52e83-18 "
+  },
+  {
+    "apt": "dolfin-doc 2019.2.0~legacy20240219.1c52e83-18 "
+  },
+  {
+    "apt": "dolfinx-doc 1:0.9.0-7 "
+  },
+  {
+    "apt": "dolphin-data 4:25.04.3-1+deb13u1 "
+  },
+  {
+    "apt": "dolphin-dev 4:25.04.3-1+deb13u1 "
+  },
+  {
+    "apt": "dolphin-doc 4:25.04.3-1+deb13u1 "
+  },
+  {
+    "apt": "dolphin-emu-data 2503+dfsg-1+deb13u1 "
+  },
+  {
+    "apt": "dolphin-emu 2503+dfsg-1+deb13u1 "
+  },
+  {
+    "apt": "dolphin-nextcloud 3.16.7-1~deb13u1 "
+  },
+  {
+    "apt": "dolphin-owncloud 5.0.0-2+b1 "
+  },
+  {
+    "apt": "dolphin-plugins 4:25.04.0-1 "
+  },
+  {
+    "apt": "dolphin 4:25.04.3-1+deb13u1 "
+  },
+  {
+    "apt": "domino-chain-music 1.1-6 "
+  },
+  {
+    "apt": "domino-chain 1.1-6 "
+  },
+  {
+    "apt": "donkey 1.2.0-9 "
+  },
+  {
+    "apt": "doodle 0.7.3-1+b1 "
+  },
+  {
+    "apt": "doomsday-common 2.3.1+ds1-1+b4 "
+  },
+  {
+    "apt": "doomsday-data 2.3.1+ds1-1 "
+  },
+  {
+    "apt": "doomsday-server 2.3.1+ds1-1+b4 "
+  },
+  {
+    "apt": "doomsday 2.3.1+ds1-1+b4 "
+  },
+  {
+    "apt": "doona 1.0+git20190108-2 "
+  },
+  {
+    "apt": "dopewars-data 1.6.2-1 "
+  },
+  {
+    "apt": "dopewars 1.6.2-1+b1 "
+  },
+  {
+    "apt": "dos2unix 7.5.2-1 "
+  },
+  {
+    "apt": "dosage 3.0+dfsg-2.1 "
+  },
+  {
+    "apt": "dosbox-debug 0.74-3-5+b1 "
+  },
+  {
+    "apt": "dosbox-x-data 2025.02.01+dfsg-3 "
+  },
+  {
+    "apt": "dosbox-x 2025.02.01+dfsg-3 "
+  },
+  {
+    "apt": "dosbox 0.74-3-5+b1 "
+  },
+  {
+    "apt": "doschk 1.1-11 "
+  },
+  {
+    "apt": "dose-builddebcheck 7.0.0-6+b1 "
+  },
+  {
+    "apt": "dose-distcheck 7.0.0-6+b1 "
+  },
+  {
+    "apt": "dose-doc 7.0.0-6 "
+  },
+  {
+    "apt": "dose-extra 7.0.0-6+b1 "
+  },
+  {
+    "apt": "dosfstools,now 4.2-1.2  [insted,automatic]"
+  },
+  {
+    "apt": "dossizola-data 1.0-12 "
+  },
+  {
+    "apt": "dossizola 1.0-12 "
+  },
+  {
+    "apt": "dot-forward 1:0.71-8 "
+  },
+  {
+    "apt": "dot2tex 2.11.3-8 "
+  },
+  {
+    "apt": "dotdrop 1.15.0-1 "
+  },
+  {
+    "apt": "dotenv-cli 3.4.1-1 "
+  },
+  {
+    "apt": "dothost 0.2.1-2 "
+  },
+  {
+    "apt": "dotmcp 0.2.2.1-7 "
+  },
+  {
+    "apt": "dotter 4.44.1+dfsg-7.1+b3 "
+  },
+  {
+    "apt": "doublecmd-common 1.1.22-1 "
+  },
+  {
+    "apt": "doublecmd-gtk 1.1.22-1 "
+  },
+  {
+    "apt": "doublecmd-help-en 1.1.21-1 "
+  },
+  {
+    "apt": "doublecmd-help-ru 1.1.21-1 "
+  },
+  {
+    "apt": "doublecmd-help-uk 1.1.21-1 "
+  },
+  {
+    "apt": "doublecmd-plugins 1.1.22-1 "
+  },
+  {
+    "apt": "doublecmd-qt 1.1.22-1 "
+  },
+  {
+    "apt": "douceur 0.2.0-3+b18 "
+  },
+  {
+    "apt": "dov4l 0.9+repack-1+b2 "
+  },
+  {
+    "apt": "dovecot-auth-lua,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-core,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-dev,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-flatcurve,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-fts-xapian 1.9.1-1.1 "
+  },
+  {
+    "apt": "dovecot-gssapi,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-imapd,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-ldap,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-lmtpd,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-managesieved,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-mysql,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-pgsql,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-pop3d,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-sieve,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-solr,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-sqlite,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "dovecot-submissiond,stable-security 1:2.4.1+dfsg1-6+deb13u7 "
+  },
+  {
+    "apt": "downtimed 1.0-4 "
+  },
+  {
+    "apt": "doxygen-awesome-css 2.3.4-2 "
+  },
+  {
+    "apt": "doxygen-doc 1.9.8+ds-2.1 "
+  },
+  {
+    "apt": "doxygen-doxyparse 1.9.8+ds-2.1 "
+  },
+  {
+    "apt": "doxygen-gui 1.9.8+ds-2.1 "
+  },
+  {
+    "apt": "doxygen-latex 1.9.8+ds-2.1 "
+  },
+  {
+    "apt": "doxygen2man 2.0.8-2+b1 "
+  },
+  {
+    "apt": "doxygen 1.9.8+ds-2.1 "
+  },
+  {
+    "apt": "doxyqml 0.3.0-1.2 "
+  },
+  {
+    "apt": "dozzaqueux-data 3.51-4 "
+  },
+  {
+    "apt": "dozzaqueux 3.51-4 "
+  },
+  {
+    "apt": "dpdk-dev,stable-security 24.11.8-0+deb13u1 "
+  },
+  {
+    "apt": "dpdk-doc,stable-security 24.11.8-0+deb13u1 "
+  },
+  {
+    "apt": "dpdk-kmods-dkms 0~20230205+git-2 "
+  },
+  {
+    "apt": "dpdk,stable-security 24.11.8-0+deb13u1 "
+  },
+  {
+    "apt": "dpf-plugins-clap 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-common 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-dssi 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-ladspa 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-lv2 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-vst3 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins-vst 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-plugins 1.7+ds-3 "
+  },
+  {
+    "apt": "dpf-source 1.7+ds-3 "
+  },
+  {
+    "apt": "dphys-config 20130301~current-6 "
+  },
+  {
+    "apt": "dphys-swapfile 20100506-7.2 "
+  },
+  {
+    "apt": "dpic 2023.06.01-1 "
+  },
+  {
+    "apt": "dpkg-awk 1.2+nmu3 "
+  },
+  {
+    "apt": "dpkg-cross 2.6.20 "
+  },
+  {
+    "apt": "dpkg-dev,now 1.22.22  [installed,automatic]"
+  },
+  {
+    "apt": "dpkg-repack 1.54 "
+  },
+  {
+    "apt": "dpkg-source-gitarchive 0.2.2 "
+  },
+  {
+    "apt": "dpkg-www 2.65 "
+  },
+  {
+    "apt": "dpkg,now 1.22.22  [insted]"
+  },
+  {
+    "apt": "dpo-tools 1.6-1 "
+  },
+  {
+    "apt": "dpuser-doc 4.3+dfsg-1 "
+  },
+  {
+    "apt": "dpuser 4.3+dfsg-1 "
+  },
+  {
+    "apt": "dput-ng-doc 1.43 "
+  },
+  {
+    "apt": "dput-ng 1.43 "
+  },
+  {
+    "apt": "dput 1.2.4 "
+  },
+  {
+    "apt": "dq 20250201-2 "
+  },
+  {
+    "apt": "dqcache 20250201-2 "
+  },
+  {
+    "apt": "draai 20250202-1 "
+  },
+  {
+    "apt": "draco 1.5.6+dfsg-3+b3 "
+  },
+  {
+    "apt": "dracut-config-generic 106-6 "
+  },
+  {
+    "apt": "dracut-config-rescue 106-6 "
+  },
+  {
+    "apt": "dracut-core 106-6 "
+  },
+  {
+    "apt": "dracut-inst,now 106-6  [installed,automatic]"
+  },
+  {
+    "apt": "dracut-live 106-6 "
+  },
+  {
+    "apt": "dracut-network 106-6 "
+  },
+  {
+    "apt": "dracut-squash 106-6 "
+  },
+  {
+    "apt": "dracut-test 106-6 "
+  },
+  {
+    "apt": "dracut 106-6 "
+  },
+  {
+    "apt": "dragonfly-reverb-clap 3.2.10-3 "
+  },
+  {
+    "apt": "dragonfly-reverb-lv2 3.2.10-3 "
+  },
+  {
+    "apt": "dragonfly-reverb-standalone 3.2.10-3 "
+  },
+  {
+    "apt": "dragonfly-reverb-vst3 3.2.10-3 "
+  },
+  {
+    "apt": "dragonfly-reverb-vst 3.2.10-3 "
+  },
+  {
+    "apt": "dragonfly-reverb 3.2.10-3 "
+  },
+  {
+    "apt": "dragonplayer 4:25.04.0-3 "
+  },
+  {
+    "apt": "drascula-french 1.0+ds4-2 "
+  },
+  {
+    "apt": "drascula-german 1.0+ds4-2 "
+  },
+  {
+    "apt": "drascula-italian 1.0+ds4-2 "
+  },
+  {
+    "apt": "drascula-music 1.0+ds4-2 "
+  },
+  {
+    "apt": "drascula-spanish 1.0+ds4-2 "
+  },
+  {
+    "apt": "drascula 1.0+ds4-2 "
+  },
+  {
+    "apt": "drat-trim-examples 0.0~git20240428.effa1dc-2 "
+  },
+  {
+    "apt": "drat-trim 0.0~git20240428.effa1dc-2 "
+  },
+  {
+    "apt": "drawing 1.0.2-1 "
+  },
+  {
+    "apt": "drawterm-9front 0~git20220608.bee4db6-3+b1 "
+  },
+  {
+    "apt": "drawterm 20170818-1+b1 "
+  },
+  {
+    "apt": "drawtiming 0.7.1-11 "
+  },
+  {
+    "apt": "drawxtl 5.5-6.1+b1 "
+  },
+  {
+    "apt": "drbd-doc 8.4~20220106-1 "
+  },
+  {
+    "apt": "drbd-utils 9.22.0-1.1 "
+  },
+  {
+    "apt": "drbl 5.4.10-1 "
+  },
+  {
+    "apt": "drc 3.2.3~dfsg0-1 "
+  },
+  {
+    "apt": "dreamchess-data 0.3.0-2 "
+  },
+  {
+    "apt": "dreamchess 0.3.0-2 "
+  },
+  {
+    "apt": "driftnet 1.5.0-0.2+b1 "
+  },
+  {
+    "apt": "driverctl 0.115-2 "
+  },
+  {
+    "apt": "drkonqi 6.3.4-1 "
+  },
+  {
+    "apt": "drm-info 2.6.0-2 "
+  },
+  {
+    "apt": "drogon 1.9.0+ds-1+b1 "
+  },
+  {
+    "apt": "droid-juicer 0.4.0-2+b1 "
+  },
+  {
+    "apt": "droidlysis 3.4.7-1 "
+  },
+  {
+    "apt": "drool 2.0.0-9 "
+  },
+  {
+    "apt": "droopy 0.20160830-5.1 "
+  },
+  {
+    "apt": "drop-seq-testdata 3.0.2+dfsg-1 "
+  },
+  {
+    "apt": "drop-seq-tools 3.0.2+dfsg-1 "
+  },
+  {
+    "apt": "dropbear-bin,stable-security 2025.89-1~deb13u1 "
+  },
+  {
+    "apt": "dropbear-initramfs,stable-security 2025.89-1~deb13u1 "
+  },
+  {
+    "apt": "dropbear,stable-security 2025.89-1~deb13u1 "
+  },
+  {
+    "apt": "dropwatch 1.5.4-4 "
+  },
+  {
+    "apt": "drraw 2.2b2-4.1 "
+  },
+  {
+    "apt": "drs4eb 5.0.6+git20211217+ds-4 "
+  },
+  {
+    "apt": "drslib 0.3.2-1 "
+  },
+  {
+    "apt": "drt-tools 0.3.0-2 "
+  },
+  {
+    "apt": "drumgizmo 0.9.20-3+b1 "
+  },
+  {
+    "apt": "drumkv1-common 1.3.1-2 "
+  },
+  {
+    "apt": "drumkv1-lv2 1.3.1-2 "
+  },
+  {
+    "apt": "drumkv1 1.3.1-2 "
+  },
+  {
+    "apt": "drumstick-data 2.10.0-1 "
+  },
+  {
+    "apt": "drumstick-tools 2.10.0-1 "
+  },
+  {
+    "apt": "dsda-doom 0.29.0+dfsg-1 "
+  },
+  {
+    "apt": "dsdcc 1.9.3-2.1+b1 "
+  },
+  {
+    "apt": "dsdp-doc 5.8-10.1 "
+  },
+  {
+    "apt": "dsdp 5.8-10.1 "
+  },
+  {
+    "apt": "dselect 1.22.22 "
+  },
+  {
+    "apt": "dsh 0.25.10-2 "
+  },
+  {
+    "apt": "dsmidiwifi 2+b3 "
+  },
+  {
+    "apt": "dsniff 2.4b1+debian-34 "
+  },
+  {
+    "apt": "dspdfviewer 1.15.1+git20230427.d432d8d-1 "
+  },
+  {
+    "apt": "dspy-common 48.0-3 "
+  },
+  {
+    "apt": "dssi-dev 1.1.1~dfsg0-7 "
+  },
+  {
+    "apt": "dssi-example-plugins 1.1.1~dfsg0-7 "
+  },
+  {
+    "apt": "dssi-host-jack 1.1.1~dfsg0-7 "
+  },
+  {
+    "apt": "dssi-utils 1.1.1~dfsg0-7 "
+  },
+  {
+    "apt": "dssp 4.4.10-1+b1 "
+  },
+  {
+    "apt": "dt-schema-backports 2025.08-1.2~bpo13+1 "
+  },
+  {
+    "apt": "dt-utils 2021.03.0+ds-3+b1 "
+  },
+  {
+    "apt": "dtach 0.9-7 "
+  },
+  {
+    "apt": "dtdinst 20241231+repack-1~deb13u1 "
+  },
+  {
+    "apt": "dte 1.10-1 "
+  },
+  {
+    "apt": "dtk-exhibition 5.7.12-1 "
+  },
+  {
+    "apt": "dtkwidget5-examples 5.7.12-1 "
+  },
+  {
+    "apt": "dtmf2num 0.1.1-3 "
+  },
+  {
+    "apt": "dtrx 8.5.3-3 "
+  },
+  {
+    "apt": "dtv-scan-tables 0+git20190925.6d01903-0.1 "
+  },
+  {
+    "apt": "du-dust 1.2.0-2 "
+  },
+  {
+    "apt": "dub 1.40.0-1 "
+  },
+  {
+    "apt": "dublin-traceroute 0.4.2-3+b1 "
+  },
+  {
+    "apt": "duc-nox 1.4.5-1+b1 "
+  },
+  {
+    "apt": "duc 1.4.5-1+b1 "
+  },
+  {
+    "apt": "duck 0.14.4 "
+  },
+  {
+    "apt": "ducktype 1.0.2-3 "
+  },
+  {
+    "apt": "due 3.0.0-1 "
+  },
+  {
+    "apt": "duf 0.8.1-2+b9 "
+  },
+  {
+    "apt": "duff 0.5.2-2 "
+  },
+  {
+    "apt": "duktape-dev 2.7.0-2+b2 "
+  },
+  {
+    "apt": "duktape 2.7.0-2+b2 "
+  },
+  {
+    "apt": "duma 2.5.21-11 "
+  },
+  {
+    "apt": "dumb-init 1.2.5-3 "
+  },
+  {
+    "apt": "dummydroid 1.2-2 "
+  },
+  {
+    "apt": "dump 0.4b49-2 "
+  },
+  {
+    "apt": "dumpet 2.1-15 "
+  },
+  {
+    "apt": "dunst 1.12.2-1 "
+  },
+  {
+    "apt": "dupeguru 4.3.1-4+b2 "
+  },
+  {
+    "apt": "duperemove 0.11.2-3+b1 "
+  },
+  {
+    "apt": "duplicity 3.0.4-1+b1 "
+  },
+  {
+    "apt": "dupload 2.13.2 "
+  },
+  {
+    "apt": "duply 2.5.5-1 "
+  },
+  {
+    "apt": "durdraw 0.29.0-2 "
+  },
+  {
+    "apt": "durep 0.9-4 "
+  },
+  {
+    "apt": "dustmite 0.0.430-2.1+b1 "
+  },
+  {
+    "apt": "dustracing2d-data 2.1.1-2 "
+  },
+  {
+    "apt": "dustracing2d 2.1.1-2+b1 "
+  },
+  {
+    "apt": "dv4l 1.0-5.2 "
+  },
+  {
+    "apt": "dvb-apps 1.1.1+rev1500-2 "
+  },
+  {
+    "apt": "dvb-tools 1.30.1-1 "
+  },
+  {
+    "apt": "dvbackup 1:0.0.4-11 "
+  },
+  {
+    "apt": "dvblast 3.4-1+b1 "
+  },
+  {
+    "apt": "dvbpsi-utils 1.3.3-1+b2 "
+  },
+  {
+    "apt": "dvbstream 0.6+cvs20090621-4 "
+  },
+  {
+    "apt": "dvbstreamer 2.1.0-5.7 "
+  },
+  {
+    "apt": "dvbtune 0.5.ds-5 "
+  },
+  {
+    "apt": "dvd+rw-tools 7.1-14+b2 "
+  },
+  {
+    "apt": "dvd-slideshow 0.8.6.1-2 "
+  },
+  {
+    "apt": "dvdauthor 0.7.2-3 "
+  },
+  {
+    "apt": "dvdbackup 0.4.2-5 "
+  },
+  {
+    "apt": "dvdisaster-doc 0.79.10-3.1 "
+  },
+  {
+    "apt": "dvdisaster 0.79.10-3.1 "
+  },
+  {
+    "apt": "dvdtape 1.6-2.1 "
+  },
+  {
+    "apt": "dvgrab 3.5+git20250306.8e1f93d-1 "
+  },
+  {
+    "apt": "dvhtool 1.0.1-6.1 "
+  },
+  {
+    "apt": "dvi2dvi 2.0alpha-12 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-a2n 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-ja 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-n2a 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-ptexfake 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-rsp 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-tbank 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps-fontdata-three 1.0.1-3.2 "
+  },
+  {
+    "apt": "dvi2ps 5.1j-2 "
+  },
+  {
+    "apt": "dvidvi 1.0-10.2 "
+  },
+  {
+    "apt": "dvipng 1.18-1 "
+  },
+  {
+    "apt": "dvisvgm 3.4.4+ds-1 "
+  },
+  {
+    "apt": "dvorak7min 1.6.1+repack-4+b2 "
+  },
+  {
+    "apt": "dvtm 0.15+40.g311a8c0-2 "
+  },
+  {
+    "apt": "dwarf2sources 0.2.5-2+b3 "
+  },
+  {
+    "apt": "dwarfdump 1:0.11.1-1 "
+  },
+  {
+    "apt": "dwarves 1.30-1 "
+  },
+  {
+    "apt": "dwdiff 2.1.4-2+b3 "
+  },
+  {
+    "apt": "dwgsim 0.1.14-3 "
+  },
+  {
+    "apt": "dwm 6.5-1 "
+  },
+  {
+    "apt": "dwww 1.16 "
+  },
+  {
+    "apt": "dwz 0.15-1+b1 "
+  },
+  {
+    "apt": "dx-doc 1:4.4.4-18 "
+  },
+  {
+    "apt": "dx 1:4.4.4-18+b1 "
+  },
+  {
+    "apt": "dxf2gcode 20240509-2 "
+  },
+  {
+    "apt": "dxsamples 4.4.0-5 "
+  },
+  {
+    "apt": "dxtool 0.1-5+b1 "
+  },
+  {
+    "apt": "dxvk-wine64-development 2.6+ds-1 "
+  },
+  {
+    "apt": "dxvk-wine64 2.6+ds-1 "
+  },
+  {
+    "apt": "dxvk 2.6+ds-1 "
+  },
+  {
+    "apt": "dynamite 0.1.1-2+b4 "
+  },
+  {
+    "apt": "dynare-doc 6.3-1 "
+  },
+  {
+    "apt": "dynare 6.3-1 "
+  },
+  {
+    "apt": "dysk 2.10.0-4 "
+  },
+  {
+    "apt": "dyssol-data 1.4.0-2 "
+  },
+  {
+    "apt": "dyssol-doc 1.4.0-2 "
+  },
+  {
+    "apt": "dyssol-gui 1.4.0-2 "
+  },
+  {
+    "apt": "dyssol 1.4.0-2 "
+  },
+  {
+    "apt": "dzen2 0.9.5+git20130923.488ab66-1 "
+  }
+]
